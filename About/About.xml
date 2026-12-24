@@ -2,13 +2,13 @@
 <ModMetaData>
   <name>Anime Boss Summon: My Hero Academia</name>
   <author>LicensedLeaf</author>
-  <packageId>LicensedLeaf.AnimeBossSummon</packageId>
-  <modVersion>0.10.0</modVersion>
+  <packageId>LicensedLeaf.AnimeBossSummon.MHA</packageId>
+  <modVersion>0.11.0</modVersion>
   <url>https://github.com/LicensedLeaf/Rimworld-Anime-Mod</url>
   <supportedVersions>
     <li>1.7</li>
   </supportedVersions>
-  <description>Summon heroes with Quirks, hero costumes and their own looks, then face villains who escape, come back stronger, and fall only in a showdown at their hideout. Unofficial fan mod.</description>
+  <description>Summon 14 heroes with their own Quirks, looks and hero costumes, then face villains who escape, come back stronger, and fall only in a showdown at their hideout. Unofficial fan mod.</description>
   <modDependencies>
     <li>
       <packageId>brrainz.harmony</packageId>
@@ -19,6 +19,11 @@
       <packageId>OskarPotocki.VanillaFactionsExpanded.Core</packageId>
       <displayName>Vanilla Expanded Framework</displayName>
       <steamWorkshopUrl>steam://url/CommunityFilePage/2023507013</steamWorkshopUrl>
+    </li>
+    <li>
+      <packageId>LicensedLeaf.AnimeBossSummon.Core</packageId>
+      <displayName>Anime Boss Summon: Core</displayName>
+      <downloadUrl>https://github.com/LicensedLeaf/Rimworld-Anime-Mod-Core</downloadUrl>
     </li>
   </modDependencies>
   <loadAfter>
@@ -31,9 +36,10 @@
     <li>Ludeon.RimWorld.Odyssey</li>
     <li>OskarPotocki.VanillaFactionsExpanded.Core</li>
     <li>nals.facialanimation</li>
+    <li>barbariank.hoomancute</li>
+    <li>LicensedLeaf.AnimeBossSummon.Core</li>
   </loadAfter>
   <incompatibleWith>
-    <li>Teo.AnimeBossSummon.Core</li>
     <li>Teo.AnimeBossSummon.MHA</li>
   </incompatibleWith>
 </ModMetaData>
