@@ -165,6 +165,12 @@
     <designatorDropdown>MHA_Plushies</designatorDropdown>
     <designationCategory>MHA_Props</designationCategory>
     <uiOrder>60</uiOrder>
+    <!-- Out of sight until she has been summoned: no build menu entry, no trader stock. -->
+    <tradeability>Sellable</tradeability>
+    <placeWorkers><li>AnimeBossSummon.PlaceWorker_HeroMet</li></placeWorkers>
+    <modExtensions>
+      <li Class="AnimeBossSummon.HeroMetExtension"><hero>MHA_Hero_Toki</hero></li>
+    </modExtensions>
   </ThingDef>
 
 </Defs>
