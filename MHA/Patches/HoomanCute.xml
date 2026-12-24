@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Hooman Cute gives people legs, so the costume trousers need to be drawn. The plain game has no art for them. -->
+  <Operation Class="PatchOperationFindMod">
+    <mods><li>Hooman cute</li></mods>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[@Name="MHA_HeroLegsBase" or @Name="MHA_VillainLegsBase"]/apparel</xpath>
+      <value>
+        <wornGraphicPath>Things/Pawn/Humanlike/Apparel/Pants/Pants</wornGraphicPath>
+      </value>
+    </match>
+  </Operation>
+
+  <!-- Its trousers for women are shorts, so the women of the cast get long ones. -->
+  <Operation Class="PatchOperationFindMod">
+    <mods><li>Hooman cute</li></mods>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="MHA_Legs_Uraraka" or defName="MHA_Legs_Yaoyorozu" or defName="MHA_Legs_Midnight" or defName="MHA_Legs_RecoveryGirl" or defName="MHA_Legs_Toga"]</xpath>
+          <value>
+            <apparel>
+              <wornGraphicPath>Things/Pawn/Humanlike/MHA_Gear/MHA_Trousers</wornGraphicPath>
+            </apparel>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="MHA_Trousers"]/apparel</xpath>
+          <value>
+            <wornGraphicPath>Things/Pawn/Humanlike/MHA_Gear/MHA_Trousers</wornGraphicPath>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+</Patch>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <FactionDef ParentName="FactionBase">
+    <defName>MHA_LeagueOfVillains</defName>
+    <label>League of Villains</label>
+    <description>Criminals, outcasts and monsters gathered around one man's grudge against hero society.</description>
+    <fixedName>League of Villains</fixedName>
+    <pawnSingular>villain</pawnSingular>
+    <pawnsPlural>villains</pawnsPlural>
+    <leaderTitle>leader</leaderTitle>
+    <requiredCountAtGameStart>1</requiredCountAtGameStart>
+    <hidden>true</hidden>
+    <permanentEnemy>true</permanentEnemy>
+    <humanlikeFaction>true</humanlikeFaction>
+    <autoFlee>false</autoFlee>
+    <techLevel>Industrial</techLevel>
+    <factionIconPath>World/WorldObjects/Expanding/PirateOutpost</factionIconPath>
+    <colorSpectrum>
+      <li>(0.45, 0.12, 0.3)</li>
+    </colorSpectrum>
+    <allowedCultures>
+      <li>Kriminul</li>
+    </allowedCultures>
+    <backstoryFilters>
+      <li>
+        <categories>
+          <li>Pirate</li>
+        </categories>
+      </li>
+    </backstoryFilters>
+    <allowedArrivalTemperatureRange>-60~60</allowedArrivalTemperatureRange>
+    <maxPawnCostPerTotalPointsCurve>
+      <points>
+        <li>(0, 100)</li>
+        <li>(100000, 10000)</li>
+      </points>
+    </maxPawnCostPerTotalPointsCurve>
+    <pawnGroupMakers>
+      <li>
+        <kindDef>Combat</kindDef>
+        <options>
+          <MHA_LoV_Thug>10</MHA_LoV_Thug>
+          <MHA_LoV_Gunman>8</MHA_LoV_Gunman>
+        </options>
+      </li>
+    </pawnGroupMakers>
+  </FactionDef>
+
+</Defs>

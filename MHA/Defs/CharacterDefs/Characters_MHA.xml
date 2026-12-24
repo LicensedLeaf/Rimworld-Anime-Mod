@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <AnimeBossSummon.HeroDef>
+    <defName>MHA_Hero_Deku</defName>
+    <label>Izuku "Deku" Midoriya</label>
+    <tagline>Main hero. Fast melee striker with crowd-clearing smashes.</tagline>
+    <description>The student who inherited One For All. He runs toward danger before his head catches up, and takes notes about it afterwards.</description>
+    <order>1</order>
+    <anchor>true</anchor>
+    <pawnKind>MHA_Kind_Hero</pawnKind>
+    <outfit>
+      <li><apparel>Apparel_CollarShirt</apparel><color>(236, 236, 238)</color></li>
+      <li><apparel>Apparel_Pants</apparel><color>(44, 62, 72)</color></li>
+      <li><apparel>Apparel_Jacket</apparel><color>(150, 156, 162)</color></li>
+    </outfit>
+    <costume>
+      <li><apparel>MHA_Suit_Deku</apparel></li>
+      <li><apparel>MHA_Legs_Deku</apparel></li>
+      <li><apparel>MHA_Outer_Deku</apparel></li>
+      <li><apparel>MHA_Gear_Deku</apparel></li>
+    </costume>
+    <civilianName>Midoriya</civilianName>
+    <eyeColors><li>(60, 150, 90)</li></eyeColors>
+    <firstName>Izuku</firstName>
+    <nickName>Deku</nickName>
+    <lastName>Midoriya</lastName>
+    <gender>Male</gender>
+    <age>18</age>
+    <childhood>MHA_Deku_Child</childhood>
+    <adulthood>MHA_Deku_Adult</adulthood>
+    <hair>MHA_Hair_Deku</hair>
+    <hairColor>(32, 78, 56)</hairColor>
+    <skinColor>(240, 205, 178)</skinColor>
+    <bodyType>Male</bodyType>
+    <traits>
+      <Kind>0</Kind>
+      <Industriousness>2</Industriousness>
+      <Nerves>2</Nerves>
+    </traits>
+    <skills>
+      <li><skill>Melee</skill><level>13</level><passion>Major</passion></li>
+      <li><skill>Intellectual</skill><level>10</level><passion>Major</passion></li>
+      <li><skill>Social</skill><level>7</level><passion>Minor</passion></li>
+      <li><skill>Construction</skill><level>6</level></li>
+      <li><skill>Mining</skill><level>7</level></li>
+      <li><skill>Medicine</skill><level>5</level></li>
+      <li><skill>Cooking</skill><level>4</level></li>
+    </skills>
+    <quirkGene>MHA_Quirk_OneForAll</quirkGene>
+    <quirkLevel>3</quirkLevel>
+  </AnimeBossSummon.HeroDef>
+
+  <AnimeBossSummon.HeroDef>
+    <defName>MHA_Hero_Aizawa</defName>
+    <label>Shota Aizawa, Eraser Head</label>
+    <tagline>Featured hero. Shuts bosses down and drags them out of position.</tagline>
+    <description>A pro hero who works in the shadows and teaches in a sleeping bag. One look from him turns the strongest villain into just another person in a fight.</description>
+    <order>2</order>
+    <featured>true</featured>
+    <pawnKind>MHA_Kind_Hero</pawnKind>
+    <outfit>
+      <li><apparel>Apparel_BasicShirt</apparel><color>(38, 38, 44)</color></li>
+      <li><apparel>Apparel_Pants</apparel><color>(38, 38, 44)</color></li>
+    </outfit>
+    <costume>
+      <li><apparel>MHA_Suit_Aizawa</apparel></li>
+      <li><apparel>MHA_Legs_Aizawa</apparel></li>
+      <li><apparel>MHA_Outer_Aizawa</apparel></li>
+      <li><apparel>MHA_Gear_Aizawa</apparel></li>
+    </costume>
+    <civilianName>Aizawa</civilianName>
+    <eyeColors><li>(150, 34, 34)</li></eyeColors>
+    <firstName>Shota</firstName>
+    <nickName>Eraser Head</nickName>
+    <lastName>Aizawa</lastName>
+    <gender>Male</gender>
+    <age>31</age>
+    <childhood>MHA_Aizawa_Child</childhood>
+    <adulthood>MHA_Aizawa_Adult</adulthood>
+    <hair>MHA_Hair_Aizawa</hair>
+    <hairColor>(24, 24, 28)</hairColor>
+    <skinColor>(236, 204, 180)</skinColor>
+    <beard>Stubble</beard>
+    <bodyType>Male</bodyType>
+    <traits>
+      <NightOwl>0</NightOwl>
+      <Nimble>0</Nimble>
+      <Ascetic>0</Ascetic>
+    </traits>
+    <skills>
+      <li><skill>Melee</skill><level>15</level><passion>Major</passion></li>
+      <li><skill>Intellectual</skill><level>11</level><passion>Minor</passion></li>
+      <li><skill>Animals</skill><level>8</level><passion>Major</passion></li>
+      <li><skill>Medicine</skill><level>8</level></li>
+      <li><skill>Shooting</skill><level>6</level></li>
+      <li><skill>Social</skill><level>5</level></li>
+      <li><skill>Crafting</skill><level>6</level></li>
+    </skills>
+    <quirkGene>MHA_Quirk_Erasure</quirkGene>
+    <quirkLevel>3</quirkLevel>
+  </AnimeBossSummon.HeroDef>
+
+  <AnimeBossSummon.CharacterDef>
+    <defName>MHA_Boss_Shigaraki</defName>
+    <label>Tomura Shigaraki</label>
+    <pawnKind>MHA_Kind_Villain</pawnKind>
+    <outfit>
+      <li><apparel>MHA_Suit_Shigaraki</apparel></li>
+      <li><apparel>MHA_Legs_Shigaraki</apparel></li>
+      <li><apparel>MHA_Outer_Shigaraki</apparel></li>
+      <li><apparel>MHA_Gear_Shigaraki</apparel></li>
+    </outfit>
+    <eyeColors><li>(190, 40, 40)</li></eyeColors>
+    <firstName>Tomura</firstName>
+    <nickName>Shigaraki</nickName>
+    <lastName>Shigaraki</lastName>
+    <gender>Male</gender>
+    <age>21</age>
+    <childhood>MHA_Shigaraki_Child</childhood>
+    <adulthood>MHA_Shigaraki_Adult</adulthood>
+    <hair>MHA_Hair_Shigaraki</hair>
+    <hairColor>(168, 188, 204)</hairColor>
+    <skinColor>(222, 205, 196)</skinColor>
+    <bodyType>Thin</bodyType>
+    <traits>
+      <Psychopath>0</Psychopath>
+      <Bloodlust>0</Bloodlust>
+    </traits>
+    <skills>
+      <li><skill>Melee</skill><level>16</level><passion>Major</passion></li>
+    </skills>
+    <quirkGene>MHA_Quirk_Decay</quirkGene>
+    <quirkLevel>5</quirkLevel>
+  </AnimeBossSummon.CharacterDef>
+
+  <AnimeBossSummon.RaidArcDef>
+    <defName>MHA_Arc_LeagueAttack</defName>
+    <label>League of Villains attack</label>
+    <tier>1</tier>
+    <faction>MHA_LeagueOfVillains</faction>
+    <boss>MHA_Boss_Shigaraki</boss>
+    <guards>
+      <li>
+        <kind>MHA_LoV_Nomu</kind>
+        <count>1</count>
+      </li>
+    </guards>
+    <escorts>
+      <li>
+        <kind>MHA_LoV_Thug</kind>
+        <weight>10</weight>
+      </li>
+      <li>
+        <kind>MHA_LoV_Gunman</kind>
+        <weight>8</weight>
+      </li>
+    </escorts>
+    <requiredHeroes>
+      <li>MHA_Hero_Deku</li>
+    </requiredHeroes>
+    <requiredHeroCount>2</requiredHeroCount>
+    <minDays>12</minDays>
+    <pointsFactor>1.4</pointsFactor>
+    <escortPoints>300~5000</escortPoints>
+    <rewardShards>30</rewardShards>
+    <warningText>Word of your heroes has spread to the wrong people. The League of Villains is gathering, and Tomura Shigaraki means to lead them here himself.\n\nExpect them in about {0}. They will bring a Nomu: a brute that shrugs off gunfire and heals quickly. Aizawa's Erasure makes Shigaraki far easier to bring down.</warningText>
+    <arrivalText>Tomura Shigaraki has arrived with a Nomu and the League of Villains.\n\nThey will fight on for as long as he stands. Do not let Shigaraki touch anyone: his Decay ignores most armor.</arrivalText>
+    <victoryText>Shigaraki has fallen, and what is left of the League has lost its leader.\n\nHe was carrying {0} summon shards.</victoryText>
+  </AnimeBossSummon.RaidArcDef>
+
+</Defs>

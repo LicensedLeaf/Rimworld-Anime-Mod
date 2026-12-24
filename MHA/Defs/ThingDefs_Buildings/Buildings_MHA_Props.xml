@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- U.A. Hero Banner (Wall/Floor Display) -->
+  <ThingDef ParentName="BuildingBase">
+    <defName>MHA_WallBanner_UA</defName>
+    <label>U.A. academy banner</label>
+    <description>A crisp banner bearing the U.A. Hero Course crest. Inspires hope and discipline in any room.</description>
+    <graphicData>
+      <texPath>Things/Building/MHA/Banner_UA</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1, 2)</drawSize>
+      <drawOffset>(0, 0, 0.4)</drawOffset>
+    </graphicData>
+    <altitudeLayer>BuildingOnTop</altitudeLayer>
+    <passability>Standable</passability>
+    <fillPercent>0.15</fillPercent>
+    <rotatable>false</rotatable>
+    <statBases>
+      <MaxHitPoints>80</MaxHitPoints>
+      <WorkToBuild>900</WorkToBuild>
+      <Mass>3</Mass>
+      <Beauty>18</Beauty>
+      <Flammability>1.0</Flammability>
+    </statBases>
+    <costList>
+      <Cloth>35</Cloth>
+      <Steel>10</Steel>
+    </costList>
+    <designationCategory>Furniture</designationCategory>
+  </ThingDef>
+
+  <!-- League of Villains Banner -->
+  <ThingDef ParentName="BuildingBase">
+    <defName>MHA_WallBanner_LoV</defName>
+    <label>league of villains banner</label>
+    <description>A grim, tattered emblem of the League of Villains, frequently found in hostile strongholds.</description>
+    <graphicData>
+      <texPath>Things/Building/MHA/Banner_LoV</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1, 2)</drawSize>
+      <drawOffset>(0, 0, 0.4)</drawOffset>
+    </graphicData>
+    <altitudeLayer>BuildingOnTop</altitudeLayer>
+    <passability>Standable</passability>
+    <fillPercent>0.15</fillPercent>
+    <rotatable>false</rotatable>
+    <statBases>
+      <MaxHitPoints>80</MaxHitPoints>
+      <WorkToBuild>900</WorkToBuild>
+      <Mass>3</Mass>
+      <Beauty>8</Beauty>
+      <Flammability>1.0</Flammability>
+    </statBases>
+    <costList>
+      <Cloth>35</Cloth>
+      <Steel>10</Steel>
+    </costList>
+    <designationCategory>Furniture</designationCategory>
+  </ThingDef>
+
+  <!-- U.A. Agency Table (1x2) -->
+  <ThingDef ParentName="TableGatherSpotBase">
+    <defName>MHA_Table_UA</defName>
+    <label>hero agency table (1x2)</label>
+    <description>A sleek tactical briefing and dining table styled after a modern hero agency.</description>
+    <graphicData>
+      <!-- Placeholder: vanilla 1x2 table. Final art: Things/Building/MHA/Table_UA_1x2 -->
+      <texPath>Things/Building/Furniture/Table1x2</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(3, 4)</drawSize>
+    </graphicData>
+    <size>(1, 2)</size>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+      <WorkToBuild>1600</WorkToBuild>
+      <Mass>12</Mass>
+      <Beauty>10</Beauty>
+      <Flammability>0.5</Flammability>
+    </statBases>
+    <costList>
+      <Steel>35</Steel>
+      <WoodLog>20</WoodLog>
+    </costList>
+    <designationCategory>Furniture</designationCategory>
+  </ThingDef>
+
+  <!-- Hero Briefing Chair -->
+  <ThingDef ParentName="ArtableFurnitureBase">
+    <defName>MHA_Chair_UA</defName>
+    <label>hero agency chair</label>
+    <description>An ergonomic steel-framed chair built for long strategy briefings and quick deployment.</description>
+    <graphicData>
+      <texPath>Things/Building/Furniture/DiningChair</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(1, 1)</drawSize>
+    </graphicData>
+    <altitudeLayer>Building</altitudeLayer>
+    <statBases>
+      <MaxHitPoints>90</MaxHitPoints>
+      <WorkToBuild>1200</WorkToBuild>
+      <Mass>6</Mass>
+      <Beauty>6</Beauty>
+      <Comfort>0.82</Comfort>
+      <Flammability>0.4</Flammability>
+    </statBases>
+    <costList>
+      <Steel>25</Steel>
+      <Cloth>15</Cloth>
+    </costList>
+    <building>
+      <isSittable>true</isSittable>
+    </building>
+    <designationCategory>Furniture</designationCategory>
+  </ThingDef>
+
+</Defs>

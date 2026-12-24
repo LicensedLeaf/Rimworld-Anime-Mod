@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <GeneDef Name="MHA_QuirkBase" Abstract="True">
+    <geneClass>AnimeBossSummon.Gene_Quirk</geneClass>
+    <displayCategory>Violence</displayCategory>
+    <biostatCpx>0</biostatCpx>
+    <biostatMet>0</biostatMet>
+    <selectionWeight>0</selectionWeight>
+    <canGenerateInGeneSet>false</canGenerateInGeneSet>
+    <passOnDirectly>false</passOnDirectly>
+    <displayOrderInCategory>900</displayOrderInCategory>
+  </GeneDef>
+
+  <GeneDef ParentName="MHA_QuirkBase">
+    <defName>MHA_Quirk_OneForAll</defName>
+    <label>one for all</label>
+    <description>A Quirk passed from hero to hero, storing the strength of everyone who carried it.</description>
+    <iconPath>UI/Genes/MHA_OneForAll</iconPath>
+    <modExtensions>
+      <li Class="AnimeBossSummon.QuirkExtension">
+        <resourceLabel>stamina</resourceLabel>
+        <barColor>(0.2, 0.62, 0.38)</barColor>
+        <regenPerSecond>1.5</regenPerSecond>
+        <passives>
+          <li>MHA_Passive_OFA_Vanguard</li>
+        </passives>
+        <powers>
+          <li><ability>MHA_FullCowling</ability><level>1</level></li>
+          <li><ability>MHA_ShootStyle</ability><level>2</level></li>
+          <li><ability>MHA_DelawareSmash</ability><level>3</level></li>
+          <li><ability>MHA_Blackwhip</ability><level>5</level></li>
+          <li><ability>MHA_DetroitSmash</ability><level>7</level></li>
+        </powers>
+      </li>
+    </modExtensions>
+  </GeneDef>
+
+  <GeneDef ParentName="MHA_QuirkBase">
+    <defName>MHA_Quirk_Erasure</defName>
+    <label>erasure</label>
+    <description>A Quirk that switches off other people's powers for as long as its bearer keeps looking. The bearer's own eyes pay the price.</description>
+    <iconPath>UI/Genes/MHA_Erasure</iconPath>
+    <modExtensions>
+      <li Class="AnimeBossSummon.QuirkExtension">
+        <resourceLabel>focus</resourceLabel>
+        <barColor>(0.68, 0.2, 0.22)</barColor>
+        <regenPerSecond>1.3</regenPerSecond>
+        <passives>
+          <li>MHA_Passive_Erasure_Reflexes</li>
+        </passives>
+        <powers>
+          <li><ability>MHA_Erasure</ability><level>1</level></li>
+          <li><ability>MHA_CaptureWeapon</ability><level>2</level></li>
+          <li><ability>MHA_ClothSwing</ability><level>3</level></li>
+          <li><ability>MHA_MassErasure</ability><level>6</level></li>
+        </powers>
+      </li>
+    </modExtensions>
+  </GeneDef>
+
+  <GeneDef ParentName="MHA_QuirkBase">
+    <defName>MHA_Quirk_Decay</defName>
+    <label>decay</label>
+    <description>A Quirk that crumbles whatever its bearer touches with all five fingers.</description>
+    <iconPath>UI/Genes/MHA_Decay</iconPath>
+    <modExtensions>
+      <li Class="AnimeBossSummon.QuirkExtension">
+        <resourceLabel>malice</resourceLabel>
+        <barColor>(0.45, 0.22, 0.4)</barColor>
+        <regenPerSecond>2</regenPerSecond>
+        <passives>
+          <li>MHA_Passive_Decay_Threat</li>
+        </passives>
+        <powers>
+          <li><ability>MHA_DecayWave</ability><level>1</level></li>
+          <li><ability>MHA_DecayCollapse</ability><level>5</level></li>
+        </powers>
+      </li>
+    </modExtensions>
+  </GeneDef>
+
+  <GeneDef ParentName="MHA_QuirkBase">
+    <defName>MHA_Quirk_Nomu</defName>
+    <label>stacked quirks</label>
+    <description>Shock absorption, super regeneration and raw strength, forced into one body.</description>
+    <iconPath>UI/Icons/Genes/Gene_TotalHealing</iconPath>
+    <modExtensions>
+      <li Class="AnimeBossSummon.QuirkExtension">
+        <resourceLabel>power</resourceLabel>
+        <regenPerSecond>2</regenPerSecond>
+        <passives>
+          <li>MHA_Passive_Nomu</li>
+        </passives>
+        <powers>
+          <li><ability>MHA_NomuPounce</ability><level>1</level></li>
+        </powers>
+      </li>
+    </modExtensions>
+  </GeneDef>
+
+</Defs>

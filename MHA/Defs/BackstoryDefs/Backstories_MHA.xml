@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <BackstoryDef Name="MHA_BackstoryBase" Abstract="True">
+    <shuffleable>false</shuffleable>
+    <spawnCategories>
+      <li>MHA_Unique</li>
+    </spawnCategories>
+  </BackstoryDef>
+
+  <BackstoryDef ParentName="MHA_BackstoryBase">
+    <defName>MHA_Deku_Child</defName>
+    <slot>Childhood</slot>
+    <title>quirkless fanboy</title>
+    <titleShort>fanboy</titleShort>
+    <description>[PAWN_nameDef] was born without a Quirk in a world where nearly everyone has one. [PAWN_pronoun] filled notebook after notebook with hero analysis anyway, and never stopped wanting to save people.</description>
+    <skillGains>
+      <Intellectual>4</Intellectual>
+      <Artistic>2</Artistic>
+    </skillGains>
+  </BackstoryDef>
+
+  <BackstoryDef ParentName="MHA_BackstoryBase">
+    <defName>MHA_Deku_Adult</defName>
+    <slot>Adulthood</slot>
+    <title>inheritor of One For All</title>
+    <titleShort>hero</titleShort>
+    <description>Chosen by the greatest hero alive, [PAWN_nameDef] trained until [PAWN_possessive] body could hold a borrowed power. It broke [PAWN_possessive] bones more than once. [PAWN_pronoun] kept going.</description>
+    <skillGains>
+      <Melee>6</Melee>
+      <Social>2</Social>
+    </skillGains>
+  </BackstoryDef>
+
+  <BackstoryDef ParentName="MHA_BackstoryBase">
+    <defName>MHA_Aizawa_Child</defName>
+    <slot>Childhood</slot>
+    <title>rooftop student</title>
+    <titleShort>student</titleShort>
+    <description>[PAWN_nameDef] spent [PAWN_possessive] school years eating lunch on the roof with loud friends [PAWN_pronoun] pretended to find annoying, quietly feeding any stray cat that asked.</description>
+    <skillGains>
+      <Animals>3</Animals>
+      <Intellectual>2</Intellectual>
+    </skillGains>
+  </BackstoryDef>
+
+  <BackstoryDef ParentName="MHA_BackstoryBase">
+    <defName>MHA_Aizawa_Adult</defName>
+    <slot>Adulthood</slot>
+    <title>Eraser Head, homeroom teacher</title>
+    <titleShort>Eraser Head</titleShort>
+    <description>An underground hero who avoids cameras, and a teacher who expels students to keep them alive. [PAWN_nameDef] looks permanently exhausted, and would throw [PAWN_objective]self in front of a villain for any one of [PAWN_possessive] class.</description>
+    <skillGains>
+      <Melee>6</Melee>
+      <Intellectual>3</Intellectual>
+      <Medicine>2</Medicine>
+    </skillGains>
+  </BackstoryDef>
+
+  <BackstoryDef ParentName="MHA_BackstoryBase">
+    <defName>MHA_Shigaraki_Child</defName>
+    <slot>Childhood</slot>
+    <title>the boy nobody helped</title>
+    <titleShort>lost boy</titleShort>
+    <description>Everything [PAWN_nameDef] touched fell apart, including [PAWN_possessive] home. [PAWN_pronoun] walked the streets for days, and not one passer-by stopped.</description>
+  </BackstoryDef>
+
+  <BackstoryDef ParentName="MHA_BackstoryBase">
+    <defName>MHA_Shigaraki_Adult</defName>
+    <slot>Adulthood</slot>
+    <title>leader of the League of Villains</title>
+    <titleShort>villain</titleShort>
+    <description>Raised to hate by someone who found that useful, [PAWN_nameDef] treats the world as a game [PAWN_pronoun] means to end.</description>
+    <skillGains>
+      <Melee>8</Melee>
+    </skillGains>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>MHA_Nomu_Child</defName>
+    <slot>Childhood</slot>
+    <title>erased</title>
+    <titleShort>erased</titleShort>
+    <description>Whoever [PAWN_nameDef] used to be is gone.</description>
+    <shuffleable>true</shuffleable>
+    <spawnCategories>
+      <li>MHA_Nomu</li>
+    </spawnCategories>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>MHA_Nomu_Adult</defName>
+    <slot>Adulthood</slot>
+    <title>nomu</title>
+    <titleShort>nomu</titleShort>
+    <description>A living weapon assembled in a hidden laboratory. It obeys orders and nothing else.</description>
+    <shuffleable>true</shuffleable>
+    <bodyTypeGlobal>Hulk</bodyTypeGlobal>
+    <spawnCategories>
+      <li>MHA_Nomu</li>
+    </spawnCategories>
+    <skillGains>
+      <Melee>10</Melee>
+    </skillGains>
+  </BackstoryDef>
+
+</Defs>

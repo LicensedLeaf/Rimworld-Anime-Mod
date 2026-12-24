@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Hero Society Meme -->
+  <MemeDef>
+    <defName>MHA_HeroSociety</defName>
+    <label>hero society</label>
+    <description>Those gifted with Quirks have a sacred duty to protect the weak, uphold justice, and push beyond their limits—Plus Ultra!</description>
+    <iconPath>UI/Memes/MHA_HeroSociety</iconPath>
+    <groupDef>Misc</groupDef>
+    <impact>2</impact>
+    <renderOrder>110</renderOrder>
+    <requireOne>
+      <li>
+        <li>MHA_Heroism_Required</li>
+        <li>MHA_Heroism_Respected</li>
+      </li>
+      <li>
+        <li>MHA_QuirkLaw_Regulated</li>
+      </li>
+    </requireOne>
+    <exclusionTags>
+      <li>MHA_Alignment</li>
+    </exclusionTags>
+    <generalRules>
+      <rulesStrings>
+        <li>memeAdjective->heroic</li>
+        <li>memeAdjective->righteous</li>
+        <li>memeCreed->code</li>
+        <li>memeCreed->agency</li>
+        <li>memeConcept->justice</li>
+        <li>memeLeaderNoun->symbol</li>
+        <li>memeLeaderAdjective->number one</li>
+      </rulesStrings>
+    </generalRules>
+  </MemeDef>
+
+  <!-- Villain Liberation Meme -->
+  <MemeDef>
+    <defName>MHA_VillainLiberation</defName>
+    <label>quirk liberation</label>
+    <description>Society's chains are lies. The strong rule by Quirk alone, and the weak exist to serve or be swept aside.</description>
+    <iconPath>UI/Memes/MHA_VillainLiberation</iconPath>
+    <groupDef>Misc</groupDef>
+    <impact>2</impact>
+    <renderOrder>111</renderOrder>
+    <requireOne>
+      <li>
+        <li>MHA_QuirkLaw_Unchained</li>
+      </li>
+      <li>
+        <li>MHA_Heroism_Despised</li>
+      </li>
+    </requireOne>
+    <exclusionTags>
+      <li>MHA_Alignment</li>
+    </exclusionTags>
+    <generalRules>
+      <rulesStrings>
+        <li>memeAdjective->liberated</li>
+        <li>memeAdjective->ruthless</li>
+        <li>memeCreed->syndicate</li>
+        <li>memeCreed->league</li>
+        <li>memeConcept->dominance</li>
+        <li>memeLeaderNoun->overlord</li>
+        <li>memeLeaderAdjective->awakened</li>
+      </rulesStrings>
+    </generalRules>
+  </MemeDef>
+
+</Defs>

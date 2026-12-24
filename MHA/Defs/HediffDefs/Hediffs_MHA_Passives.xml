@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Deku: One For All (Combat + Work Ethic) -->
+  <HediffDef>
+    <defName>MHA_Passive_OFA_Vanguard</defName>
+    <label>one for all (passive)</label>
+    <description>A stockpiled Quirk granting explosive physical output, rapid movement, and tireless hero work ethic. Stacks with active psycasts.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <comps>
+      <li Class="HediffCompProperties_VerbGiver">
+        <tools>
+          <li>
+            <label>smash</label>
+            <capacities>
+              <li>Blunt</li>
+            </capacities>
+            <power>17</power>
+            <armorPenetration>0.35</armorPenetration>
+            <cooldownTime>1.8</cooldownTime>
+            <soundMeleeHit>MeleeHit_BionicPunch</soundMeleeHit>
+            <soundMeleeMiss>MeleeMiss_BionicPunch</soundMeleeMiss>
+          </li>
+        </tools>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <label>base</label>
+        <statOffsets>
+          <MeleeDamageFactor>0.35</MeleeDamageFactor>
+          <MoveSpeed>1.4</MoveSpeed>
+          <WorkSpeedGlobal>0.20</WorkSpeedGlobal>
+          <PainShockThreshold>0.25</PainShockThreshold>
+        </statOffsets>
+        <capMods>
+          <li>
+            <capacity>Moving</capacity>
+            <offset>0.20</offset>
+          </li>
+          <li>
+            <capacity>Manipulation</capacity>
+            <offset>0.15</offset>
+          </li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <!-- Shota Aizawa: Erasure & Underground Reflexes -->
+  <HediffDef>
+    <defName>MHA_Passive_Erasure_Reflexes</defName>
+    <label>erasure reflexes (passive)</label>
+    <description>Hyper-focused combat awareness and underground discipline. Excels at precision takedowns, dodging, and focused research/crafting.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <comps>
+      <li Class="HediffCompProperties_VerbGiver">
+        <tools>
+          <li>
+            <label>capture weapon</label>
+            <capacities>
+              <li>Blunt</li>
+            </capacities>
+            <power>13</power>
+            <armorPenetration>0.25</armorPenetration>
+            <cooldownTime>1.6</cooldownTime>
+            <soundMeleeHit>MeleeHit_BionicPunch</soundMeleeHit>
+            <soundMeleeMiss>MeleeMiss_BionicPunch</soundMeleeMiss>
+          </li>
+        </tools>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <label>underground</label>
+        <statOffsets>
+          <MeleeDodgeChance>18</MeleeDodgeChance>
+          <AimingDelayFactor>-0.20</AimingDelayFactor>
+          <ResearchSpeed>0.25</ResearchSpeed>
+        </statOffsets>
+        <capMods>
+          <li>
+            <capacity>Sight</capacity>
+            <offset>0.15</offset>
+          </li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <!-- Example Tier 1 Boss Passive: Decay Aura (Punishing Raid Tuning) -->
+  <HediffDef>
+    <defName>MHA_Passive_Decay_Threat</defName>
+    <label>decay resonance (boss)</label>
+    <description>An oppressive Quirk signature that hardens the bearer against suppression and amplifies close-quarters lethality.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>true</isBad>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <comps>
+      <li Class="HediffCompProperties_VerbGiver">
+        <tools>
+          <li>
+            <label>decaying touch</label>
+            <capacities>
+              <li>Blunt</li>
+            </capacities>
+            <power>18</power>
+            <armorPenetration>0.7</armorPenetration>
+            <cooldownTime>2</cooldownTime>
+            <extraMeleeDamages>
+              <li>
+                <def>AcidBurn</def>
+                <amount>8</amount>
+              </li>
+            </extraMeleeDamages>
+            <soundMeleeHit>MeleeHit_BionicPunch</soundMeleeHit>
+            <soundMeleeMiss>MeleeMiss_BionicPunch</soundMeleeMiss>
+          </li>
+        </tools>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <label>awakened</label>
+        <statOffsets>
+          <MeleeDamageFactor>0.50</MeleeDamageFactor>
+          <ArmorRating_Sharp>0.25</ArmorRating_Sharp>
+          <IncomingDamageFactor>-0.20</IncomingDamageFactor>
+        </statOffsets>
+        <statFactors>
+          <IncomingDamageFactor>0.6</IncomingDamageFactor>
+          <StaggerDurationFactor>0.4</StaggerDurationFactor>
+        </statFactors>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <!-- Nomu: brute strength, shock absorption and regeneration -->
+  <HediffDef>
+    <defName>MHA_Passive_Nomu</defName>
+    <label>engineered nomu body</label>
+    <description>A corpse rebuilt to hold several Quirks at once. It absorbs impacts, closes its wounds in moments, and feels nothing.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <comps>
+      <li Class="HediffCompProperties_VerbGiver">
+        <tools>
+          <li>
+            <label>crushing blow</label>
+            <capacities>
+              <li>Blunt</li>
+            </capacities>
+            <power>24</power>
+            <armorPenetration>0.5</armorPenetration>
+            <cooldownTime>2.2</cooldownTime>
+            <soundMeleeHit>MeleeHit_BionicPunch</soundMeleeHit>
+            <soundMeleeMiss>MeleeMiss_BionicPunch</soundMeleeMiss>
+          </li>
+        </tools>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <regeneration>120</regeneration>
+        <painFactor>0</painFactor>
+        <statOffsets>
+          <MoveSpeed>0.6</MoveSpeed>
+        </statOffsets>
+        <statFactors>
+          <IncomingDamageFactor>0.45</IncomingDamageFactor>
+          <StaggerDurationFactor>0</StaggerDurationFactor>
+        </statFactors>
+      </li>
+    </stages>
+  </HediffDef>
+
+</Defs>

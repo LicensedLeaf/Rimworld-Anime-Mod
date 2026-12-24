@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Named characters. Their look, skills and Quirk come from the CharacterDefs. -->
+
+  <PawnKindDef Name="MHA_NamedBase" Abstract="True">
+    <race>Human</race>
+    <defaultFactionDef>PlayerColony</defaultFactionDef>
+    <combatPower>200</combatPower>
+    <itemQuality>Good</itemQuality>
+    <gearHealthRange>1~1</gearHealthRange>
+    <apparelMoney>0~0</apparelMoney>
+    <apparelAllowHeadgearChance>0</apparelAllowHeadgearChance>
+    <apparelIgnoreSeasons>true</apparelIgnoreSeasons>
+    <weaponMoney>0~0</weaponMoney>
+    <techHediffsChance>0</techHediffsChance>
+    <chemicalAddictionChance>0</chemicalAddictionChance>
+    <allowOldAgeInjuries>false</allowOldAgeInjuries>
+    <initialWillRange>8~10</initialWillRange>
+    <initialResistanceRange>30~40</initialResistanceRange>
+  </PawnKindDef>
+
+  <!-- Shared by everyone whose clothes are set in their CharacterDef -->
+  <PawnKindDef ParentName="MHA_NamedBase">
+    <defName>MHA_Kind_Hero</defName>
+    <label>hero</label>
+  </PawnKindDef>
+
+  <PawnKindDef ParentName="MHA_NamedBase">
+    <defName>MHA_Kind_Villain</defName>
+    <label>villain leader</label>
+    <defaultFactionDef>MHA_LeagueOfVillains</defaultFactionDef>
+    <combatPower>400</combatPower>
+    <ignoresPainShock>true</ignoresPainShock>
+    <overrideDeathOnDownedChance>1</overrideDeathOnDownedChance>
+  </PawnKindDef>
+
+  <!-- League of Villains rank and file -->
+
+  <PawnKindDef Name="MHA_LeagueBase" Abstract="True">
+    <race>Human</race>
+    <defaultFactionDef>MHA_LeagueOfVillains</defaultFactionDef>
+    <gearHealthRange>0.6~1</gearHealthRange>
+    <itemQuality>Normal</itemQuality>
+    <apparelTags>
+      <li>IndustrialBasic</li>
+      <li>IndustrialMilitaryBasic</li>
+    </apparelTags>
+    <apparelMoney>300~900</apparelMoney>
+    <apparelAllowHeadgearChance>0.5</apparelAllowHeadgearChance>
+    <techHediffsChance>0.1</techHediffsChance>
+    <techHediffsMoney>300~800</techHediffsMoney>
+    <techHediffsTags>
+      <li>Simple</li>
+    </techHediffsTags>
+    <invNutrition>1</invNutrition>
+    <initialWillRange>1~3</initialWillRange>
+    <initialResistanceRange>10~18</initialResistanceRange>
+  </PawnKindDef>
+
+  <PawnKindDef ParentName="MHA_LeagueBase">
+    <defName>MHA_LoV_Thug</defName>
+    <label>league thug</label>
+    <combatPower>55</combatPower>
+    <weaponMoney>100~600</weaponMoney>
+    <weaponTags>
+      <li>MedievalMeleeDecent</li>
+      <li>NeolithicMeleeBasic</li>
+    </weaponTags>
+    <skills>
+      <li>
+        <skill>Melee</skill>
+        <range>6~11</range>
+      </li>
+    </skills>
+  </PawnKindDef>
+
+  <PawnKindDef ParentName="MHA_LeagueBase">
+    <defName>MHA_LoV_Gunman</defName>
+    <label>league gunman</label>
+    <combatPower>70</combatPower>
+    <weaponMoney>250~600</weaponMoney>
+    <weaponTags>
+      <li>Gun</li>
+      <li>SimpleGun</li>
+    </weaponTags>
+    <skills>
+      <li>
+        <skill>Shooting</skill>
+        <range>6~11</range>
+      </li>
+    </skills>
+  </PawnKindDef>
+
+  <PawnKindDef ParentName="MHA_LeagueBase">
+    <defName>MHA_LoV_Quirked</defName>
+    <label>league villain</label>
+    <combatPower>95</combatPower>
+    <modExtensions>
+      <li Class="AnimeBossSummon.QuirkKindExtension">
+        <quirks>
+          <li>MHA_Quirk_MinorBlast</li>
+          <li>MHA_Quirk_MinorStone</li>
+          <li>MHA_Quirk_MinorSpark</li>
+        </quirks>
+        <level>1~4</level>
+      </li>
+    </modExtensions>
+    <weaponMoney>100~600</weaponMoney>
+    <weaponTags>
+      <li>MedievalMeleeDecent</li>
+      <li>NeolithicMeleeBasic</li>
+    </weaponTags>
+    <skills>
+      <li>
+        <skill>Melee</skill>
+        <range>7~12</range>
+      </li>
+    </skills>
+  </PawnKindDef>
+
+  <PawnKindDef>
+    <defName>MHA_LoV_Nomu</defName>
+    <label>nomu</label>
+    <race>Human</race>
+    <defaultFactionDef>MHA_LeagueOfVillains</defaultFactionDef>
+    <combatPower>350</combatPower>
+    <ignoresPainShock>true</ignoresPainShock>
+    <overrideDeathOnDownedChance>1</overrideDeathOnDownedChance>
+    <appearsRandomlyInCombatGroups>false</appearsRandomlyInCombatGroups>
+    <fixedGender>Male</fixedGender>
+    <forcedHair>Bald</forcedHair>
+    <allowOldAgeInjuries>false</allowOldAgeInjuries>
+    <backstoryFiltersOverride>
+      <li>
+        <categories>
+          <li>MHA_Nomu</li>
+        </categories>
+      </li>
+    </backstoryFiltersOverride>
+    <modExtensions>
+      <li Class="AnimeBossSummon.QuirkKindExtension">
+        <quirks>
+          <li>MHA_Quirk_Nomu</li>
+        </quirks>
+        <level>2~4</level>
+        <fixedName>Nomu</fixedName>
+        <skinColor>(88, 80, 108)</skinColor>
+      </li>
+    </modExtensions>
+    <apparelRequired>
+      <li>Apparel_Pants</li>
+    </apparelRequired>
+    <apparelMoney>0~0</apparelMoney>
+    <apparelIgnoreSeasons>true</apparelIgnoreSeasons>
+    <weaponMoney>0~0</weaponMoney>
+    <initialWillRange>10~10</initialWillRange>
+    <initialResistanceRange>60~60</initialResistanceRange>
+  </PawnKindDef>
+
+</Defs>

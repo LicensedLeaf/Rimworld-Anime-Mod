@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Images come from tools/draw_hair.ps1. The tag is used by nobody else, so random pawns never get these. -->
+<Defs>
+
+  <HairDef>
+    <defName>MHA_Hair_Deku</defName>
+    <label>tousled curls</label>
+    <styleGender>Male</styleGender>
+    <texPath>Things/Pawn/Humanlike/Hairs/MHA_Hair_Deku</texPath>
+    <category>Urban</category>
+    <styleTags>
+      <li>MHA_Named</li>
+    </styleTags>
+  </HairDef>
+
+  <HairDef>
+    <defName>MHA_Hair_Bakugo</defName>
+    <label>explosive spikes</label>
+    <styleGender>Male</styleGender>
+    <texPath>Things/Pawn/Humanlike/Hairs/MHA_Hair_Bakugo</texPath>
+    <category>Urban</category>
+    <styleTags>
+      <li>MHA_Named</li>
+    </styleTags>
+  </HairDef>
+
+  <HairDef>
+    <defName>MHA_Hair_Kirishima</defName>
+    <label>swept-up spikes</label>
+    <styleGender>Male</styleGender>
+    <texPath>Things/Pawn/Humanlike/Hairs/MHA_Hair_Kirishima</texPath>
+    <category>Urban</category>
+    <styleTags>
+      <li>MHA_Named</li>
+    </styleTags>
+  </HairDef>
+
+  <HairDef>
+    <defName>MHA_Hair_Endeavor</defName>
+    <label>flame spikes</label>
+    <styleGender>Male</styleGender>
+    <texPath>Things/Pawn/Humanlike/Hairs/MHA_Hair_Endeavor</texPath>
+    <category>Urban</category>
+    <styleTags>
+      <li>MHA_Named</li>
+    </styleTags>
+  </HairDef>
+
+  <HairDef>
+    <defName>MHA_Hair_AllMight</defName>
+    <label>twin forelocks</label>
+    <styleGender>Male</styleGender>
+    <texPath>Things/Pawn/Humanlike/Hairs/MHA_Hair_AllMight</texPath>
+    <category>Urban</category>
+    <styleTags>
+      <li>MHA_Named</li>
+    </styleTags>
+  </HairDef>
+
+  <HairDef>
+    <defName>MHA_Hair_Todoroki</defName>
+    <label>half and half</label>
+    <styleGender>Male</styleGender>
+    <texPath>Things/Pawn/Humanlike/Hairs/MHA_Hair_Todoroki</texPath>
+    <category>Urban</category>
+    <styleTags>
+      <li>MHA_Named</li>
+    </styleTags>
+  </HairDef>
+
+  <HairDef>
+    <defName>MHA_Hair_Yaoyorozu</defName>
+    <label>spiky high ponytail</label>
+    <styleGender>Female</styleGender>
+    <texPath>Things/Pawn/Humanlike/Hairs/MHA_Hair_Yaoyorozu</texPath>
+    <category>Urban</category>
+    <styleTags>
+      <li>MHA_Named</li>
+    </styleTags>
+  </HairDef>
+
+  <HairDef>
+    <defName>MHA_Hair_Aizawa</defName>
+    <label>shaggy curtain</label>
+    <styleGender>Male</styleGender>
+    <texPath>Things/Pawn/Humanlike/Hairs/MHA_Hair_Aizawa</texPath>
+    <category>Urban</category>
+    <styleTags>
+      <li>MHA_Named</li>
+    </styleTags>
+  </HairDef>
+
+  <HairDef>
+    <defName>MHA_Hair_Uraraka</defName>
+    <label>round bob</label>
+    <styleGender>Female</styleGender>
+    <texPath>Things/Pawn/Humanlike/Hairs/MHA_Hair_Uraraka</texPath>
+    <category>Urban</category>
+    <styleTags>
+      <li>MHA_Named</li>
+    </styleTags>
+  </HairDef>
+
+  <HairDef>
+    <defName>MHA_Hair_Iida</defName>
+    <label>neat side part</label>
+    <styleGender>Male</styleGender>
+    <texPath>Things/Pawn/Humanlike/Hairs/MHA_Hair_Iida</texPath>
+    <category>Urban</category>
+    <styleTags>
+      <li>MHA_Named</li>
+    </styleTags>
+  </HairDef>
+
+  <HairDef>
+    <defName>MHA_Hair_Midnight</defName>
+    <label>wild mane</label>
+    <styleGender>Female</styleGender>
+    <texPath>Things/Pawn/Humanlike/Hairs/MHA_Hair_Midnight</texPath>
+    <category>Urban</category>
+    <styleTags>
+      <li>MHA_Named</li>
+    </styleTags>
+  </HairDef>
+
+  <HairDef>
+    <defName>MHA_Hair_PresentMic</defName>
+    <label>towering crest</label>
+    <styleGender>Male</styleGender>
+    <texPath>Things/Pawn/Humanlike/Hairs/MHA_Hair_PresentMic</texPath>
+    <category>Urban</category>
+    <styleTags>
+      <li>MHA_Named</li>
+    </styleTags>
+  </HairDef>
+
+  <HairDef>
+    <defName>MHA_Hair_Hawks</defName>
+    <label>feathered sweep</label>
+    <styleGender>Male</styleGender>
+    <texPath>Things/Pawn/Humanlike/Hairs/MHA_Hair_Hawks</texPath>
+    <category>Urban</category>
+    <styleTags>
+      <li>MHA_Named</li>
+    </styleTags>
+  </HairDef>
+
+  <HairDef>
+    <defName>MHA_Hair_RecoveryGirl</defName>
+    <label>tidy bun</label>
+    <styleGender>Female</styleGender>
+    <texPath>Things/Pawn/Humanlike/Hairs/MHA_Hair_RecoveryGirl</texPath>
+    <category>Urban</category>
+    <styleTags>
+      <li>MHA_Named</li>
+    </styleTags>
+  </HairDef>
+
+  <HairDef>
+    <defName>MHA_Hair_Shigaraki</defName>
+    <label>unkempt waves</label>
+    <styleGender>Male</styleGender>
+    <texPath>Things/Pawn/Humanlike/Hairs/MHA_Hair_Shigaraki</texPath>
+    <category>Urban</category>
+    <styleTags>
+      <li>MHA_Named</li>
+    </styleTags>
+  </HairDef>
+
+  <HairDef>
+    <defName>MHA_Hair_Stain</defName>
+    <label>ragged mane</label>
+    <styleGender>Male</styleGender>
+    <texPath>Things/Pawn/Humanlike/Hairs/MHA_Hair_Stain</texPath>
+    <category>Urban</category>
+    <styleTags>
+      <li>MHA_Named</li>
+    </styleTags>
+  </HairDef>
+
+  <HairDef>
+    <defName>MHA_Hair_Dabi</defName>
+    <label>jagged spikes</label>
+    <styleGender>Male</styleGender>
+    <texPath>Things/Pawn/Humanlike/Hairs/MHA_Hair_Dabi</texPath>
+    <category>Urban</category>
+    <styleTags>
+      <li>MHA_Named</li>
+    </styleTags>
+  </HairDef>
+
+  <HairDef>
+    <defName>MHA_Hair_Toga</defName>
+    <label>messy twin buns</label>
+    <styleGender>Female</styleGender>
+    <texPath>Things/Pawn/Humanlike/Hairs/MHA_Hair_Toga</texPath>
+    <category>Urban</category>
+    <styleTags>
+      <li>MHA_Named</li>
+    </styleTags>
+  </HairDef>
+
+  <HairDef>
+    <defName>MHA_Hair_Overhaul</defName>
+    <label>clean crop</label>
+    <styleGender>Male</styleGender>
+    <texPath>Things/Pawn/Humanlike/Hairs/MHA_Hair_Overhaul</texPath>
+    <category>Urban</category>
+    <styleTags>
+      <li>MHA_Named</li>
+    </styleTags>
+  </HairDef>
+
+</Defs>

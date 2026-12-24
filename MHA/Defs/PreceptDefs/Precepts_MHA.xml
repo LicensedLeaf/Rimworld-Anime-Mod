@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Issue 1: Heroism Stance -->
+  <IssueDef>
+    <defName>MHA_Heroism</defName>
+    <label>heroism</label>
+  </IssueDef>
+
+  <PreceptDef>
+    <defName>MHA_Heroism_Required</defName>
+    <issue>MHA_Heroism</issue>
+    <label>sacred duty</label>
+    <description>We must always answer calls for help and stand against villains regardless of the odds.</description>
+    <impact>Medium</impact>
+    <associatedMemes>
+      <li>MHA_HeroSociety</li>
+    </associatedMemes>
+    <statOffsets>
+      <SocialImpact>0.10</SocialImpact>
+    </statOffsets>
+  </PreceptDef>
+
+  <PreceptDef>
+    <defName>MHA_Heroism_Respected</defName>
+    <issue>MHA_Heroism</issue>
+    <label>respected</label>
+    <description>Protecting innocents is admirable, though survival and caution remain important.</description>
+    <impact>Low</impact>
+  </PreceptDef>
+
+  <PreceptDef>
+    <defName>MHA_Heroism_Despised</defName>
+    <issue>MHA_Heroism</issue>
+    <label>hypocrisy</label>
+    <description>Self-proclaimed heroes are puppets of a broken system who deserve to be broken.</description>
+    <impact>Medium</impact>
+    <associatedMemes>
+      <li>MHA_VillainLiberation</li>
+    </associatedMemes>
+    <statOffsets>
+      <MeleeDamageFactor>0.08</MeleeDamageFactor>
+    </statOffsets>
+  </PreceptDef>
+
+  <!-- Issue 2: Quirk Usage -->
+  <IssueDef>
+    <defName>MHA_QuirkLaw</defName>
+    <label>quirk usage</label>
+  </IssueDef>
+
+  <PreceptDef>
+    <defName>MHA_QuirkLaw_Regulated</defName>
+    <issue>MHA_QuirkLaw</issue>
+    <label>licensed</label>
+    <description>Extraordinary powers require discipline, oversight, and restraint in public life.</description>
+    <impact>Low</impact>
+    <associatedMemes>
+      <li>MHA_HeroSociety</li>
+    </associatedMemes>
+  </PreceptDef>
+
+  <PreceptDef>
+    <defName>MHA_QuirkLaw_Unchained</defName>
+    <issue>MHA_QuirkLaw</issue>
+    <label>unchained</label>
+    <description>Quirks are a fundamental right—no law should ever restrict how they are unleashed.</description>
+    <impact>Medium</impact>
+    <associatedMemes>
+      <li>MHA_VillainLiberation</li>
+    </associatedMemes>
+    <statOffsets>
+      <PsychicSensitivity>0.15</PsychicSensitivity>
+    </statOffsets>
+  </PreceptDef>
+
+</Defs>
