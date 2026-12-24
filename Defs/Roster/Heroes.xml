@@ -1276,6 +1276,7 @@
       <li><apparel>MHA_Suit_Yaoyorozu</apparel></li>
       <li><apparel>MHA_Legs_Yaoyorozu</apparel></li>
       <li><apparel>MHA_Outer_Yaoyorozu</apparel></li>
+      <li><apparel>MHA_Gear_Yaoyorozu</apparel></li>
     </costume>
     <transform>ABS_Transform_Sparkle</transform>
     <eyeColors><li>(60, 60, 72)</li></eyeColors>

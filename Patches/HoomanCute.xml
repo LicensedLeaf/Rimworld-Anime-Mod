@@ -33,4 +33,15 @@
       </operations>
     </match>
   </Operation>
+
+  <!-- Its bodies are slimmer, so Creati's belt needs to be too. -->
+  <Operation Class="PatchOperationFindMod">
+    <mods><li>Hooman cute</li></mods>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="MHA_Outer_Yaoyorozu"]/apparel/renderNodeProperties/li/texPath</xpath>
+      <value>
+        <texPath>Things/Pawn/Humanlike/MHA_Gear/MHA_Gear_BeltCute</texPath>
+      </value>
+    </match>
+  </Operation>
 </Patch>

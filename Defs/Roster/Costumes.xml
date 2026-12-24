@@ -442,7 +442,7 @@
     <graphicData>
       <texPath>Things/Pawn/Humanlike/Apparel/ShirtButton/ShirtButton</texPath>
       <graphicClass>Graphic_Single</graphicClass>
-      <color>(165, 40, 50)</color>
+      <color>(186, 34, 46)</color>
     </graphicData>
     <equippedStatOffsets>
       <ShootingAccuracyPawn>3</ShootingAccuracyPawn>
@@ -457,20 +457,52 @@
     <graphicData>
       <texPath>Things/Pawn/Humanlike/Apparel/Pants/Pants</texPath>
       <graphicClass>Graphic_Single</graphicClass>
-      <color>(165, 40, 50)</color>
+      <color>(186, 34, 46)</color>
     </graphicData>
   </ThingDef>
   <ThingDef ParentName="MHA_HeroOuterBase">
     <defName>MHA_Outer_Yaoyorozu</defName>
     <label>creation costume (outer layer)</label>
     <graphicData>
-      <texPath>Things/Pawn/Humanlike/Apparel/Cape/Cape</texPath>
+      <texPath>Things/Pawn/Humanlike/Apparel/BodyStrap/BodyStrap</texPath>
       <graphicClass>Graphic_Single</graphicClass>
-      <color>(96, 26, 36)</color>
+      <color>(238, 234, 226)</color>
     </graphicData>
     <apparel>
-      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/Cape/Cape</wornGraphicPath>
       <layers><li>Shell</li></layers>
+      <renderNodeProperties>
+        <li>
+          <nodeClass>PawnRenderNode</nodeClass>
+          <workerClass>AnimeBossSummon.PawnRenderNodeWorker_CostumeBody</workerClass>
+          <parentTagDef>Body</parentTagDef>
+          <texPath>Things/Pawn/Humanlike/MHA_Gear/MHA_Gear_Belt</texPath>
+          <shaderTypeDef>Transparent</shaderTypeDef>
+          <baseLayer>45</baseLayer>
+          <overrideMeshSize>(1.5, 1.5)</overrideMeshSize>
+        </li>
+      </renderNodeProperties>
+    </apparel>
+  </ThingDef>
+  <ThingDef ParentName="MHA_HeroGearBase">
+    <defName>MHA_Gear_Yaoyorozu</defName>
+    <label>creation costume (headgear)</label>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/MHA_Gear/MHA_Gear_Yaoyorozu_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(255, 255, 255)</color>
+    </graphicData>
+    <apparel>
+      <renderSkipFlags><li>None</li></renderSkipFlags>
+      <renderNodeProperties>
+        <li>
+          <nodeClass>PawnRenderNode_AttachmentHead</nodeClass>
+          <workerClass>AnimeBossSummon.PawnRenderNodeWorker_CostumeHead</workerClass>
+          <parentTagDef>Head</parentTagDef>
+          <texPath>Things/Pawn/Humanlike/MHA_Gear/MHA_Gear_Yaoyorozu</texPath>
+          <shaderTypeDef>Transparent</shaderTypeDef>
+          <baseLayer>72</baseLayer>
+        </li>
+      </renderNodeProperties>
     </apparel>
   </ThingDef>
 
