@@ -28,7 +28,7 @@
         <statFactors>
           <MoveSpeed>1.6</MoveSpeed>
           <MeleeCooldownFactor>0.65</MeleeCooldownFactor>
-          <IncomingDamageFactor>0.8</IncomingDamageFactor>
+          <IncomingDamageFactor>0.7</IncomingDamageFactor>
         </statFactors>
       </li>
     </stages>
@@ -56,8 +56,8 @@
 
   <HediffDef ParentName="MHA_TimedBase">
     <defName>MHA_Backlash</defName>
-    <label>one for all backlash</label>
-    <description>Going past the limit leaves the arms strained and shaking.</description>
+    <label>overexertion</label>
+    <description>Going past the limit leaves the body strained and shaking.</description>
     <defaultLabelColor>(1, 0.7, 0.4)</defaultLabelColor>
     <comps Inherit="False">
       <li Class="HediffCompProperties_Disappears">
@@ -96,6 +96,21 @@
           <IncomingDamageFactor>0.85</IncomingDamageFactor>
           <MentalBreakThreshold>0.5</MentalBreakThreshold>
         </statFactors>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef ParentName="MHA_TimedBase">
+    <defName>MHA_OnTheMend</defName>
+    <label>on the mend</label>
+    <description>A sweet from Recovery Girl, and strict orders to take it easy.</description>
+    <defaultLabelColor>(0.7, 1, 0.75)</defaultLabelColor>
+    <isBad>false</isBad>
+    <stages>
+      <li>
+        <regeneration>60</regeneration>
+        <painFactor>0.7</painFactor>
+        <naturalHealingFactor>2</naturalHealingFactor>
       </li>
     </stages>
   </HediffDef>

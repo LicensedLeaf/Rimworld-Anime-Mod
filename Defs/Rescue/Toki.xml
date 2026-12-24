@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Toki, an original character made for this mod. She is held in the compound, and only her own shard calls her. -->
+<Defs>
+
+  <AnimeBossSummon.HeroDef>
+    <defName>MHA_Hero_Toki</defName>
+    <label>Toki Hazama</label>
+    <tagline>Rescued child. Turns one person back to before anything was wrong.</tagline>
+    <description>A clockmaker's daughter who can turn a person back the way her father turns back a clock. She collects cogs, asks why about everything, and never takes off her yellow raincoat, in case it rains.\n\nShe does not fight. Turning someone back wears her out completely, and she sleeps for three days afterwards.</description>
+    <hint>Somebody is being kept behind thick walls, and it is not because they did anything wrong.\n\nThe summon beacon cannot reach them. Shards do not help, and neither does luck.\n\nThe man who holds the key takes things apart with his bare hands. Beat him at his own door, and see what he was guarding.</hint>
+    <pack>MHA_Pack</pack>
+    <keyItem>MHA_TokiShard</keyItem>
+    <stars>5</stars>
+    <summonWeight>0</summonWeight>
+    <recoveryDays>8</recoveryDays>
+    <order>90</order>
+    <pawnKind>MHA_Kind_Hero</pawnKind>
+    <outfit>
+      <li><apparel>Apparel_KidShirt</apparel><stuff>Cloth</stuff><color>(232, 238, 240)</color></li>
+      <li><apparel>Apparel_KidPants</apparel><stuff>Cloth</stuff><color>(52, 62, 92)</color></li>
+      <li><apparel>Apparel_KidParka</apparel><stuff>Cloth</stuff><color>(240, 196, 54)</color></li>
+    </outfit>
+    <eyeColors><li>(120, 78, 44)</li></eyeColors>
+    <firstName>Toki</firstName>
+    <nickName>Toki</nickName>
+    <lastName>Hazama</lastName>
+    <gender>Female</gender>
+    <age>8</age>
+    <childhood>MHA_Toki_Child</childhood>
+    <hair>MHA_Hair_Toki</hair>
+    <hairColor>(38, 122, 128)</hairColor>
+    <skinColor>(226, 184, 150)</skinColor>
+    <traits>
+      <Kind>0</Kind>
+    </traits>
+    <skills>
+      <li><skill>Crafting</skill><level>5</level><passion>Major</passion></li>
+      <li><skill>Plants</skill><level>4</level><passion>Minor</passion></li>
+      <li><skill>Cooking</skill><level>2</level></li>
+    </skills>
+    <quirkGene>MHA_Quirk_Unwind</quirkGene>
+    <quirkLevel>1</quirkLevel>
+  </AnimeBossSummon.HeroDef>
+
+  <BackstoryDef ParentName="MHA_BackstoryBase">
+    <defName>MHA_Toki_Child</defName>
+    <slot>Childhood</slot>
+    <title>clockmaker's daughter</title>
+    <titleShort>tinkerer</titleShort>
+    <description>[PAWN_nameDef] grew up under a workbench, sorting cogs by size. One day [PAWN_pronoun] mended a sparrow's wing the way [PAWN_possessive] father mends clocks: by turning it back. Word got around, and the wrong man heard it.</description>
+  </BackstoryDef>
+
+  <GeneDef ParentName="MHA_QuirkBase">
+    <defName>MHA_Quirk_Unwind</defName>
+    <label>unwind</label>
+    <description>Turns a living body back in time, together with everything that has happened to it. It takes far more out of the bearer than a small body has to give.</description>
+    <iconPath>UI/Rescue/MHA_Unwind</iconPath>
+    <displayCategory>Healing</displayCategory>
+    <modExtensions>
+      <li Class="AnimeBossSummon.QuirkExtension">
+        <resourceLabel>spring</resourceLabel>
+        <barColor>(0.94, 0.76, 0.24)</barColor>
+        <maxLevel>1</maxLevel>
+        <regenPerSecond>0.2</regenPerSecond>
+        <powers>
+          <li><ability>MHA_Unwind</ability><level>1</level></li>
+        </powers>
+      </li>
+    </modExtensions>
+  </GeneDef>
+
+  <VEF.Abilities.AbilityDef ParentName="ABS_QuirkPower">
+    <defName>MHA_Unwind</defName>
+    <label>unwind</label>
+    <description>Turn one person back to before anything was wrong. It heals every wound and scar, regrows lost parts, cures every illness, addiction and lasting condition, and takes up to 20 years off anyone older than 20. Their powers are ready again at once. Bionic parts stay.\n\nToki falls into a coma for 3 days afterwards.</description>
+    <iconPath>UI/Rescue/MHA_Unwind</iconPath>
+    <abilityClass>AnimeBossSummon.Ability_Rewind</abilityClass>
+    <targetMode>Pawn</targetMode>
+    <castTime>300</castTime>
+    <cooldownTime>60000</cooldownTime>
+    <range>70</range>
+    <requireLineOfSight>false</requireLineOfSight>
+    <jobDef>ABS_GoAndCast</jobDef>
+    <castSound>PsychicSoothePulserCast</castSound>
+    <showUndrafted>true</showUndrafted>
+    <modExtensions>
+      <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>50</cost></li>
+      <li Class="AnimeBossSummon.AbilityExtension_Rewind">
+        <aftermath>ABS_RewindComa</aftermath>
+        <years>20</years>
+        <youngest>20</youngest>
+      </li>
+    </modExtensions>
+  </VEF.Abilities.AbilityDef>
+
+  <HairDef>
+    <defName>MHA_Hair_Toki</defName>
+    <label>round bob with a clip</label>
+    <styleGender>Female</styleGender>
+    <texPath>Things/Pawn/Humanlike/Hairs/MHA_Hair_Toki</texPath>
+    <category>Urban</category>
+    <styleTags>
+      <li>MHA_Named</li>
+    </styleTags>
+  </HairDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>MHA_TokiShard</defName>
+    <label>ticking shard</label>
+    <description>A summon shard with a tiny cogwheel frozen inside. Hold it to your ear and it ticks. It answers to one person only.\n\nTake it to a summon beacon, open the summon hall and choose the question mark.</description>
+    <graphicData>
+      <texPath>Things/Item/MHA_TokiShard</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1</drawSize>
+    </graphicData>
+    <soundInteract>Standard_Drop</soundInteract>
+    <soundDrop>Standard_Drop</soundDrop>
+    <stackLimit>1</stackLimit>
+    <useHitPoints>false</useHitPoints>
+    <statBases>
+      <MarketValue>1</MarketValue>
+      <Mass>0.05</Mass>
+      <Flammability>0</Flammability>
+      <DeteriorationRate>0</DeteriorationRate>
+    </statBases>
+    <thingCategories>
+      <li>Items</li>
+    </thingCategories>
+    <tradeability>None</tradeability>
+    <tickerType>Never</tickerType>
+    <comps>
+      <li Class="CompProperties_Glower">
+        <glowRadius>3</glowRadius>
+        <glowColor>(240, 200, 90, 0)</glowColor>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>MHA_Plush_Toki</defName>
+    <label>Toki plushie</label>
+    <description>A hand-sewn plushie of Toki. If you hold it close, something inside it ticks.</description>
+    <graphicData>
+      <texPath>Things/Building/MHA/Plush/Plush_Toki</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.08</drawSize>
+    </graphicData>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories><li>BuildingsFurniture</li></thingCategories>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>14</pathCost>
+    <fillPercent>0.2</fillPercent>
+    <rotatable>false</rotatable>
+    <statBases>
+      <MaxHitPoints>40</MaxHitPoints>
+      <WorkToBuild>700</WorkToBuild>
+      <Mass>0.6</Mass>
+      <Beauty>12</Beauty>
+      <Flammability>1</Flammability>
+    </statBases>
+    <costList>
+      <Cloth>40</Cloth>
+    </costList>
+    <designatorDropdown>MHA_Plushies</designatorDropdown>
+    <designationCategory>MHA_Props</designationCategory>
+    <uiOrder>60</uiOrder>
+  </ThingDef>
+
+</Defs>

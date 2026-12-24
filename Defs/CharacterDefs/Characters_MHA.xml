@@ -1,11 +1,19 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
 
+  <AnimeBossSummon.HeroPackDef>
+    <defName>MHA_Pack</defName>
+    <label>My Hero Academia</label>
+    <order>1</order>
+  </AnimeBossSummon.HeroPackDef>
+
   <AnimeBossSummon.HeroDef>
     <defName>MHA_Hero_Deku</defName>
     <label>Izuku "Deku" Midoriya</label>
     <tagline>Main hero. Fast melee striker with crowd-clearing smashes.</tagline>
     <description>The student who inherited One For All. He runs toward danger before his head catches up, and takes notes about it afterwards.</description>
+    <pack>MHA_Pack</pack>
+    <stars>4</stars>
     <order>1</order>
     <anchor>true</anchor>
     <pawnKind>MHA_Kind_Hero</pawnKind>
@@ -20,6 +28,7 @@
       <li><apparel>MHA_Outer_Deku</apparel></li>
       <li><apparel>MHA_Gear_Deku</apparel></li>
     </costume>
+    <transform>ABS_Transform_Storm</transform>
     <civilianName>Midoriya</civilianName>
     <eyeColors><li>(60, 150, 90)</li></eyeColors>
     <firstName>Izuku</firstName>
@@ -56,6 +65,9 @@
     <label>Shota Aizawa, Eraser Head</label>
     <tagline>Featured hero. Shuts bosses down and drags them out of position.</tagline>
     <description>A pro hero who works in the shadows and teaches in a sleeping bag. One look from him turns the strongest villain into just another person in a fight.</description>
+    <pack>MHA_Pack</pack>
+    <stars>4</stars>
+    <summonWeight>0.6</summonWeight>
     <order>2</order>
     <featured>true</featured>
     <pawnKind>MHA_Kind_Hero</pawnKind>
@@ -69,6 +81,7 @@
       <li><apparel>MHA_Outer_Aizawa</apparel></li>
       <li><apparel>MHA_Gear_Aizawa</apparel></li>
     </costume>
+    <transform>ABS_Transform_Ribbons</transform>
     <civilianName>Aizawa</civilianName>
     <eyeColors><li>(150, 34, 34)</li></eyeColors>
     <firstName>Shota</firstName>
@@ -155,6 +168,10 @@
         <kind>MHA_LoV_Gunman</kind>
         <weight>8</weight>
       </li>
+      <li>
+        <kind>MHA_LoV_NomuLesser</kind>
+        <weight>2</weight>
+      </li>
     </escorts>
     <requiredHeroes>
       <li>MHA_Hero_Deku</li>
@@ -163,7 +180,7 @@
     <minDays>12</minDays>
     <pointsFactor>1.4</pointsFactor>
     <escortPoints>300~5000</escortPoints>
-    <rewardShards>30</rewardShards>
+    <rewardShards>10</rewardShards>
     <warningText>Word of your heroes has spread to the wrong people. The League of Villains is gathering, and Tomura Shigaraki means to lead them here himself.\n\nExpect them in about {0}. They will bring a Nomu: a brute that shrugs off gunfire and heals quickly. Aizawa's Erasure makes Shigaraki far easier to bring down.</warningText>
     <arrivalText>Tomura Shigaraki has arrived with a Nomu and the League of Villains.\n\nThey will fight on for as long as he stands. Do not let Shigaraki touch anyone: his Decay ignores most armor.</arrivalText>
     <victoryText>Shigaraki has fallen, and what is left of the League has lost its leader.\n\nHe was carrying {0} summon shards.</victoryText>

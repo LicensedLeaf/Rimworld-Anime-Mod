@@ -9,8 +9,11 @@
     <label>Toshinori Yagi, All Might</label>
     <tagline>The Symbol of Peace. Overwhelming, but only for a short time.</tagline>
     <description>The greatest hero alive, running on the last embers of One For All. Nobody hits harder. When his time runs out, he needs a long rest to get it back.</description>
+    <pack>MHA_Pack</pack>
+    <stars>5</stars>
+    <recoveryDays>12</recoveryDays>
     <order>3</order>
-    <summonWeight>0.6</summonWeight>
+    <summonWeight>0.35</summonWeight>
     <pawnKind>MHA_Kind_Hero</pawnKind>
     <firstName>Toshinori</firstName>
     <nickName>All Might</nickName>
@@ -47,9 +50,10 @@
       <li><apparel>MHA_Legs_AllMight</apparel></li>
       <li><apparel>MHA_Outer_AllMight</apparel></li>
     </costume>
+    <transform>ABS_Transform_Radiance</transform>
     <eyeColors><li>(60, 120, 210)</li></eyeColors>
     <quirkGene>MHA_Quirk_AllMight</quirkGene>
-    <quirkLevel>4</quirkLevel>
+    <quirkLevel>6</quirkLevel>
   </AnimeBossSummon.HeroDef>
 
   <GeneDef ParentName="MHA_QuirkBase">
@@ -61,8 +65,8 @@
       <li Class="AnimeBossSummon.QuirkExtension">
         <resourceLabel>time left</resourceLabel>
         <barColor>(0.85, 0.7, 0.2)</barColor>
-        <maxStamina>120</maxStamina>
-        <regenPerSecond>0.35</regenPerSecond>
+        <maxStamina>240</maxStamina>
+        <regenPerSecond>1.6</regenPerSecond>
         <passives><li>MHA_Passive_AllMight</li></passives>
         <powers>
           <li><ability>MHA_IAmHere</ability><level>1</level></li>
@@ -87,9 +91,9 @@
           <li>
             <label>smash</label>
             <capacities><li>Blunt</li></capacities>
-            <power>30</power>
-            <armorPenetration>0.6</armorPenetration>
-            <cooldownTime>1.9</cooldownTime>
+            <power>55</power>
+            <armorPenetration>1</armorPenetration>
+            <cooldownTime>1.4</cooldownTime>
             <soundMeleeHit>MeleeHit_BionicPunch</soundMeleeHit>
             <soundMeleeMiss>MeleeMiss_BionicPunch</soundMeleeMiss>
           </li>
@@ -99,11 +103,16 @@
     <stages>
       <li>
         <statOffsets>
-          <MeleeHitChance>6</MeleeHitChance>
+          <MeleeHitChance>10</MeleeHitChance>
+          <ArmorRating_Sharp>0.5</ArmorRating_Sharp>
+          <ArmorRating_Blunt>0.5</ArmorRating_Blunt>
+          <ArmorRating_Heat>0.5</ArmorRating_Heat>
+          <MeleeDodgeChance>12</MeleeDodgeChance>
         </statOffsets>
         <statFactors>
-          <IncomingDamageFactor>0.7</IncomingDamageFactor>
-          <StaggerDurationFactor>0.3</StaggerDurationFactor>
+          <IncomingDamageFactor>0.15</IncomingDamageFactor>
+          <StaggerDurationFactor>0</StaggerDurationFactor>
+          <MoveSpeed>1.6</MoveSpeed>
         </statFactors>
       </li>
     </stages>
@@ -117,7 +126,7 @@
     <abilityClass>AnimeBossSummon.Ability_QuirkRally</abilityClass>
     <targetMode>Self</targetMode>
     <castTime>30</castTime>
-    <cooldownTime>5000</cooldownTime>
+    <cooldownTime>2400</cooldownTime>
     <radius>14.9</radius>
     <durationTime>3600</durationTime>
     <castSound>PsychicSoothePulserCast</castSound>
@@ -135,15 +144,15 @@
     <abilityClass>AnimeBossSummon.Ability_Shockwave</abilityClass>
     <targetMode>Location</targetMode>
     <castTime>30</castTime>
-    <cooldownTime>600</cooldownTime>
-    <range>15.9</range>
-    <power>24</power>
+    <cooldownTime>360</cooldownTime>
+    <range>18.9</range>
+    <power>70</power>
     <castSound>Explosion_Stun</castSound>
     <modExtensions>
-      <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>25</cost></li>
+      <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>20</cost></li>
       <li Class="AnimeBossSummon.AbilityExtension_Shockwave">
         <angle>50</angle>
-        <armorPenetration>0.5</armorPenetration>
+        <armorPenetration>1</armorPenetration>
         <stunTicks>90</stunTicks>
         <knockback>5</knockback>
       </li>
@@ -158,17 +167,17 @@
     <abilityClass>AnimeBossSummon.Ability_QuirkLeap</abilityClass>
     <targetMode>Location</targetMode>
     <castTime>5</castTime>
-    <cooldownTime>360</cooldownTime>
+    <cooldownTime>240</cooldownTime>
     <range>21.9</range>
     <radius>2.9</radius>
-    <power>16</power>
+    <power>45</power>
     <modExtensions>
-      <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>15</cost></li>
+      <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>12</cost></li>
       <li Class="AnimeBossSummon.AbilityExtension_Shockwave">
         <angle>360</angle>
         <stunTicks>60</stunTicks>
         <knockback>2</knockback>
-        <armorPenetration>0.4</armorPenetration>
+        <armorPenetration>0.8</armorPenetration>
       </li>
     </modExtensions>
   </VEF.Abilities.AbilityDef>
@@ -181,16 +190,16 @@
     <abilityClass>AnimeBossSummon.Ability_Shockwave</abilityClass>
     <targetMode>Location</targetMode>
     <castTime>120</castTime>
-    <cooldownTime>30000</cooldownTime>
-    <range>7.9</range>
-    <radius>6.9</radius>
-    <power>80</power>
+    <cooldownTime>3600</cooldownTime>
+    <range>11.9</range>
+    <radius>8.9</radius>
+    <power>160</power>
     <castSound>Explosion_GiantBomb</castSound>
     <modExtensions>
-      <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>90</cost></li>
+      <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>80</cost><ultimate>true</ultimate></li>
       <li Class="AnimeBossSummon.AbilityExtension_Shockwave">
         <angle>360</angle>
-        <armorPenetration>0.9</armorPenetration>
+        <armorPenetration>2</armorPenetration>
         <stunTicks>240</stunTicks>
         <knockback>4</knockback>
         <buildingDamageFactor>3</buildingDamageFactor>
@@ -226,7 +235,11 @@
     <label>Katsuki Bakugo, Dynamight</label>
     <tagline>Explosive attacker. Loud, fast, and very good at it.</tagline>
     <description>His sweat explodes and so does his temper. He refuses to be second at anything, which makes him a nightmare to live with and a gift in a fight.</description>
+    <pack>MHA_Pack</pack>
+    <stars>4</stars>
+    <recoveryDays>10</recoveryDays>
     <order>4</order>
+    <summonWeight>0.6</summonWeight>
     <pawnKind>MHA_Kind_Hero</pawnKind>
     <firstName>Katsuki</firstName>
     <nickName>Dynamight</nickName>
@@ -264,6 +277,7 @@
       <li><apparel>MHA_Outer_Bakugo</apparel></li>
       <li><apparel>MHA_Gear_Bakugo</apparel></li>
     </costume>
+    <transform>ABS_Transform_Blast</transform>
     <eyeColors><li>(205, 45, 40)</li></eyeColors>
     <quirkGene>MHA_Quirk_Bakugo</quirkGene>
     <quirkLevel>3</quirkLevel>
@@ -303,10 +317,10 @@
           <li>
             <label>blast punch</label>
             <capacities><li>Blunt</li></capacities>
-            <power>16</power>
-            <armorPenetration>0.4</armorPenetration>
-            <cooldownTime>1.7</cooldownTime>
-            <extraMeleeDamages><li><def>Flame</def><amount>5</amount></li></extraMeleeDamages>
+            <power>26</power>
+            <armorPenetration>0.5</armorPenetration>
+            <cooldownTime>1.5</cooldownTime>
+            <extraMeleeDamages><li><def>Flame</def><amount>8</amount></li></extraMeleeDamages>
             <soundMeleeHit>MeleeHit_BionicPunch</soundMeleeHit>
             <soundMeleeMiss>MeleeMiss_BionicPunch</soundMeleeMiss>
           </li>
@@ -316,7 +330,8 @@
     <stages>
       <li>
         <statFactors>
-          <MoveSpeed>1.15</MoveSpeed>
+          <IncomingDamageFactor>0.6</IncomingDamageFactor>
+          <MoveSpeed>1.25</MoveSpeed>
           <Flammability>0.2</Flammability>
         </statFactors>
       </li>
@@ -334,7 +349,7 @@
     <cooldownTime>240</cooldownTime>
     <range>19.9</range>
     <radius>1.9</radius>
-    <power>10</power>
+    <power>24</power>
     <castSound>Explosion_Bomb</castSound>
     <modExtensions>
       <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>10</cost></li>
@@ -342,6 +357,7 @@
         <angle>360</angle>
         <visual>Fire</visual>
         <knockback>1</knockback>
+        <stunTicks>45</stunTicks>
         <damageDef>Bomb</damageDef>
       </li>
     </modExtensions>
@@ -355,15 +371,15 @@
     <abilityClass>AnimeBossSummon.Ability_Shockwave</abilityClass>
     <targetMode>Location</targetMode>
     <castTime>25</castTime>
-    <cooldownTime>360</cooldownTime>
+    <cooldownTime>300</cooldownTime>
     <range>21.9</range>
-    <power>24</power>
+    <power>42</power>
     <castSound>Explosion_Bomb</castSound>
     <modExtensions>
       <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>20</cost></li>
       <li Class="AnimeBossSummon.AbilityExtension_Shockwave">
         <angle>8</angle>
-        <armorPenetration>0.9</armorPenetration>
+        <armorPenetration>1.2</armorPenetration>
         <visual>Fire</visual>
         <damageDef>Bomb</damageDef>
       </li>
@@ -378,7 +394,7 @@
     <abilityClass>AnimeBossSummon.Ability_Shockwave</abilityClass>
     <targetMode>Location</targetMode>
     <castTime>25</castTime>
-    <cooldownTime>1500</cooldownTime>
+    <cooldownTime>900</cooldownTime>
     <range>14.9</range>
     <radius>4.9</radius>
     <castSound>Explosion_Stun</castSound>
@@ -400,16 +416,16 @@
     <abilityClass>AnimeBossSummon.Ability_Shockwave</abilityClass>
     <targetMode>Location</targetMode>
     <castTime>90</castTime>
-    <cooldownTime>7500</cooldownTime>
+    <cooldownTime>3000</cooldownTime>
     <range>9.9</range>
     <radius>5.4</radius>
-    <power>42</power>
+    <power>80</power>
     <castSound>Explosion_GiantBomb</castSound>
     <modExtensions>
-      <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>65</cost></li>
+      <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>65</cost><ultimate>true</ultimate></li>
       <li Class="AnimeBossSummon.AbilityExtension_Shockwave">
         <angle>360</angle>
-        <armorPenetration>0.6</armorPenetration>
+        <armorPenetration>1</armorPenetration>
         <visual>Fire</visual>
         <damageDef>Bomb</damageDef>
         <knockback>3</knockback>
@@ -447,7 +463,11 @@
     <label>Shoto Todoroki, Shoto</label>
     <tagline>Ice to hold them, fire to finish them.</tagline>
     <description>Ice from his right side, fire from his left. He was raised to surpass All Might and is slowly working out who he wants to be instead.</description>
+    <pack>MHA_Pack</pack>
+    <stars>4</stars>
+    <recoveryDays>10</recoveryDays>
     <order>5</order>
+    <summonWeight>0.6</summonWeight>
     <pawnKind>MHA_Kind_Hero</pawnKind>
     <firstName>Shoto</firstName>
     <nickName>Shoto</nickName>
@@ -484,6 +504,7 @@
       <li><apparel>MHA_Legs_Todoroki</apparel></li>
       <li><apparel>MHA_Outer_Todoroki</apparel></li>
     </costume>
+    <transform>ABS_Transform_FrostFire</transform>
     <eyeColors><li>(125, 125, 135)</li><li>(70, 190, 195)</li></eyeColors>
     <quirkGene>MHA_Quirk_Todoroki</quirkGene>
     <quirkLevel>3</quirkLevel>
@@ -523,10 +544,10 @@
           <li>
             <label>frost strike</label>
             <capacities><li>Blunt</li></capacities>
-            <power>14</power>
-            <armorPenetration>0.3</armorPenetration>
-            <cooldownTime>1.9</cooldownTime>
-            <extraMeleeDamages><li><def>Frostbite</def><amount>4</amount></li></extraMeleeDamages>
+            <power>26</power>
+            <armorPenetration>0.6</armorPenetration>
+            <cooldownTime>1.6</cooldownTime>
+            <extraMeleeDamages><li><def>Frostbite</def><amount>10</amount></li></extraMeleeDamages>
             <soundMeleeHit>MeleeHit_BionicPunch</soundMeleeHit>
             <soundMeleeMiss>MeleeMiss_BionicPunch</soundMeleeMiss>
           </li>
@@ -541,6 +562,7 @@
         </statOffsets>
         <statFactors>
           <Flammability>0</Flammability>
+          <IncomingDamageFactor>0.45</IncomingDamageFactor>
         </statFactors>
       </li>
     </stages>
@@ -554,16 +576,16 @@
     <abilityClass>AnimeBossSummon.Ability_Shockwave</abilityClass>
     <targetMode>Location</targetMode>
     <castTime>25</castTime>
-    <cooldownTime>600</cooldownTime>
+    <cooldownTime>480</cooldownTime>
     <range>14.9</range>
-    <power>6</power>
+    <power>16</power>
     <durationTime>900</durationTime>
     <castSound>Explosion_Smoke</castSound>
     <modExtensions>
       <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>20</cost></li>
       <li Class="AnimeBossSummon.AbilityExtension_Shockwave">
         <angle>45</angle>
-        <stunTicks>150</stunTicks>
+        <stunTicks>120</stunTicks>
         <visual>Ice</visual>
         <damageDef>Frostbite</damageDef>
         <victimHediff>MHA_Frozen</victimHediff>
@@ -579,9 +601,9 @@
     <abilityClass>AnimeBossSummon.Ability_Shockwave</abilityClass>
     <targetMode>Location</targetMode>
     <castTime>30</castTime>
-    <cooldownTime>600</cooldownTime>
+    <cooldownTime>420</cooldownTime>
     <range>11.9</range>
-    <power>16</power>
+    <power>28</power>
     <castSound>FireSpew_Resolve</castSound>
     <modExtensions>
       <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>22</cost></li>
@@ -589,8 +611,8 @@
         <angle>35</angle>
         <visual>Fire</visual>
         <damageDef>Flame</damageDef>
-        <armorPenetration>0.3</armorPenetration>
-        <fireChance>0.15</fireChance>
+        <armorPenetration>0.5</armorPenetration>
+        <fireChance>0.1</fireChance>
       </li>
     </modExtensions>
   </VEF.Abilities.AbilityDef>
@@ -603,21 +625,21 @@
     <abilityClass>AnimeBossSummon.Ability_Shockwave</abilityClass>
     <targetMode>Location</targetMode>
     <castTime>75</castTime>
-    <cooldownTime>6000</cooldownTime>
+    <cooldownTime>3000</cooldownTime>
     <range>21.9</range>
     <radius>6.9</radius>
-    <power>20</power>
+    <power>45</power>
     <durationTime>1500</durationTime>
     <castSound>Explosion_GiantBomb</castSound>
     <modExtensions>
-      <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>55</cost></li>
+      <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>55</cost><ultimate>true</ultimate></li>
       <li Class="AnimeBossSummon.AbilityExtension_Shockwave">
         <angle>360</angle>
         <stunTicks>420</stunTicks>
         <visual>Ice</visual>
         <damageDef>Frostbite</damageDef>
         <victimHediff>MHA_Frozen</victimHediff>
-        <armorPenetration>0.4</armorPenetration>
+        <armorPenetration>0.8</armorPenetration>
       </li>
     </modExtensions>
   </VEF.Abilities.AbilityDef>
@@ -649,7 +671,11 @@
     <label>Ochaco Uraraka, Uravity</label>
     <tagline>Takes gravity away from people who rely on it.</tagline>
     <description>Cheerful, frugal and much tougher than she looks. She became a hero to give her parents an easier life, and stayed one because she likes seeing people safe.</description>
+    <pack>MHA_Pack</pack>
+    <stars>3</stars>
+    <recoveryDays>8</recoveryDays>
     <order>6</order>
+    <summonWeight>1</summonWeight>
     <pawnKind>MHA_Kind_Hero</pawnKind>
     <firstName>Ochaco</firstName>
     <nickName>Uravity</nickName>
@@ -687,6 +713,7 @@
       <li><apparel>MHA_Outer_Uraraka</apparel></li>
       <li><apparel>MHA_Gear_Uraraka</apparel></li>
     </costume>
+    <transform>ABS_Transform_Bubbles</transform>
     <eyeColors><li>(120, 72, 40)</li></eyeColors>
     <quirkGene>MHA_Quirk_Uraraka</quirkGene>
     <quirkLevel>3</quirkLevel>
@@ -725,9 +752,9 @@
           <li>
             <label>gunhead throw</label>
             <capacities><li>Blunt</li></capacities>
-            <power>13</power>
-            <armorPenetration>0.3</armorPenetration>
-            <cooldownTime>1.7</cooldownTime>
+            <power>22</power>
+            <armorPenetration>0.5</armorPenetration>
+            <cooldownTime>1.5</cooldownTime>
             <soundMeleeHit>MeleeHit_BionicPunch</soundMeleeHit>
             <soundMeleeMiss>MeleeMiss_BionicPunch</soundMeleeMiss>
           </li>
@@ -741,6 +768,7 @@
           <CarryingCapacity>150</CarryingCapacity>
         </statOffsets>
         <statFactors>
+          <IncomingDamageFactor>0.6</IncomingDamageFactor>
           <MoveSpeed>1.1</MoveSpeed>
         </statFactors>
       </li>
@@ -755,7 +783,7 @@
     <abilityClass>AnimeBossSummon.Ability_Quirk</abilityClass>
     <targetMode>Pawn</targetMode>
     <castTime>20</castTime>
-    <cooldownTime>900</cooldownTime>
+    <cooldownTime>600</cooldownTime>
     <range>9.9</range>
     <durationTime>1200</durationTime>
     <castSound>Psycast_Skip_Exit</castSound>
@@ -769,13 +797,14 @@
   <VEF.Abilities.AbilityDef ParentName="ABS_QuirkPower">
     <defName>MHA_SelfFloat</defName>
     <label>self float</label>
-    <description>Drop her own weight and drift over obstacles to a new spot.</description>
+    <description>Drop her own weight and drift to a new spot, over walls too if there is no roof at either end.</description>
     <iconPath>UI/Abilities/Skip</iconPath>
     <abilityClass>AnimeBossSummon.Ability_QuirkLeap</abilityClass>
     <targetMode>Location</targetMode>
     <castTime>10</castTime>
     <cooldownTime>360</cooldownTime>
     <range>15.9</range>
+    <requireLineOfSight>false</requireLineOfSight>
     <modExtensions>
       <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>12</cost></li>
     </modExtensions>
@@ -789,16 +818,16 @@
     <abilityClass>AnimeBossSummon.Ability_Shockwave</abilityClass>
     <targetMode>Location</targetMode>
     <castTime>75</castTime>
-    <cooldownTime>5000</cooldownTime>
+    <cooldownTime>2400</cooldownTime>
     <range>21.9</range>
     <radius>5.9</radius>
-    <power>28</power>
+    <power>48</power>
     <castSound>Explosion_Bomb</castSound>
     <modExtensions>
-      <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>50</cost></li>
+      <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>50</cost><ultimate>true</ultimate></li>
       <li Class="AnimeBossSummon.AbilityExtension_Shockwave">
         <angle>360</angle>
-        <armorPenetration>0.4</armorPenetration>
+        <armorPenetration>0.7</armorPenetration>
         <stunTicks>90</stunTicks>
         <buildingDamageFactor>3</buildingDamageFactor>
       </li>
@@ -832,7 +861,11 @@
     <label>Tenya Iida, Ingenium</label>
     <tagline>The fastest hero on the map. Please do not run indoors.</tagline>
     <description>The class representative, from a long line of heroes. He has engines in his calves, a rule for everything and a very big heart.</description>
+    <pack>MHA_Pack</pack>
+    <stars>3</stars>
+    <recoveryDays>8</recoveryDays>
     <order>7</order>
+    <summonWeight>1</summonWeight>
     <pawnKind>MHA_Kind_Hero</pawnKind>
     <firstName>Tenya</firstName>
     <nickName>Ingenium</nickName>
@@ -870,6 +903,7 @@
       <li><apparel>MHA_Outer_Iida</apparel></li>
       <li><apparel>MHA_Gear_Iida</apparel></li>
     </costume>
+    <transform>ABS_Transform_Exhaust</transform>
     <eyeColors><li>(50, 70, 140)</li></eyeColors>
     <quirkGene>MHA_Quirk_Iida</quirkGene>
     <quirkLevel>3</quirkLevel>
@@ -889,6 +923,7 @@
         <powers>
           <li><ability>MHA_ReciproDash</ability><level>1</level></li>
           <li><ability>MHA_ReciproBurst</ability><level>3</level></li>
+          <li><ability>MHA_EngineSmash</ability><level>5</level></li>
         </powers>
       </li>
     </modExtensions>
@@ -907,9 +942,9 @@
           <li>
             <label>engine kick</label>
             <capacities><li>Blunt</li></capacities>
-            <power>17</power>
-            <armorPenetration>0.4</armorPenetration>
-            <cooldownTime>1.8</cooldownTime>
+            <power>28</power>
+            <armorPenetration>0.6</armorPenetration>
+            <cooldownTime>1.4</cooldownTime>
             <soundMeleeHit>MeleeHit_BionicPunch</soundMeleeHit>
             <soundMeleeMiss>MeleeMiss_BionicPunch</soundMeleeMiss>
           </li>
@@ -919,7 +954,8 @@
     <stages>
       <li>
         <statFactors>
-          <MoveSpeed>1.4</MoveSpeed>
+          <IncomingDamageFactor>0.5</IncomingDamageFactor>
+          <MoveSpeed>1.6</MoveSpeed>
         </statFactors>
       </li>
     </stages>
@@ -936,14 +972,14 @@
     <cooldownTime>300</cooldownTime>
     <range>23.9</range>
     <radius>1.9</radius>
-    <power>14</power>
+    <power>24</power>
     <modExtensions>
       <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>14</cost></li>
       <li Class="AnimeBossSummon.AbilityExtension_Shockwave">
         <angle>360</angle>
         <knockback>2</knockback>
         <stunTicks>45</stunTicks>
-        <armorPenetration>0.3</armorPenetration>
+        <armorPenetration>0.5</armorPenetration>
       </li>
     </modExtensions>
   </VEF.Abilities.AbilityDef>
@@ -956,11 +992,34 @@
     <abilityClass>AnimeBossSummon.Ability_Quirk</abilityClass>
     <targetMode>Self</targetMode>
     <castTime>15</castTime>
-    <cooldownTime>3000</cooldownTime>
+    <cooldownTime>2400</cooldownTime>
     <durationTime>1800</durationTime>
     <modExtensions>
       <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>35</cost></li>
       <li Class="VEF.Abilities.AbilityExtension_Hediff"><hediff>MHA_ReciproBurst</hediff></li>
+    </modExtensions>
+  </VEF.Abilities.AbilityDef>
+
+  <VEF.Abilities.AbilityDef ParentName="ABS_QuirkPower">
+    <defName>MHA_EngineSmash</defName>
+    <label>recipro turbo kick</label>
+    <description>One spinning kick at full throttle. Everyone in front is thrown across the field.</description>
+    <iconPath>UI/Abilities/MechLongJump</iconPath>
+    <abilityClass>AnimeBossSummon.Ability_Shockwave</abilityClass>
+    <targetMode>Location</targetMode>
+    <castTime>20</castTime>
+    <cooldownTime>900</cooldownTime>
+    <range>4.9</range>
+    <power>45</power>
+    <castSound>Explosion_Stun</castSound>
+    <modExtensions>
+      <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>24</cost><ultimate>true</ultimate></li>
+      <li Class="AnimeBossSummon.AbilityExtension_Shockwave">
+        <angle>110</angle>
+        <knockback>6</knockback>
+        <stunTicks>120</stunTicks>
+        <armorPenetration>0.8</armorPenetration>
+      </li>
     </modExtensions>
   </VEF.Abilities.AbilityDef>
 
@@ -991,7 +1050,11 @@
     <label>Eijiro Kirishima, Red Riot</label>
     <tagline>A living wall. Nothing gets past him.</tagline>
     <description>Loyal, loud and sincere. He once froze when it mattered and decided it would never happen again, so now he stands in front of everyone.</description>
+    <pack>MHA_Pack</pack>
+    <stars>3</stars>
+    <recoveryDays>8</recoveryDays>
     <order>8</order>
+    <summonWeight>1</summonWeight>
     <pawnKind>MHA_Kind_Hero</pawnKind>
     <firstName>Eijiro</firstName>
     <nickName>Red Riot</nickName>
@@ -1029,6 +1092,7 @@
       <li><apparel>MHA_Outer_Kirishima</apparel></li>
       <li><apparel>MHA_Gear_Kirishima</apparel></li>
     </costume>
+    <transform>ABS_Transform_Stone</transform>
     <eyeColors><li>(190, 40, 40)</li></eyeColors>
     <quirkGene>MHA_Quirk_Kirishima</quirkGene>
     <quirkLevel>3</quirkLevel>
@@ -1067,9 +1131,9 @@
           <li>
             <label>red gauntlet</label>
             <capacities><li>Blunt</li></capacities>
-            <power>18</power>
-            <armorPenetration>0.5</armorPenetration>
-            <cooldownTime>2</cooldownTime>
+            <power>26</power>
+            <armorPenetration>0.7</armorPenetration>
+            <cooldownTime>1.8</cooldownTime>
             <soundMeleeHit>MeleeHit_BionicPunch</soundMeleeHit>
             <soundMeleeMiss>MeleeMiss_BionicPunch</soundMeleeMiss>
           </li>
@@ -1079,11 +1143,12 @@
     <stages>
       <li>
         <statOffsets>
-          <ArmorRating_Sharp>0.35</ArmorRating_Sharp>
-          <ArmorRating_Blunt>0.35</ArmorRating_Blunt>
+          <ArmorRating_Sharp>0.7</ArmorRating_Sharp>
+          <ArmorRating_Blunt>0.7</ArmorRating_Blunt>
+          <ArmorRating_Heat>0.7</ArmorRating_Heat>
         </statOffsets>
         <statFactors>
-          <IncomingDamageFactor>0.75</IncomingDamageFactor>
+          <IncomingDamageFactor>0.5</IncomingDamageFactor>
         </statFactors>
       </li>
     </stages>
@@ -1097,7 +1162,7 @@
     <abilityClass>AnimeBossSummon.Ability_Quirk</abilityClass>
     <targetMode>Self</targetMode>
     <castTime>10</castTime>
-    <cooldownTime>1500</cooldownTime>
+    <cooldownTime>1200</cooldownTime>
     <durationTime>2400</durationTime>
     <modExtensions>
       <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>25</cost></li>
@@ -1115,14 +1180,14 @@
     <castTime>20</castTime>
     <cooldownTime>480</cooldownTime>
     <range>3.9</range>
-    <power>24</power>
+    <power>36</power>
     <castSound>Explosion_Stun</castSound>
     <modExtensions>
       <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>18</cost></li>
       <li Class="AnimeBossSummon.AbilityExtension_Shockwave">
         <angle>100</angle>
         <stunTicks>60</stunTicks>
-        <armorPenetration>0.6</armorPenetration>
+        <armorPenetration>0.8</armorPenetration>
         <knockback>2</knockback>
       </li>
     </modExtensions>
@@ -1136,10 +1201,10 @@
     <abilityClass>AnimeBossSummon.Ability_Quirk</abilityClass>
     <targetMode>Self</targetMode>
     <castTime>15</castTime>
-    <cooldownTime>9000</cooldownTime>
+    <cooldownTime>3000</cooldownTime>
     <durationTime>1200</durationTime>
     <modExtensions>
-      <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>60</cost></li>
+      <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>60</cost><ultimate>true</ultimate></li>
       <li Class="VEF.Abilities.AbilityExtension_Hediff"><hediff>MHA_Unbreakable</hediff></li>
     </modExtensions>
   </VEF.Abilities.AbilityDef>
@@ -1171,7 +1236,11 @@
     <label>Momo Yaoyorozu, Creati</label>
     <tagline>Makes what the colony needs, when it needs it.</tagline>
     <description>Top of the class and well aware of how much she still has to learn. She can create any object she understands, so she studies everything.</description>
+    <pack>MHA_Pack</pack>
+    <stars>3</stars>
+    <recoveryDays>8</recoveryDays>
     <order>9</order>
+    <summonWeight>1</summonWeight>
     <pawnKind>MHA_Kind_Hero</pawnKind>
     <firstName>Momo</firstName>
     <nickName>Creati</nickName>
@@ -1208,6 +1277,7 @@
       <li><apparel>MHA_Legs_Yaoyorozu</apparel></li>
       <li><apparel>MHA_Outer_Yaoyorozu</apparel></li>
     </costume>
+    <transform>ABS_Transform_Sparkle</transform>
     <eyeColors><li>(60, 60, 72)</li></eyeColors>
     <quirkGene>MHA_Quirk_Yaoyorozu</quirkGene>
     <quirkLevel>3</quirkLevel>
@@ -1241,12 +1311,28 @@
     <hediffClass>HediffWithComps</hediffClass>
     <isBad>false</isBad>
     <scenarioCanAdd>false</scenarioCanAdd>
+    <comps>
+      <li Class="HediffCompProperties_VerbGiver">
+        <tools>
+          <li>
+            <label>created staff</label>
+            <capacities><li>Blunt</li></capacities>
+            <power>26</power>
+            <armorPenetration>0.6</armorPenetration>
+            <cooldownTime>1.5</cooldownTime>
+            <soundMeleeHit>MeleeHit_BionicPunch</soundMeleeHit>
+            <soundMeleeMiss>MeleeMiss_BionicPunch</soundMeleeMiss>
+          </li>
+        </tools>
+      </li>
+    </comps>
     <stages>
       <li>
         <statOffsets>
           <WorkSpeedGlobal>0.15</WorkSpeedGlobal>
         </statOffsets>
         <statFactors>
+          <IncomingDamageFactor>0.45</IncomingDamageFactor>
           <ResearchSpeed>1.3</ResearchSpeed>
         </statFactors>
       </li>
@@ -1277,17 +1363,17 @@
     <abilityClass>AnimeBossSummon.Ability_Shockwave</abilityClass>
     <targetMode>Location</targetMode>
     <castTime>75</castTime>
-    <cooldownTime>1800</cooldownTime>
+    <cooldownTime>720</cooldownTime>
     <range>25.9</range>
     <radius>2.9</radius>
-    <power>26</power>
+    <power>45</power>
     <castSound>Explosion_Bomb</castSound>
     <modExtensions>
-      <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>35</cost></li>
+      <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>30</cost></li>
       <li Class="AnimeBossSummon.AbilityExtension_Shockwave">
         <angle>360</angle>
         <damageDef>Bomb</damageDef>
-        <armorPenetration>0.5</armorPenetration>
+        <armorPenetration>0.8</armorPenetration>
         <stunTicks>60</stunTicks>
         <visual>Smoke</visual>
         <buildingDamageFactor>3</buildingDamageFactor>
@@ -1338,7 +1424,11 @@
     <label>Nemuri Kayama, Midnight</label>
     <tagline>Puts whole crowds to sleep before they reach the wall.</tagline>
     <description>A pro hero and art history teacher with a flair for drama. Her sleeping aroma ends fights quietly, and her students know she would do anything for them.</description>
+    <pack>MHA_Pack</pack>
+    <stars>4</stars>
+    <recoveryDays>10</recoveryDays>
     <order>10</order>
+    <summonWeight>0.6</summonWeight>
     <pawnKind>MHA_Kind_Hero</pawnKind>
     <firstName>Nemuri</firstName>
     <nickName>Midnight</nickName>
@@ -1375,6 +1465,7 @@
       <li><apparel>MHA_Outer_Midnight</apparel></li>
       <li><apparel>MHA_Gear_Midnight</apparel></li>
     </costume>
+    <transform>ABS_Transform_Mist</transform>
     <eyeColors><li>(95, 150, 210)</li></eyeColors>
     <quirkGene>MHA_Quirk_Midnight</quirkGene>
     <quirkLevel>3</quirkLevel>
@@ -1413,9 +1504,9 @@
           <li>
             <label>whip crack</label>
             <capacities><li>Blunt</li></capacities>
-            <power>13</power>
-            <armorPenetration>0.2</armorPenetration>
-            <cooldownTime>1.6</cooldownTime>
+            <power>22</power>
+            <armorPenetration>0.5</armorPenetration>
+            <cooldownTime>1.4</cooldownTime>
             <soundMeleeHit>MeleeHit_BionicPunch</soundMeleeHit>
             <soundMeleeMiss>MeleeMiss_BionicPunch</soundMeleeMiss>
           </li>
@@ -1428,6 +1519,9 @@
           <MeleeDodgeChance>5</MeleeDodgeChance>
           <SocialImpact>0.2</SocialImpact>
         </statOffsets>
+        <statFactors>
+          <IncomingDamageFactor>0.55</IncomingDamageFactor>
+        </statFactors>
       </li>
     </stages>
   </HediffDef>
@@ -1440,7 +1534,7 @@
     <abilityClass>AnimeBossSummon.Ability_Shockwave</abilityClass>
     <targetMode>Location</targetMode>
     <castTime>40</castTime>
-    <cooldownTime>1200</cooldownTime>
+    <cooldownTime>720</cooldownTime>
     <range>9.9</range>
     <durationTime>1800</durationTime>
     <castSound>Explosion_Smoke</castSound>
@@ -1479,13 +1573,13 @@
     <abilityClass>AnimeBossSummon.Ability_Shockwave</abilityClass>
     <targetMode>Location</targetMode>
     <castTime>75</castTime>
-    <cooldownTime>7500</cooldownTime>
+    <cooldownTime>2700</cooldownTime>
     <range>17.9</range>
     <radius>7.9</radius>
     <durationTime>2400</durationTime>
     <castSound>Explosion_Smoke</castSound>
     <modExtensions>
-      <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>60</cost></li>
+      <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>60</cost><ultimate>true</ultimate></li>
       <li Class="AnimeBossSummon.AbilityExtension_Shockwave">
         <angle>360</angle>
         <stunTicks>480</stunTicks>
@@ -1522,7 +1616,11 @@
     <label>Hizashi Yamada, Present Mic</label>
     <tagline>Can you hear me? Everyone within a mile can.</tagline>
     <description>Pro hero, English teacher and radio host. He is loud on purpose, because someone has to be when his oldest friend refuses to talk.</description>
+    <pack>MHA_Pack</pack>
+    <stars>4</stars>
+    <recoveryDays>10</recoveryDays>
     <order>11</order>
+    <summonWeight>0.6</summonWeight>
     <pawnKind>MHA_Kind_Hero</pawnKind>
     <firstName>Hizashi</firstName>
     <nickName>Present Mic</nickName>
@@ -1560,6 +1658,7 @@
       <li><apparel>MHA_Outer_PresentMic</apparel></li>
       <li><apparel>MHA_Gear_PresentMic</apparel></li>
     </costume>
+    <transform>ABS_Transform_Soundwave</transform>
     <eyeColors><li>(110, 180, 100)</li></eyeColors>
     <quirkGene>MHA_Quirk_PresentMic</quirkGene>
     <quirkLevel>3</quirkLevel>
@@ -1597,6 +1696,9 @@
         <statOffsets>
           <SocialImpact>0.3</SocialImpact>
         </statOffsets>
+        <statFactors>
+          <IncomingDamageFactor>0.55</IncomingDamageFactor>
+        </statFactors>
       </li>
     </stages>
   </HediffDef>
@@ -1609,9 +1711,9 @@
     <abilityClass>AnimeBossSummon.Ability_Shockwave</abilityClass>
     <targetMode>Location</targetMode>
     <castTime>25</castTime>
-    <cooldownTime>600</cooldownTime>
+    <cooldownTime>420</cooldownTime>
     <range>17.9</range>
-    <power>7</power>
+    <power>20</power>
     <durationTime>1200</durationTime>
     <castSound>Explosion_Stun</castSound>
     <modExtensions>
@@ -1652,13 +1754,13 @@
     <abilityClass>AnimeBossSummon.Ability_Shockwave</abilityClass>
     <targetMode>Self</targetMode>
     <castTime>60</castTime>
-    <cooldownTime>6000</cooldownTime>
+    <cooldownTime>2700</cooldownTime>
     <radius>11.9</radius>
-    <power>16</power>
+    <power>30</power>
     <durationTime>1800</durationTime>
     <castSound>Explosion_GiantBomb</castSound>
     <modExtensions>
-      <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>55</cost></li>
+      <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>55</cost><ultimate>true</ultimate></li>
       <li Class="AnimeBossSummon.AbilityExtension_Shockwave">
         <angle>360</angle>
         <armorPenetration>2</armorPenetration>
@@ -1696,8 +1798,11 @@
     <label>Enji Todoroki, Endeavor</label>
     <tagline>The number one hero. Burns everything, himself included.</tagline>
     <description>The most relentless hero there is. He has solved more cases than anyone, and is trying to answer for how he treated his own family.</description>
+    <pack>MHA_Pack</pack>
+    <stars>5</stars>
+    <recoveryDays>12</recoveryDays>
     <order>12</order>
-    <summonWeight>0.7</summonWeight>
+    <summonWeight>0.35</summonWeight>
     <pawnKind>MHA_Kind_Hero</pawnKind>
     <firstName>Enji</firstName>
     <nickName>Endeavor</nickName>
@@ -1736,9 +1841,10 @@
       <li><apparel>MHA_Outer_Endeavor</apparel></li>
       <li><apparel>MHA_Gear_Endeavor</apparel></li>
     </costume>
+    <transform>ABS_Transform_Blaze</transform>
     <eyeColors><li>(70, 190, 195)</li></eyeColors>
     <quirkGene>MHA_Quirk_Endeavor</quirkGene>
-    <quirkLevel>4</quirkLevel>
+    <quirkLevel>5</quirkLevel>
   </AnimeBossSummon.HeroDef>
 
   <GeneDef ParentName="MHA_QuirkBase">
@@ -1750,8 +1856,8 @@
       <li Class="AnimeBossSummon.QuirkExtension">
         <resourceLabel>heat</resourceLabel>
         <barColor>(0.9, 0.3, 0.08)</barColor>
-        <maxStamina>120</maxStamina>
-        <regenPerSecond>1.3</regenPerSecond>
+        <maxStamina>180</maxStamina>
+        <regenPerSecond>2</regenPerSecond>
         <passives><li>MHA_Passive_Endeavor</li></passives>
         <powers>
           <li><ability>MHA_JetBurn</ability><level>1</level></li>
@@ -1775,10 +1881,10 @@
           <li>
             <label>flashfire fist</label>
             <capacities><li>Blunt</li></capacities>
-            <power>18</power>
-            <armorPenetration>0.4</armorPenetration>
-            <cooldownTime>2</cooldownTime>
-            <extraMeleeDamages><li><def>Flame</def><amount>8</amount></li></extraMeleeDamages>
+            <power>40</power>
+            <armorPenetration>0.8</armorPenetration>
+            <cooldownTime>1.6</cooldownTime>
+            <extraMeleeDamages><li><def>Flame</def><amount>16</amount></li></extraMeleeDamages>
             <soundMeleeHit>MeleeHit_BionicPunch</soundMeleeHit>
             <soundMeleeMiss>MeleeMiss_BionicPunch</soundMeleeMiss>
           </li>
@@ -1790,10 +1896,15 @@
         <statOffsets>
           <ComfyTemperatureMin>-30</ComfyTemperatureMin>
           <ComfyTemperatureMax>30</ComfyTemperatureMax>
+          <ArmorRating_Sharp>0.25</ArmorRating_Sharp>
+          <ArmorRating_Blunt>0.25</ArmorRating_Blunt>
+          <ArmorRating_Heat>0.25</ArmorRating_Heat>
         </statOffsets>
         <statFactors>
           <Flammability>0</Flammability>
-          <IncomingDamageFactor>0.85</IncomingDamageFactor>
+          <IncomingDamageFactor>0.27</IncomingDamageFactor>
+          <MoveSpeed>1.15</MoveSpeed>
+          <StaggerDurationFactor>0.3</StaggerDurationFactor>
         </statFactors>
       </li>
     </stages>
@@ -1807,9 +1918,9 @@
     <abilityClass>AnimeBossSummon.Ability_Shockwave</abilityClass>
     <targetMode>Location</targetMode>
     <castTime>30</castTime>
-    <cooldownTime>480</cooldownTime>
+    <cooldownTime>360</cooldownTime>
     <range>13.9</range>
-    <power>19</power>
+    <power>30</power>
     <castSound>FireSpew_Resolve</castSound>
     <modExtensions>
       <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>20</cost></li>
@@ -1817,7 +1928,7 @@
         <angle>35</angle>
         <damageDef>Flame</damageDef>
         <visual>Fire</visual>
-        <armorPenetration>0.35</armorPenetration>
+        <armorPenetration>0.6</armorPenetration>
         <fireChance>0.18</fireChance>
       </li>
     </modExtensions>
@@ -1831,9 +1942,9 @@
     <abilityClass>AnimeBossSummon.Ability_Shockwave</abilityClass>
     <targetMode>Location</targetMode>
     <castTime>45</castTime>
-    <cooldownTime>900</cooldownTime>
+    <cooldownTime>540</cooldownTime>
     <range>23.9</range>
-    <power>28</power>
+    <power>48</power>
     <castSound>FireSpew_Resolve</castSound>
     <modExtensions>
       <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>28</cost></li>
@@ -1841,7 +1952,7 @@
         <angle>10</angle>
         <damageDef>Flame</damageDef>
         <visual>Fire</visual>
-        <armorPenetration>0.85</armorPenetration>
+        <armorPenetration>1.2</armorPenetration>
         <buildingDamageFactor>2</buildingDamageFactor>
       </li>
     </modExtensions>
@@ -1855,18 +1966,18 @@
     <abilityClass>AnimeBossSummon.Ability_Shockwave</abilityClass>
     <targetMode>Location</targetMode>
     <castTime>120</castTime>
-    <cooldownTime>15000</cooldownTime>
+    <cooldownTime>3600</cooldownTime>
     <range>13.9</range>
-    <radius>6.9</radius>
-    <power>55</power>
+    <radius>7.9</radius>
+    <power>95</power>
     <castSound>Explosion_GiantBomb</castSound>
     <modExtensions>
-      <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>90</cost></li>
+      <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>80</cost><ultimate>true</ultimate></li>
       <li Class="AnimeBossSummon.AbilityExtension_Shockwave">
         <angle>360</angle>
         <damageDef>Flame</damageDef>
         <visual>Fire</visual>
-        <armorPenetration>0.7</armorPenetration>
+        <armorPenetration>1.2</armorPenetration>
         <fireChance>0.35</fireChance>
         <buildingDamageFactor>3</buildingDamageFactor>
         <backlash>MHA_Backlash</backlash>
@@ -1901,8 +2012,11 @@
     <label>Keigo Takami, Hawks</label>
     <tagline>Everywhere at once. Pulls friends out and cuts enemies down.</tagline>
     <description>The man who is too fast. He acts lazy, sees everything, and wants a world where heroes have too much free time.</description>
+    <pack>MHA_Pack</pack>
+    <stars>4</stars>
+    <recoveryDays>10</recoveryDays>
     <order>13</order>
-    <summonWeight>0.8</summonWeight>
+    <summonWeight>0.6</summonWeight>
     <pawnKind>MHA_Kind_Hero</pawnKind>
     <firstName>Keigo</firstName>
     <nickName>Hawks</nickName>
@@ -1941,9 +2055,10 @@
       <li><apparel>MHA_Outer_Hawks</apparel></li>
       <li><apparel>MHA_Gear_Hawks</apparel></li>
     </costume>
+    <transform>ABS_Transform_Feathers</transform>
     <eyeColors><li>(205, 160, 60)</li></eyeColors>
     <quirkGene>MHA_Quirk_Hawks</quirkGene>
-    <quirkLevel>3</quirkLevel>
+    <quirkLevel>4</quirkLevel>
   </AnimeBossSummon.HeroDef>
 
   <GeneDef ParentName="MHA_QuirkBase">
@@ -1956,11 +2071,13 @@
         <resourceLabel>feathers</resourceLabel>
         <barColor>(0.75, 0.15, 0.15)</barColor>
         <regenPerSecond>1.7</regenPerSecond>
+        <flies>true</flies>
         <passives><li>MHA_Passive_Hawks</li></passives>
         <powers>
           <li><ability>MHA_FeatherStorm</ability><level>1</level></li>
           <li><ability>MHA_Glide</ability><level>1</level></li>
           <li><ability>MHA_FeatherRescue</ability><level>3</level></li>
+          <li><ability>MHA_FeatherDive</ability><level>5</level></li>
         </powers>
       </li>
     </modExtensions>
@@ -1979,9 +2096,9 @@
           <li>
             <label>feather blade</label>
             <capacities><li>Blunt</li></capacities>
-            <power>15</power>
-            <armorPenetration>0.5</armorPenetration>
-            <cooldownTime>1.5</cooldownTime>
+            <power>30</power>
+            <armorPenetration>0.8</armorPenetration>
+            <cooldownTime>1.1</cooldownTime>
             <soundMeleeHit>MeleeHit_BionicPunch</soundMeleeHit>
             <soundMeleeMiss>MeleeMiss_BionicPunch</soundMeleeMiss>
           </li>
@@ -1991,10 +2108,11 @@
     <stages>
       <li>
         <statOffsets>
-          <MeleeDodgeChance>10</MeleeDodgeChance>
+          <MeleeDodgeChance>18</MeleeDodgeChance>
         </statOffsets>
         <statFactors>
-          <MoveSpeed>1.25</MoveSpeed>
+          <IncomingDamageFactor>0.38</IncomingDamageFactor>
+          <MoveSpeed>1.5</MoveSpeed>
         </statFactors>
       </li>
     </stages>
@@ -2008,15 +2126,15 @@
     <abilityClass>AnimeBossSummon.Ability_Shockwave</abilityClass>
     <targetMode>Location</targetMode>
     <castTime>25</castTime>
-    <cooldownTime>480</cooldownTime>
+    <cooldownTime>360</cooldownTime>
     <range>17.9</range>
-    <power>15</power>
+    <power>38</power>
     <modExtensions>
       <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>18</cost></li>
       <li Class="AnimeBossSummon.AbilityExtension_Shockwave">
         <angle>30</angle>
         <damageDef>Cut</damageDef>
-        <armorPenetration>0.5</armorPenetration>
+        <armorPenetration>0.7</armorPenetration>
       </li>
     </modExtensions>
   </VEF.Abilities.AbilityDef>
@@ -2024,13 +2142,14 @@
   <VEF.Abilities.AbilityDef ParentName="ABS_QuirkPower">
     <defName>MHA_Glide</defName>
     <label>glide</label>
-    <description>Fly to any spot within 26 tiles.</description>
+    <description>Fly to any open spot within 26 tiles, over walls too if there is no roof at either end.</description>
     <iconPath>UI/Abilities/Longjump</iconPath>
     <abilityClass>AnimeBossSummon.Ability_QuirkLeap</abilityClass>
     <targetMode>Location</targetMode>
     <castTime>5</castTime>
     <cooldownTime>240</cooldownTime>
     <range>25.9</range>
+    <requireLineOfSight>false</requireLineOfSight>
     <modExtensions>
       <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>10</cost></li>
     </modExtensions>
@@ -2048,6 +2167,31 @@
     <range>27.9</range>
     <modExtensions>
       <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>12</cost></li>
+    </modExtensions>
+  </VEF.Abilities.AbilityDef>
+
+  <VEF.Abilities.AbilityDef ParentName="ABS_QuirkPower">
+    <defName>MHA_FeatherDive</defName>
+    <label>feather blade dive</label>
+    <description>Drop out of the sky with a long feather in each hand and cut down everyone at the landing.</description>
+    <iconPath>UI/Abilities/Slaughter</iconPath>
+    <abilityClass>AnimeBossSummon.Ability_QuirkLeap</abilityClass>
+    <targetMode>Location</targetMode>
+    <castTime>10</castTime>
+    <cooldownTime>720</cooldownTime>
+    <range>24.9</range>
+    <radius>2.4</radius>
+    <power>60</power>
+    <castSound>Explosion_Bomb</castSound>
+    <requireLineOfSight>false</requireLineOfSight>
+    <modExtensions>
+      <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>28</cost><ultimate>true</ultimate></li>
+      <li Class="AnimeBossSummon.AbilityExtension_Shockwave">
+        <angle>360</angle>
+        <damageDef>Cut</damageDef>
+        <armorPenetration>1</armorPenetration>
+        <stunTicks>60</stunTicks>
+      </li>
     </modExtensions>
   </VEF.Abilities.AbilityDef>
 
@@ -2078,7 +2222,12 @@
     <label>Chiyo Shuzenji, Recovery Girl</label>
     <tagline>The reason anyone at U.A. survives to graduate.</tagline>
     <description>The school nurse who has patched up two generations of reckless heroes. She will heal you, scold you, and give you candy, in that order.</description>
+    <pack>MHA_Pack</pack>
+    <stars>4</stars>
+    <recoveryDays>10</recoveryDays>
+    <healer>true</healer>
     <order>14</order>
+    <summonWeight>0.6</summonWeight>
     <pawnKind>MHA_Kind_Hero</pawnKind>
     <firstName>Chiyo</firstName>
     <nickName>Recovery Girl</nickName>
@@ -2113,6 +2262,7 @@
       <li><apparel>MHA_Outer_RecoveryGirl</apparel></li>
       <li><apparel>MHA_Gear_RecoveryGirl</apparel></li>
     </costume>
+    <transform>ABS_Transform_Renewal</transform>
     <eyeColors><li>(110, 110, 116)</li></eyeColors>
     <quirkGene>MHA_Quirk_RecoveryGirl</quirkGene>
     <quirkLevel>4</quirkLevel>
@@ -2131,6 +2281,7 @@
         <passives><li>MHA_Passive_RecoveryGirl</li></passives>
         <powers>
           <li><ability>MHA_HealingKiss</ability><level>1</level></li>
+          <li><ability>MHA_Gummies</ability><level>4</level></li>
           <li><ability>MHA_EmergencyCare</ability><level>6</level></li>
         </powers>
       </li>
@@ -2150,6 +2301,9 @@
           <MedicalTendQuality>0.25</MedicalTendQuality>
           <MedicalSurgerySuccessChance>0.1</MedicalSurgerySuccessChance>
         </statOffsets>
+        <statFactors>
+          <IncomingDamageFactor>0.7</IncomingDamageFactor>
+        </statFactors>
       </li>
     </stages>
   </HediffDef>
@@ -2162,7 +2316,7 @@
     <abilityClass>AnimeBossSummon.Ability_QuirkHeal</abilityClass>
     <targetMode>Pawn</targetMode>
     <castTime>90</castTime>
-    <cooldownTime>900</cooldownTime>
+    <cooldownTime>600</cooldownTime>
     <range>2.9</range>
     <power>30</power>
     <durationTime>7500</durationTime>
@@ -2175,6 +2329,25 @@
   </VEF.Abilities.AbilityDef>
 
   <VEF.Abilities.AbilityDef ParentName="ABS_QuirkPower">
+    <defName>MHA_Gummies</defName>
+    <label>hand out gummies</label>
+    <description>Sweets for everyone nearby. For a quarter of a day they hurt less and their wounds close by themselves.</description>
+    <iconPath>UI/Abilities/WordOfJoy</iconPath>
+    <abilityClass>AnimeBossSummon.Ability_QuirkRally</abilityClass>
+    <targetMode>Self</targetMode>
+    <castTime>60</castTime>
+    <cooldownTime>7500</cooldownTime>
+    <radius>9.9</radius>
+    <durationTime>15000</durationTime>
+    <castSound>PsychicSoothePulserCast</castSound>
+    <showUndrafted>true</showUndrafted>
+    <modExtensions>
+      <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>45</cost></li>
+      <li Class="VEF.Abilities.AbilityExtension_Hediff"><hediff>MHA_OnTheMend</hediff></li>
+    </modExtensions>
+  </VEF.Abilities.AbilityDef>
+
+  <VEF.Abilities.AbilityDef ParentName="ABS_QuirkPower">
     <defName>MHA_EmergencyCare</defName>
     <label>emergency care</label>
     <description>Pour everything into one patient. Heals far more, from further away.</description>
@@ -2182,14 +2355,14 @@
     <abilityClass>AnimeBossSummon.Ability_QuirkHeal</abilityClass>
     <targetMode>Pawn</targetMode>
     <castTime>60</castTime>
-    <cooldownTime>15000</cooldownTime>
+    <cooldownTime>5000</cooldownTime>
     <range>11.9</range>
     <power>90</power>
     <durationTime>15000</durationTime>
     <castSound>PsychicSoothePulserCast</castSound>
     <showUndrafted>true</showUndrafted>
     <modExtensions>
-      <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>80</cost></li>
+      <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>80</cost><ultimate>true</ultimate></li>
       <li Class="VEF.Abilities.AbilityExtension_Hediff"><hediff>MHA_HealingFatigue</hediff></li>
     </modExtensions>
   </VEF.Abilities.AbilityDef>

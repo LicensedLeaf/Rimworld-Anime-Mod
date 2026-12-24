@@ -29,12 +29,13 @@
     <cooldownTime>240</cooldownTime>
     <range>17.9</range>
     <radius>1.9</radius>
-    <power>8</power>
+    <power>24</power>
     <modExtensions>
       <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>10</cost></li>
       <li Class="AnimeBossSummon.AbilityExtension_Shockwave">
         <angle>360</angle>
         <knockback>1</knockback>
+        <armorPenetration>0.5</armorPenetration>
         <stunTicks>30</stunTicks>
       </li>
     </modExtensions>
@@ -48,16 +49,16 @@
     <abilityClass>AnimeBossSummon.Ability_Shockwave</abilityClass>
     <targetMode>Location</targetMode>
     <castTime>30</castTime>
-    <cooldownTime>480</cooldownTime>
+    <cooldownTime>360</cooldownTime>
     <range>13.9</range>
-    <power>16</power>
+    <power>38</power>
     <castSound>Explosion_Stun</castSound>
     <modExtensions>
       <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>20</cost></li>
       <li Class="AnimeBossSummon.AbilityExtension_Shockwave">
         <angle>40</angle>
-        <armorPenetration>0.3</armorPenetration>
-        <stunTicks>60</stunTicks>
+        <armorPenetration>0.6</armorPenetration>
+        <stunTicks>90</stunTicks>
         <knockback>3</knockback>
       </li>
     </modExtensions>
@@ -71,7 +72,7 @@
     <abilityClass>AnimeBossSummon.Ability_PullTarget</abilityClass>
     <targetMode>Pawn</targetMode>
     <castTime>20</castTime>
-    <cooldownTime>900</cooldownTime>
+    <cooldownTime>600</cooldownTime>
     <range>19.9</range>
     <modExtensions>
       <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>20</cost></li>
@@ -87,16 +88,16 @@
     <abilityClass>AnimeBossSummon.Ability_Shockwave</abilityClass>
     <targetMode>Location</targetMode>
     <castTime>90</castTime>
-    <cooldownTime>7500</cooldownTime>
+    <cooldownTime>3000</cooldownTime>
     <range>9.9</range>
     <radius>4.9</radius>
-    <power>45</power>
+    <power>130</power>
     <castSound>Explosion_GiantBomb</castSound>
     <modExtensions>
-      <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>60</cost></li>
+      <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>60</cost><ultimate>true</ultimate></li>
       <li Class="AnimeBossSummon.AbilityExtension_Shockwave">
         <angle>360</angle>
-        <armorPenetration>0.7</armorPenetration>
+        <armorPenetration>1.5</armorPenetration>
         <stunTicks>120</stunTicks>
         <buildingDamageFactor>2</buildingDamageFactor>
         <backlash>MHA_Backlash</backlash>
@@ -114,7 +115,7 @@
     <targetMode>Pawn</targetMode>
     <castTime>30</castTime>
     <durationTime>1200</durationTime>
-    <cooldownTime>1500</cooldownTime>
+    <cooldownTime>900</cooldownTime>
     <range>27.9</range>
     <castSound>PsychicShockLanceCast</castSound>
     <modExtensions>
@@ -134,7 +135,7 @@
     <abilityClass>AnimeBossSummon.Ability_PullTarget</abilityClass>
     <targetMode>Pawn</targetMode>
     <castTime>20</castTime>
-    <cooldownTime>900</cooldownTime>
+    <cooldownTime>600</cooldownTime>
     <range>13.9</range>
     <modExtensions>
       <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>15</cost></li>
@@ -166,12 +167,12 @@
     <targetMode>Location</targetMode>
     <castTime>60</castTime>
     <durationTime>900</durationTime>
-    <cooldownTime>5000</cooldownTime>
+    <cooldownTime>2400</cooldownTime>
     <range>24.9</range>
     <radius>6.9</radius>
     <castSound>PsychicShockLanceCast</castSound>
     <modExtensions>
-      <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>55</cost></li>
+      <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>55</cost><ultimate>true</ultimate></li>
       <li Class="AnimeBossSummon.AbilityExtension_Shockwave">
         <angle>360</angle>
         <victimHediff>MHA_Erased</victimHediff>
@@ -189,16 +190,16 @@
     <abilityClass>AnimeBossSummon.Ability_Shockwave</abilityClass>
     <targetMode>Location</targetMode>
     <castTime>60</castTime>
-    <cooldownTime>720</cooldownTime>
-    <range>9.9</range>
-    <power>12</power>
+    <cooldownTime>480</cooldownTime>
+    <range>13.9</range>
+    <power>26</power>
     <castSound>AcidSpray_Resolve</castSound>
     <modExtensions>
       <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>25</cost></li>
       <li Class="AnimeBossSummon.AbilityExtension_Shockwave">
         <angle>50</angle>
         <damageDef>AcidBurn</damageDef>
-        <armorPenetration>0.6</armorPenetration>
+        <armorPenetration>0.9</armorPenetration>
         <buildingDamageFactor>12</buildingDamageFactor>
         <visual>Smoke</visual>
       </li>
@@ -212,17 +213,17 @@
     <iconPath>UI/Abilities/VoidTerror</iconPath>
     <abilityClass>AnimeBossSummon.Ability_Shockwave</abilityClass>
     <targetMode>Self</targetMode>
-    <castTime>120</castTime>
-    <cooldownTime>3600</cooldownTime>
+    <castTime>90</castTime>
+    <cooldownTime>1500</cooldownTime>
     <radius>5.9</radius>
-    <power>18</power>
+    <power>45</power>
     <castSound>Explosion_Bomb</castSound>
     <modExtensions>
       <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>60</cost></li>
       <li Class="AnimeBossSummon.AbilityExtension_Shockwave">
         <angle>360</angle>
         <damageDef>AcidBurn</damageDef>
-        <armorPenetration>0.7</armorPenetration>
+        <armorPenetration>1.1</armorPenetration>
         <buildingDamageFactor>15</buildingDamageFactor>
         <visual>Smoke</visual>
       </li>
@@ -239,14 +240,15 @@
     <abilityClass>AnimeBossSummon.Ability_QuirkLeap</abilityClass>
     <targetMode>Location</targetMode>
     <castTime>30</castTime>
-    <cooldownTime>900</cooldownTime>
+    <cooldownTime>600</cooldownTime>
     <range>15.9</range>
     <radius>2.4</radius>
-    <power>12</power>
+    <power>22</power>
     <modExtensions>
       <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>25</cost></li>
       <li Class="AnimeBossSummon.AbilityExtension_Shockwave">
         <angle>360</angle>
+        <armorPenetration>0.6</armorPenetration>
         <stunTicks>60</stunTicks>
         <knockback>2</knockback>
         <buildingDamageFactor>3</buildingDamageFactor>

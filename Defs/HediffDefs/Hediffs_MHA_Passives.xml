@@ -17,9 +17,9 @@
             <capacities>
               <li>Blunt</li>
             </capacities>
-            <power>17</power>
-            <armorPenetration>0.35</armorPenetration>
-            <cooldownTime>1.8</cooldownTime>
+            <power>32</power>
+            <armorPenetration>0.5</armorPenetration>
+            <cooldownTime>1.6</cooldownTime>
             <soundMeleeHit>MeleeHit_BionicPunch</soundMeleeHit>
             <soundMeleeMiss>MeleeMiss_BionicPunch</soundMeleeMiss>
           </li>
@@ -35,6 +35,9 @@
           <WorkSpeedGlobal>0.20</WorkSpeedGlobal>
           <PainShockThreshold>0.25</PainShockThreshold>
         </statOffsets>
+        <statFactors>
+          <IncomingDamageFactor>0.42</IncomingDamageFactor>
+        </statFactors>
         <capMods>
           <li>
             <capacity>Moving</capacity>
@@ -65,8 +68,8 @@
             <capacities>
               <li>Blunt</li>
             </capacities>
-            <power>13</power>
-            <armorPenetration>0.25</armorPenetration>
+            <power>24</power>
+            <armorPenetration>0.4</armorPenetration>
             <cooldownTime>1.6</cooldownTime>
             <soundMeleeHit>MeleeHit_BionicPunch</soundMeleeHit>
             <soundMeleeMiss>MeleeMiss_BionicPunch</soundMeleeMiss>
@@ -82,6 +85,9 @@
           <AimingDelayFactor>-0.20</AimingDelayFactor>
           <ResearchSpeed>0.25</ResearchSpeed>
         </statOffsets>
+        <statFactors>
+          <IncomingDamageFactor>0.65</IncomingDamageFactor>
+        </statFactors>
         <capMods>
           <li>
             <capacity>Sight</capacity>
@@ -108,13 +114,13 @@
             <capacities>
               <li>Blunt</li>
             </capacities>
-            <power>18</power>
-            <armorPenetration>0.7</armorPenetration>
-            <cooldownTime>2</cooldownTime>
+            <power>34</power>
+            <armorPenetration>1.0</armorPenetration>
+            <cooldownTime>1.5</cooldownTime>
             <extraMeleeDamages>
               <li>
                 <def>AcidBurn</def>
-                <amount>8</amount>
+                <amount>16</amount>
               </li>
             </extraMeleeDamages>
             <soundMeleeHit>MeleeHit_BionicPunch</soundMeleeHit>
@@ -128,12 +134,14 @@
         <label>awakened</label>
         <statOffsets>
           <MeleeDamageFactor>0.50</MeleeDamageFactor>
-          <ArmorRating_Sharp>0.25</ArmorRating_Sharp>
-          <IncomingDamageFactor>-0.20</IncomingDamageFactor>
+          <ArmorRating_Sharp>0.50</ArmorRating_Sharp>
+          <ArmorRating_Blunt>0.50</ArmorRating_Blunt>
+          <ArmorRating_Heat>0.50</ArmorRating_Heat>
         </statOffsets>
         <statFactors>
-          <IncomingDamageFactor>0.6</IncomingDamageFactor>
-          <StaggerDurationFactor>0.4</StaggerDurationFactor>
+          <IncomingDamageFactor>0.24</IncomingDamageFactor>
+          <MoveSpeed>1.25</MoveSpeed>
+          <StaggerDurationFactor>0.1</StaggerDurationFactor>
         </statFactors>
       </li>
     </stages>
@@ -155,9 +163,49 @@
             <capacities>
               <li>Blunt</li>
             </capacities>
-            <power>24</power>
-            <armorPenetration>0.5</armorPenetration>
-            <cooldownTime>2.2</cooldownTime>
+            <power>34</power>
+            <armorPenetration>0.8</armorPenetration>
+            <cooldownTime>1.8</cooldownTime>
+            <soundMeleeHit>MeleeHit_BionicPunch</soundMeleeHit>
+            <soundMeleeMiss>MeleeMiss_BionicPunch</soundMeleeMiss>
+          </li>
+        </tools>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <regeneration>400</regeneration>
+        <painFactor>0</painFactor>
+        <statOffsets>
+          <MoveSpeed>0.6</MoveSpeed>
+        </statOffsets>
+        <statFactors>
+          <IncomingDamageFactor>0.28</IncomingDamageFactor>
+          <StaggerDurationFactor>0</StaggerDurationFactor>
+        </statFactors>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <!-- A cheap copy: less of everything -->
+  <HediffDef>
+    <defName>MHA_Passive_NomuLesser</defName>
+    <label>unfinished nomu body</label>
+    <description>A corpse rebuilt in a hurry. It holds one Quirk, badly, and feels nothing.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <comps>
+      <li Class="HediffCompProperties_VerbGiver">
+        <tools>
+          <li>
+            <label>crushing blow</label>
+            <capacities>
+              <li>Blunt</li>
+            </capacities>
+            <power>22</power>
+            <armorPenetration>0.4</armorPenetration>
+            <cooldownTime>1.8</cooldownTime>
             <soundMeleeHit>MeleeHit_BionicPunch</soundMeleeHit>
             <soundMeleeMiss>MeleeMiss_BionicPunch</soundMeleeMiss>
           </li>
@@ -172,8 +220,8 @@
           <MoveSpeed>0.6</MoveSpeed>
         </statOffsets>
         <statFactors>
-          <IncomingDamageFactor>0.45</IncomingDamageFactor>
-          <StaggerDurationFactor>0</StaggerDurationFactor>
+          <IncomingDamageFactor>0.5</IncomingDamageFactor>
+          <StaggerDurationFactor>0.3</StaggerDurationFactor>
         </statFactors>
       </li>
     </stages>

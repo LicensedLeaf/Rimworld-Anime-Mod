@@ -1,0 +1,305 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The compound of the rescue quest: the site, its own turrets, and the people who guard it. -->
+<Defs>
+
+  <SitePartDef ParentName="ABS_HideoutBase">
+    <defName>MHA_Fortress</defName>
+    <label>fortified compound</label>
+    <description>Thick walls, four gates, and more guards than anyone honest would need. Somewhere in the middle, a small locked room.</description>
+    <arrivedLetter>This is the compound. The walls are thick, the turrets need no power, and the guards behind them have been told to expect you.\n\nAnything you build within Overhaul's sight will not last, so do not count on sandbags. If nobody from the colony is left standing, the rescue has failed.</arrivedLetter>
+    <minMapSize>(225, 1, 225)</minMapSize>
+    <tags Inherit="False">
+      <li>MHA_Fortress</li>
+    </tags>
+  </SitePartDef>
+
+  <GenStepDef>
+    <defName>MHA_FortressBuildings</defName>
+    <linkWithSite>MHA_Fortress</linkWithSite>
+    <order>400</order>
+    <genStep Class="AnimeBossSummon.GenStep_Fortress">
+      <wallStuff>BlocksGranite</wallStuff>
+      <keepStuff>Plasteel</keepStuff>
+      <sentry>MHA_Turret_Sentry</sentry>
+      <flameSentry>MHA_Turret_Flame</flameSentry>
+      <cellThings>
+        <li>ToyBox</li>
+        <li>TorchLamp</li>
+      </cellThings>
+    </genStep>
+  </GenStepDef>
+
+  <GenStepDef>
+    <defName>MHA_FortressVillains</defName>
+    <linkWithSite>MHA_Fortress</linkWithSite>
+    <order>450</order>
+    <genStep Class="AnimeBossSummon.GenStep_Showdown"/>
+  </GenStepDef>
+
+  <!-- Turrets. They carry their own charge, so there is no generator to blow up. They cannot be built, claimed or taken along. -->
+
+  <ThingDef Name="MHA_TurretBase" ParentName="BuildingBase" Abstract="True">
+    <thingClass>Building_TurretGun</thingClass>
+    <drawerType>MapMeshAndRealTime</drawerType>
+    <drawHighlight>true</drawHighlight>
+    <drawHighlightOnlyForHostile>true</drawHighlightOnlyForHostile>
+    <graphicData>
+      <texPath>Things/Building/Security/TurretMini_Base</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(3,3)</drawSize>
+      <damageData>
+        <rect>(0.2,0.2,0.6,0.6)</rect>
+      </damageData>
+      <shadowData>
+        <volume>(0.27,0.25,0.27)</volume>
+        <offset>(0,0,0)</offset>
+      </shadowData>
+    </graphicData>
+    <uiIconPath>Things/Building/Security/TurretMini_MenuIcon</uiIconPath>
+    <altitudeLayer>Building</altitudeLayer>
+    <stealable>false</stealable>
+    <rotatable>false</rotatable>
+    <statBases>
+      <MaxHitPoints>280</MaxHitPoints>
+      <Flammability>0</Flammability>
+      <WorkToBuild>1800</WorkToBuild>
+      <Mass>30</Mass>
+      <Beauty>-20</Beauty>
+      <ShootingAccuracyTurret>0.97</ShootingAccuracyTurret>
+    </statBases>
+    <tickerType>Normal</tickerType>
+    <comps>
+      <li Class="CompProperties_Explosive">
+        <wickTicks>240</wickTicks>
+        <explosiveRadius>2.9</explosiveRadius>
+        <explosiveDamageType>Bomb</explosiveDamageType>
+        <chanceNeverExplodeFromDamage>0.5</chanceNeverExplodeFromDamage>
+      </li>
+      <li Class="CompProperties_Stunnable">
+        <affectedDamageDefs>
+          <li>Stun</li>
+          <li>EMP</li>
+        </affectedDamageDefs>
+      </li>
+    </comps>
+    <passability>PassThroughOnly</passability>
+    <pathCost>50</pathCost>
+    <fillPercent>0.4</fillPercent>
+    <hasTooltip>true</hasTooltip>
+    <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+  </ThingDef>
+
+  <ThingDef ParentName="MHA_TurretBase">
+    <defName>MHA_Turret_Sentry</defName>
+    <label>compound sentry</label>
+    <description>An automatic gun bolted to the ground, with a charge of its own. It does not depend on any generator.</description>
+    <building>
+      <combatPower>70</combatPower>
+      <ai_combatDangerous>true</ai_combatDangerous>
+      <claimable>false</claimable>
+      <turretGunDef>MHA_Gun_Sentry</turretGunDef>
+      <turretBurstCooldownTime>3.2</turretBurstCooldownTime>
+    </building>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseWeaponTurret">
+    <defName>MHA_Gun_Sentry</defName>
+    <label>sentry gun</label>
+    <description>A gun made to be mounted on a turret.</description>
+    <graphicData>
+      <texPath>Things/Building/Security/TurretMini_Top</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <AccuracyTouch>0.80</AccuracyTouch>
+      <AccuracyShort>0.75</AccuracyShort>
+      <AccuracyMedium>0.55</AccuracyMedium>
+      <AccuracyLong>0.35</AccuracyLong>
+      <RangedWeapon_Cooldown>3.2</RangedWeapon_Cooldown>
+      <DeteriorationRate>0</DeteriorationRate>
+      <Mass>5</Mass>
+      <Flammability>0</Flammability>
+    </statBases>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <defaultProjectile>MHA_Bullet_Sentry</defaultProjectile>
+        <warmupTime>0</warmupTime>
+        <range>28.9</range>
+        <ticksBetweenBurstShots>8</ticksBetweenBurstShots>
+        <burstShotCount>4</burstShotCount>
+        <soundCast>GunShotA</soundCast>
+        <soundCastTail>GunTail_Light</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>MHA_Bullet_Sentry</defName>
+    <label>sentry bullet</label>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>15</damageAmountBase>
+      <armorPenetrationBase>0.4</armorPenetrationBase>
+      <speed>75</speed>
+    </projectile>
+  </ThingDef>
+
+  <ThingDef ParentName="MHA_TurretBase">
+    <defName>MHA_Turret_Flame</defName>
+    <label>flame sentry</label>
+    <description>Throws burning fuel at whatever comes close. The ground around it has been cleared of anything that burns, except visitors.</description>
+    <graphicData>
+      <color>(255, 170, 120)</color>
+    </graphicData>
+    <building>
+      <combatPower>70</combatPower>
+      <ai_combatDangerous>true</ai_combatDangerous>
+      <claimable>false</claimable>
+      <turretGunDef>MHA_Gun_Flame</turretGunDef>
+      <turretBurstCooldownTime>4.5</turretBurstCooldownTime>
+    </building>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseWeaponTurret">
+    <defName>MHA_Gun_Flame</defName>
+    <label>flame thrower</label>
+    <description>A fuel thrower made to be mounted on a turret.</description>
+    <graphicData>
+      <texPath>Things/Building/Security/TurretMini_Top</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(255, 150, 90)</color>
+    </graphicData>
+    <statBases>
+      <AccuracyTouch>0.90</AccuracyTouch>
+      <AccuracyShort>0.80</AccuracyShort>
+      <AccuracyMedium>0.55</AccuracyMedium>
+      <AccuracyLong>0.30</AccuracyLong>
+      <RangedWeapon_Cooldown>4.5</RangedWeapon_Cooldown>
+      <DeteriorationRate>0</DeteriorationRate>
+      <Mass>5</Mass>
+      <Flammability>0</Flammability>
+    </statBases>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <defaultProjectile>Bullet_IncendiaryLauncher</defaultProjectile>
+        <warmupTime>0</warmupTime>
+        <range>15.9</range>
+        <forcedMissRadius>1</forcedMissRadius>
+        <ticksBetweenBurstShots>14</ticksBetweenBurstShots>
+        <burstShotCount>3</burstShotCount>
+        <soundCast>Shot_IncendiaryLauncher</soundCast>
+        <soundCastTail>GunTail_Medium</soundCastTail>
+        <muzzleFlashScale>14</muzzleFlashScale>
+      </li>
+    </verbs>
+  </ThingDef>
+
+  <!-- The guards: armored, and all of them have a Quirk that hurts -->
+
+  <PawnKindDef Name="MHA_GuardBase" ParentName="MHA_LeagueBase" Abstract="True">
+    <gearHealthRange>0.5~0.9</gearHealthRange>
+    <apparelMoney>0~0</apparelMoney>
+    <apparelIgnoreSeasons>true</apparelIgnoreSeasons>
+  </PawnKindDef>
+
+  <PawnKindDef ParentName="MHA_GuardBase">
+    <defName>MHA_Guard_Enforcer</defName>
+    <label>compound enforcer</label>
+    <combatPower>150</combatPower>
+    <modExtensions>
+      <li Class="AnimeBossSummon.QuirkKindExtension">
+        <quirks>
+          <li>MHA_Quirk_MinorStone</li>
+          <li>MHA_Quirk_MinorSpark</li>
+        </quirks>
+        <level>3~6</level>
+      </li>
+    </modExtensions>
+    <apparelRequired>
+      <li>Apparel_Pants</li>
+      <li>Apparel_PowerArmor</li>
+      <li>Apparel_PowerArmorHelmet</li>
+    </apparelRequired>
+    <weaponMoney>500~1600</weaponMoney>
+    <weaponTags>
+      <li>MedievalMeleeDecent</li>
+      <li>MedievalMeleeAdvanced</li>
+    </weaponTags>
+    <skills>
+      <li>
+        <skill>Melee</skill>
+        <range>12~17</range>
+      </li>
+    </skills>
+  </PawnKindDef>
+
+  <PawnKindDef ParentName="MHA_GuardBase">
+    <defName>MHA_Guard_Burner</defName>
+    <label>compound burner</label>
+    <combatPower>125</combatPower>
+    <modExtensions>
+      <li Class="AnimeBossSummon.QuirkKindExtension">
+        <quirks>
+          <li>MHA_Quirk_MinorFlame</li>
+        </quirks>
+        <level>3~6</level>
+      </li>
+    </modExtensions>
+    <apparelRequired>
+      <li>Apparel_FlakVest</li>
+      <li>Apparel_FlakPants</li>
+      <li>Apparel_AdvancedHelmet</li>
+    </apparelRequired>
+    <weaponMoney>300~900</weaponMoney>
+    <weaponTags>
+      <li>MedievalMeleeDecent</li>
+      <li>NeolithicMeleeBasic</li>
+    </weaponTags>
+    <skills>
+      <li>
+        <skill>Melee</skill>
+        <range>10~15</range>
+      </li>
+    </skills>
+  </PawnKindDef>
+
+  <PawnKindDef ParentName="MHA_GuardBase">
+    <defName>MHA_Guard_Gunner</defName>
+    <label>compound gunner</label>
+    <combatPower>125</combatPower>
+    <modExtensions>
+      <li Class="AnimeBossSummon.QuirkKindExtension">
+        <quirks>
+          <li>MHA_Quirk_MinorSight</li>
+          <li>MHA_Quirk_MinorBlast</li>
+        </quirks>
+        <level>2~5</level>
+      </li>
+    </modExtensions>
+    <apparelRequired>
+      <li>Apparel_FlakVest</li>
+      <li>Apparel_FlakPants</li>
+      <li>Apparel_FlakJacket</li>
+      <li>Apparel_AdvancedHelmet</li>
+    </apparelRequired>
+    <weaponMoney>900~2400</weaponMoney>
+    <weaponTags>
+      <li>IndustrialGunAdvanced</li>
+      <li>GunHeavy</li>
+    </weaponTags>
+    <skills>
+      <li>
+        <skill>Shooting</skill>
+        <range>11~16</range>
+      </li>
+    </skills>
+  </PawnKindDef>
+
+</Defs>

@@ -27,7 +27,7 @@
       <Cloth>35</Cloth>
       <Steel>10</Steel>
     </costList>
-    <designationCategory>Furniture</designationCategory>
+    <designationCategory>MHA_Props</designationCategory>
   </ThingDef>
 
   <!-- League of Villains Banner -->
@@ -56,62 +56,7 @@
       <Cloth>35</Cloth>
       <Steel>10</Steel>
     </costList>
-    <designationCategory>Furniture</designationCategory>
-  </ThingDef>
-
-  <!-- U.A. Agency Table (1x2) -->
-  <ThingDef ParentName="TableGatherSpotBase">
-    <defName>MHA_Table_UA</defName>
-    <label>hero agency table (1x2)</label>
-    <description>A sleek tactical briefing and dining table styled after a modern hero agency.</description>
-    <graphicData>
-      <!-- Placeholder: vanilla 1x2 table. Final art: Things/Building/MHA/Table_UA_1x2 -->
-      <texPath>Things/Building/Furniture/Table1x2</texPath>
-      <graphicClass>Graphic_Multi</graphicClass>
-      <drawSize>(3, 4)</drawSize>
-    </graphicData>
-    <size>(1, 2)</size>
-    <statBases>
-      <MaxHitPoints>120</MaxHitPoints>
-      <WorkToBuild>1600</WorkToBuild>
-      <Mass>12</Mass>
-      <Beauty>10</Beauty>
-      <Flammability>0.5</Flammability>
-    </statBases>
-    <costList>
-      <Steel>35</Steel>
-      <WoodLog>20</WoodLog>
-    </costList>
-    <designationCategory>Furniture</designationCategory>
-  </ThingDef>
-
-  <!-- Hero Briefing Chair -->
-  <ThingDef ParentName="ArtableFurnitureBase">
-    <defName>MHA_Chair_UA</defName>
-    <label>hero agency chair</label>
-    <description>An ergonomic steel-framed chair built for long strategy briefings and quick deployment.</description>
-    <graphicData>
-      <texPath>Things/Building/Furniture/DiningChair</texPath>
-      <graphicClass>Graphic_Multi</graphicClass>
-      <drawSize>(1, 1)</drawSize>
-    </graphicData>
-    <altitudeLayer>Building</altitudeLayer>
-    <statBases>
-      <MaxHitPoints>90</MaxHitPoints>
-      <WorkToBuild>1200</WorkToBuild>
-      <Mass>6</Mass>
-      <Beauty>6</Beauty>
-      <Comfort>0.82</Comfort>
-      <Flammability>0.4</Flammability>
-    </statBases>
-    <costList>
-      <Steel>25</Steel>
-      <Cloth>15</Cloth>
-    </costList>
-    <building>
-      <isSittable>true</isSittable>
-    </building>
-    <designationCategory>Furniture</designationCategory>
+    <designationCategory>MHA_Props</designationCategory>
   </ThingDef>
 
 </Defs>

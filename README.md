@@ -4,9 +4,13 @@ An unofficial fan pack for RimWorld 1.7. It needs
 [Anime Boss Summon: Core](https://github.com/LicensedLeaf/Rimworld-Anime-Mod-Core).
 
 - Summon 14 heroes, each with their own Quirk, look and hero costume.
-- Heroes retreat instead of dying, and keep their gear and progress.
-- Five tiers of villain raids. Beaten villains escape, return stronger, and fall
-  only in a showdown at their hideout.
+- One more is a mystery. Look for the question mark in the summon hall, then
+  storm a fortified compound in the quest "Rescue Toki-chan".
+- Heroes retreat instead of dying. They keep their gear and progress, and need 8
+  to 12 days to recover.
+- Five tiers of villain raids, meant to be very hard. Beaten villains escape,
+  return stronger, and fall only in a showdown with several phases.
+- U.A. furniture and a plushie of every hero, in the "hero academy" build menu.
 
 ## Requirements
 

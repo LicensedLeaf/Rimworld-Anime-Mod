@@ -99,4 +99,23 @@
     </modExtensions>
   </GeneDef>
 
+  <GeneDef ParentName="MHA_QuirkBase">
+    <defName>MHA_Quirk_NomuLesser</defName>
+    <label>spliced quirk</label>
+    <description>One stolen Quirk, badly fitted into a body that never agreed to it.</description>
+    <iconPath>UI/Icons/Genes/Gene_TotalHealing</iconPath>
+    <modExtensions>
+      <li Class="AnimeBossSummon.QuirkExtension">
+        <resourceLabel>power</resourceLabel>
+        <regenPerSecond>2</regenPerSecond>
+        <passives>
+          <li>MHA_Passive_NomuLesser</li>
+        </passives>
+        <powers>
+          <li><ability>MHA_NomuPounce</ability><level>1</level></li>
+        </powers>
+      </li>
+    </modExtensions>
+  </GeneDef>
+
 </Defs>
