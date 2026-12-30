@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Every folder holds a few versions of the sound, and the game picks one each time. -->
+
+  <SoundDef>
+    <defName>MHA_Sound_DetroitSmash</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder">
+            <clipFolderPath>MHA/DetroitSmash</clipFolderPath>
+          </li>
+        </grains>
+        <volumeRange>75~75</volumeRange>
+        <pitchRange>0.96~1.04</pitchRange>
+        <distRange>30~90</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>MHA_Sound_BlueFire</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder">
+            <clipFolderPath>MHA/BlueFire</clipFolderPath>
+          </li>
+        </grains>
+        <volumeRange>65~65</volumeRange>
+        <pitchRange>0.96~1.04</pitchRange>
+        <distRange>30~90</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>MHA_Sound_IceWave</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder">
+            <clipFolderPath>MHA/IceWave</clipFolderPath>
+          </li>
+        </grains>
+        <volumeRange>65~65</volumeRange>
+        <pitchRange>0.96~1.04</pitchRange>
+        <distRange>30~90</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>MHA_Sound_HowitzerImpact</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder">
+            <clipFolderPath>MHA/HowitzerImpact</clipFolderPath>
+          </li>
+        </grains>
+        <volumeRange>80~80</volumeRange>
+        <pitchRange>0.96~1.04</pitchRange>
+        <distRange>30~90</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>MHA_Sound_Blackwhip</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder">
+            <clipFolderPath>MHA/Blackwhip</clipFolderPath>
+          </li>
+        </grains>
+        <volumeRange>65~65</volumeRange>
+        <pitchRange>0.96~1.04</pitchRange>
+        <distRange>30~90</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>MHA_Sound_FeatherStorm</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder">
+            <clipFolderPath>MHA/FeatherStorm</clipFolderPath>
+          </li>
+        </grains>
+        <volumeRange>65~65</volumeRange>
+        <pitchRange>0.96~1.04</pitchRange>
+        <distRange>30~90</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+</Defs>

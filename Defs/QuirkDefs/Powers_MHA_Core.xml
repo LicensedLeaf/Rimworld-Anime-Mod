@@ -74,7 +74,9 @@
     <castTime>20</castTime>
     <cooldownTime>600</cooldownTime>
     <range>19.9</range>
+    <castSound>MHA_Sound_Blackwhip</castSound>
     <modExtensions>
+      <li Class="AnimeBossSummon.AbilityExtension_Effect"><effect>MHA_FX_Blackwhip</effect></li>
       <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>20</cost></li>
       <li Class="VEF.Abilities.AbilityExtension_Stun"><stunTicks>180</stunTicks></li>
     </modExtensions>
@@ -92,8 +94,9 @@
     <range>9.9</range>
     <radius>4.9</radius>
     <power>130</power>
-    <castSound>Explosion_GiantBomb</castSound>
+    <castSound>MHA_Sound_DetroitSmash</castSound>
     <modExtensions>
+      <li Class="AnimeBossSummon.AbilityExtension_Effect"><effect>MHA_FX_DetroitSmash</effect></li>
       <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>60</cost><ultimate>true</ultimate></li>
       <li Class="AnimeBossSummon.AbilityExtension_Shockwave">
         <angle>360</angle>

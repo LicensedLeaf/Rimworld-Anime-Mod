@@ -625,8 +625,9 @@
     <cooldownTime>360</cooldownTime>
     <range>15.9</range>
     <power>30</power>
-    <castSound>FireSpew_Resolve</castSound>
+    <castSound>MHA_Sound_BlueFire</castSound>
     <modExtensions>
+      <li Class="AnimeBossSummon.AbilityExtension_Effect"><effect>MHA_FX_BlueFire</effect></li>
       <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>22</cost></li>
       <li Class="AnimeBossSummon.AbilityExtension_Shockwave">
         <angle>45</angle>

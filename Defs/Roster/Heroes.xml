@@ -420,8 +420,9 @@
     <range>9.9</range>
     <radius>5.4</radius>
     <power>80</power>
-    <castSound>Explosion_GiantBomb</castSound>
+    <castSound>MHA_Sound_HowitzerImpact</castSound>
     <modExtensions>
+      <li Class="AnimeBossSummon.AbilityExtension_Effect"><effect>MHA_FX_HowitzerImpact</effect></li>
       <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>65</cost><ultimate>true</ultimate></li>
       <li Class="AnimeBossSummon.AbilityExtension_Shockwave">
         <angle>360</angle>
@@ -580,8 +581,9 @@
     <range>14.9</range>
     <power>16</power>
     <durationTime>900</durationTime>
-    <castSound>Explosion_Smoke</castSound>
+    <castSound>MHA_Sound_IceWave</castSound>
     <modExtensions>
+      <li Class="AnimeBossSummon.AbilityExtension_Effect"><effect>MHA_FX_IceWave</effect></li>
       <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>20</cost></li>
       <li Class="AnimeBossSummon.AbilityExtension_Shockwave">
         <angle>45</angle>
@@ -2130,7 +2132,9 @@
     <cooldownTime>360</cooldownTime>
     <range>17.9</range>
     <power>38</power>
+    <castSound>MHA_Sound_FeatherStorm</castSound>
     <modExtensions>
+      <li Class="AnimeBossSummon.AbilityExtension_Effect"><effect>MHA_FX_FeatherStorm</effect></li>
       <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>18</cost></li>
       <li Class="AnimeBossSummon.AbilityExtension_Shockwave">
         <angle>30</angle>
