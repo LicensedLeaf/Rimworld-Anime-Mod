@@ -1026,6 +1026,40 @@
   </ThingDef>
 
   <ThingDef ParentName="MHA_VillainSuitBase">
+    <defName>MHA_Suit_Twice</defName>
+    <label>split suit (clothes)</label>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/ShirtBasic/ShirtBasic</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(36, 38, 42)</color>
+    </graphicData>
+    <apparel>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/ShirtBasic/ShirtBasic</wornGraphicPath>
+    </apparel>
+  </ThingDef>
+  <ThingDef ParentName="MHA_VillainLegsBase">
+    <defName>MHA_Legs_Twice</defName>
+    <label>split suit (trousers)</label>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/Pants/Pants</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(36, 38, 42)</color>
+    </graphicData>
+  </ThingDef>
+  <ThingDef ParentName="MHA_VillainGearBase">
+    <defName>MHA_Gear_Twice</defName>
+    <label>split mask</label>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/Tuque/Tuque</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(36, 38, 42)</color>
+    </graphicData>
+    <apparel>
+      <renderSkipFlags><li>None</li></renderSkipFlags>
+    </apparel>
+  </ThingDef>
+
+  <ThingDef ParentName="MHA_VillainSuitBase">
     <defName>MHA_Suit_Overhaul</defName>
     <label>plague mask (clothes)</label>
     <graphicData>

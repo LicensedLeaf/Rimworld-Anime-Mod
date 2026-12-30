@@ -809,6 +809,172 @@
     <description>[PAWN_nameDef] wants to live honestly, which would be easier to support if it involved fewer knives.</description>
   </BackstoryDef>
 
+  <!-- Jin Bubaigawara, Twice -->
+
+  <AnimeBossSummon.CharacterDef>
+    <defName>MHA_Boss_Twice</defName>
+    <label>Jin Bubaigawara, Twice</label>
+    <pawnKind>MHA_Kind_Villain</pawnKind>
+    <firstName>Jin</firstName>
+    <nickName>Twice</nickName>
+    <lastName>Bubaigawara</lastName>
+    <gender>Male</gender>
+    <age>31</age>
+    <childhood>MHA_Twice_Child</childhood>
+    <adulthood>MHA_Twice_Adult</adulthood>
+    <hair>Tuft</hair>
+    <hairColor>(214, 186, 112)</hairColor>
+    <skinColor>(226, 192, 166)</skinColor>
+    <bodyType>Male</bodyType>
+    <traits>
+      <Kind>0</Kind>
+      <Neurotic>1</Neurotic>
+    </traits>
+    <skills>
+      <li><skill>Melee</skill><level>13</level><passion>Major</passion></li>
+      <li><skill>Social</skill><level>5</level></li>
+    </skills>
+    <outfit>
+      <li><apparel>MHA_Suit_Twice</apparel></li>
+      <li><apparel>MHA_Legs_Twice</apparel></li>
+      <li><apparel>MHA_Gear_Twice</apparel></li>
+    </outfit>
+    <eyeColors><li>(120, 130, 140)</li></eyeColors>
+    <quirkGene>MHA_Quirk_Twice</quirkGene>
+    <quirkLevel>4</quirkLevel>
+  </AnimeBossSummon.CharacterDef>
+
+  <GeneDef ParentName="MHA_QuirkBase">
+    <defName>MHA_Quirk_Twice</defName>
+    <label>double</label>
+    <description>Makes a second one of anything the bearer knows well enough, people included. The copies think and fight for themselves, but they break easily.</description>
+    <iconPath>UI/Icons/Genes/Gene_ElongatedFingers</iconPath>
+    <modExtensions>
+      <li Class="AnimeBossSummon.QuirkExtension">
+        <resourceLabel>focus</resourceLabel>
+        <maxStamina>120</maxStamina>
+        <regenPerSecond>2</regenPerSecond>
+        <passives><li>MHA_Passive_Twice</li></passives>
+        <powers>
+          <li><ability>MHA_TapeLash</ability><level>1</level></li>
+          <li><ability>MHA_Double</ability><level>1</level></li>
+          <li><ability>MHA_DoubleParade</ability><level>4</level></li>
+        </powers>
+      </li>
+    </modExtensions>
+  </GeneDef>
+
+  <HediffDef>
+    <defName>MHA_Passive_Twice</defName>
+    <label>two minds</label>
+    <description>One half wants to run and the other half wants to fight, so he is always moving.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <comps>
+      <li Class="HediffCompProperties_VerbGiver">
+        <tools>
+          <li>
+            <label>steel tape</label>
+            <capacities><li>Blunt</li></capacities>
+            <power>20</power>
+            <armorPenetration>0.6</armorPenetration>
+            <cooldownTime>1.4</cooldownTime>
+            <soundMeleeHit>MeleeHit_BionicPunch</soundMeleeHit>
+            <soundMeleeMiss>MeleeMiss_BionicPunch</soundMeleeMiss>
+          </li>
+        </tools>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statOffsets>
+          <MeleeDodgeChance>12</MeleeDodgeChance>
+        </statOffsets>
+        <statFactors>
+          <MoveSpeed>1.2</MoveSpeed>
+          <IncomingDamageFactor>0.4</IncomingDamageFactor>
+          <StaggerDurationFactor>0.5</StaggerDurationFactor>
+        </statFactors>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <VEF.Abilities.AbilityDef ParentName="ABS_QuirkPower">
+    <defName>MHA_TapeLash</defName>
+    <label>steel tape lash</label>
+    <description>Snaps a sharpened steel tape measure across everyone in front.</description>
+    <iconPath>UI/Abilities/PiercingSpine</iconPath>
+    <abilityClass>AnimeBossSummon.Ability_Shockwave</abilityClass>
+    <targetMode>Location</targetMode>
+    <castTime>25</castTime>
+    <cooldownTime>420</cooldownTime>
+    <range>7.9</range>
+    <power>22</power>
+    <modExtensions>
+      <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>15</cost></li>
+      <li Class="AnimeBossSummon.AbilityExtension_Shockwave">
+        <angle>50</angle>
+        <damageDef>Cut</damageDef>
+        <armorPenetration>0.7</armorPenetration>
+      </li>
+    </modExtensions>
+  </VEF.Abilities.AbilityDef>
+
+  <VEF.Abilities.AbilityDef ParentName="ABS_QuirkPower">
+    <defName>MHA_Double</defName>
+    <label>double</label>
+    <description>Makes a copy of another named villain nearby, or of himself if he is alone. The copy hits half as hard, breaks easily, and falls apart after about 40 seconds.</description>
+    <iconPath>UI/Abilities/Skip</iconPath>
+    <abilityClass>AnimeBossSummon.Ability_Double</abilityClass>
+    <targetMode>Self</targetMode>
+    <castTime>60</castTime>
+    <cooldownTime>1200</cooldownTime>
+    <radius>20</radius>
+    <modExtensions>
+      <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>35</cost></li>
+      <li Class="AnimeBossSummon.AbilityExtension_Double">
+        <count>1</count>
+        <most>3</most>
+        <others>true</others>
+      </li>
+    </modExtensions>
+  </VEF.Abilities.AbilityDef>
+
+  <VEF.Abilities.AbilityDef ParentName="ABS_QuirkPower">
+    <defName>MHA_DoubleParade</defName>
+    <label>parade of one</label>
+    <description>Five copies of himself at once, all of them arguing. They hit half as hard, break easily, and fall apart after about 40 seconds.</description>
+    <iconPath>UI/Abilities/VoidTerror</iconPath>
+    <abilityClass>AnimeBossSummon.Ability_Double</abilityClass>
+    <targetMode>Self</targetMode>
+    <castTime>120</castTime>
+    <cooldownTime>5000</cooldownTime>
+    <modExtensions>
+      <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>80</cost><ultimate>true</ultimate></li>
+      <li Class="AnimeBossSummon.AbilityExtension_Double">
+        <count>5</count>
+        <most>2</most>
+      </li>
+    </modExtensions>
+  </VEF.Abilities.AbilityDef>
+
+  <BackstoryDef ParentName="MHA_BackstoryBase">
+    <defName>MHA_Twice_Child</defName>
+    <slot>Childhood</slot>
+    <title>boy on his own</title>
+    <titleShort>loner</titleShort>
+    <description>[PAWN_nameDef] lost [PAWN_possessive] family early and learned to be [PAWN_possessive] own company. With [PAWN_possessive] Quirk, that was not only a saying.</description>
+  </BackstoryDef>
+
+  <BackstoryDef ParentName="MHA_BackstoryBase">
+    <defName>MHA_Twice_Adult</defName>
+    <slot>Adulthood</slot>
+    <title>man of two minds</title>
+    <titleShort>villain</titleShort>
+    <description>[PAWN_nameDef] made one copy of [PAWN_objective]self too many and no longer knows which one is left. [PAWN_pronoun] disagrees with [PAWN_objective]self out loud, and would do anything for the few people who do not mind.</description>
+  </BackstoryDef>
+
   <!-- Kai Chisaki, Overhaul -->
 
   <AnimeBossSummon.CharacterDef>
@@ -1237,7 +1403,7 @@
     <tier>3</tier>
     <faction>MHA_LeagueOfVillains</faction>
     <boss>MHA_Boss_Dabi</boss>
-    <lieutenants><li>MHA_Boss_Toga</li></lieutenants>
+    <lieutenants><li>MHA_Boss_Toga</li><li>MHA_Boss_Twice</li></lieutenants>
     <guards><li><kind>MHA_LoV_Nomu</kind><count>2</count></li></guards>
     <escorts>
       <li><kind>MHA_LoV_Quirked</kind><weight>10</weight></li>
@@ -1251,8 +1417,8 @@
     <pointsFactor>1.4</pointsFactor>
     <escortPoints>600~6000</escortPoints>
     <rewardShards>15</rewardShards>
-    <warningText>The League has gathered a strike team. Dabi and Himiko Toga lead it, and they want your heroes taken apart in public.\n\nExpect them in about {0}, with two Nomu. Dabi's blue fire spreads fast, so clear anything that burns and keep firefoam ready.</warningText>
-    <arrivalText>The Vanguard Action Squad is here. Dabi is already setting fires, and Toga is looking for someone standing alone.</arrivalText>
+    <warningText>The League has gathered a strike team. Dabi, Himiko Toga and Twice lead it, and they want your heroes taken apart in public.\n\nExpect them in about {0}, with two Nomu. Dabi's blue fire spreads fast, so clear anything that burns and keep firefoam ready. Twice makes copies of himself and of the others. They break easily and vanish when he is beaten, so go for him first.</warningText>
+    <arrivalText>The Vanguard Action Squad is here. Dabi is already setting fires, Toga is looking for someone standing alone, and there is more than one Twice.</arrivalText>
     <victoryText>The Vanguard Action Squad is broken.\n\n{0} summon shards were recovered.</victoryText>
   </AnimeBossSummon.RaidArcDef>
 
