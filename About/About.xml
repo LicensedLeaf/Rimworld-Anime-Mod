@@ -3,12 +3,12 @@
   <name>Anime Boss Summon: My Hero Academia</name>
   <author>LicensedLeaf</author>
   <packageId>LicensedLeaf.AnimeBossSummon.MHA</packageId>
-  <modVersion>0.20.0</modVersion>
+  <modVersion>0.21.0</modVersion>
   <url>https://github.com/LicensedLeaf/Rimworld-Anime-Mod</url>
   <supportedVersions>
     <li>1.7</li>
   </supportedVersions>
-  <description>Summon 14 heroes with their own Quirks, looks and hero costumes, then face villains who escape, come back stronger, and fall only in a showdown at their hideout. Unofficial fan mod.</description>
+  <description>Summon 15 heroes with their own Quirks, looks and hero costumes, then face villains who escape, come back stronger, and fall only in a showdown at their hideout. Unofficial fan mod.</description>
   <modDependencies>
     <li>
       <packageId>brrainz.harmony</packageId>

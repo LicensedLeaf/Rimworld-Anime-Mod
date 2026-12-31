@@ -1,0 +1,611 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Kurogiri, Mr. Compress and Gigantomachia, with their Quirks, powers, pasts and clothes. -->
+<Defs>
+
+  <!-- Kurogiri -->
+
+  <AnimeBossSummon.CharacterDef>
+    <defName>MHA_Boss_Kurogiri</defName>
+    <label>Kurogiri</label>
+    <pawnKind>MHA_Kind_Villain</pawnKind>
+    <firstName>Kurogiri</firstName>
+    <nickName>Kurogiri</nickName>
+    <gender>Male</gender>
+    <age>33</age>
+    <childhood>MHA_Kurogiri_Child</childhood>
+    <adulthood>MHA_Kurogiri_Adult</adulthood>
+    <hair>Flowy</hair>
+    <hairColor>(52, 30, 84)</hairColor>
+    <skinColor>(70, 48, 104)</skinColor>
+    <bodyType>Male</bodyType>
+    <traits>
+      <Kind>0</Kind>
+      <Nerves>2</Nerves>
+    </traits>
+    <skills>
+      <li><skill>Melee</skill><level>9</level></li>
+      <li><skill>Cooking</skill><level>12</level><passion>Minor</passion></li>
+      <li><skill>Social</skill><level>9</level></li>
+    </skills>
+    <outfit>
+      <li><apparel>MHA_Suit_Kurogiri</apparel></li>
+      <li><apparel>MHA_Legs_Kurogiri</apparel></li>
+      <li><apparel>MHA_Outer_Kurogiri</apparel></li>
+    </outfit>
+    <eyeColors><li>(250, 214, 70)</li></eyeColors>
+    <quirkGene>MHA_Quirk_Kurogiri</quirkGene>
+    <quirkLevel>5</quirkLevel>
+  </AnimeBossSummon.CharacterDef>
+  <GeneDef ParentName="MHA_QuirkBase">
+    <defName>MHA_Quirk_Kurogiri</defName>
+    <label>warp gate</label>
+    <description>Black mist that is a door to wherever the bearer knows the way. It can also be a door for somebody else, whether they want to go or not.</description>
+    <iconPath>UI/Icons/Genes/Gene_ElongatedFingers</iconPath>
+    <modExtensions>
+      <li Class="AnimeBossSummon.QuirkExtension">
+        <resourceLabel>mist</resourceLabel>
+        <barColor>(0.35, 0.18, 0.55)</barColor>
+        <maxStamina>140</maxStamina>
+        <regenPerSecond>2.2</regenPerSecond>
+        <passives><li>MHA_Passive_Kurogiri</li></passives>
+        <powers>
+          <li><ability>MHA_WarpMist</ability><level>1</level></li>
+          <li><ability>MHA_WarpAway</ability><level>2</level></li>
+        </powers>
+      </li>
+    </modExtensions>
+  </GeneDef>
+  <HediffDef>
+    <defName>MHA_Passive_Kurogiri</defName>
+    <label>body of mist</label>
+    <description>Most blows go through mist and hit nothing. There is still somebody in there.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <comps>
+      <li Class="HediffCompProperties_VerbGiver">
+        <tools>
+          <li>
+            <label>steel collar</label>
+            <capacities><li>Blunt</li></capacities>
+            <power>18</power>
+            <armorPenetration>0.4</armorPenetration>
+            <cooldownTime>1.5</cooldownTime>
+            <soundMeleeHit>MeleeHit_BionicPunch</soundMeleeHit>
+            <soundMeleeMiss>MeleeMiss_BionicPunch</soundMeleeMiss>
+          </li>
+        </tools>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statOffsets>
+          <MeleeDodgeChance>16</MeleeDodgeChance>
+        </statOffsets>
+        <statFactors>
+          <IncomingDamageFactor>0.3</IncomingDamageFactor>
+          <StaggerDurationFactor>0.5</StaggerDurationFactor>
+        </statFactors>
+      </li>
+    </stages>
+  </HediffDef>
+  <VEF.Abilities.AbilityDef ParentName="ABS_QuirkPower">
+    <defName>MHA_WarpMist</defName>
+    <label>warp mist</label>
+    <description>A bank of black mist rolls forward. Whoever stands in it is torn at from a dozen small gates at once and thrown back.</description>
+    <iconPath>UI/Abilities/Smokepop</iconPath>
+    <castSound>MHA_Sound_Gas</castSound>
+    <abilityClass>AnimeBossSummon.Ability_Shockwave</abilityClass>
+    <targetMode>Location</targetMode>
+    <castTime>40</castTime>
+    <cooldownTime>600</cooldownTime>
+    <range>9.9</range>
+    <power>20</power>
+    <modExtensions>
+      <li Class="AnimeBossSummon.AbilityExtension_Effect">
+        <effect>MHA_FX_WarpMist</effect>
+      </li>
+      <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>20</cost></li>
+      <li Class="AnimeBossSummon.AbilityExtension_Shockwave">
+        <angle>60</angle>
+        <damageDef>Cut</damageDef>
+        <armorPenetration>0.6</armorPenetration>
+        <stunTicks>60</stunTicks>
+        <knockback>2</knockback>
+        <visual>Gas</visual>
+      </li>
+    </modExtensions>
+  </VEF.Abilities.AbilityDef>
+  <VEF.Abilities.AbilityDef ParentName="ABS_QuirkPower">
+    <defName>MHA_WarpAway</defName>
+    <label>through the gate</label>
+    <description>A gate opens around one enemy and closes again. They are now somewhere else, on their own.</description>
+    <iconPath>UI/Abilities/Skip</iconPath>
+    <castSound>MHA_Sound_GasBig</castSound>
+    <abilityClass>AnimeBossSummon.Ability_WarpAway</abilityClass>
+    <targetMode>Pawn</targetMode>
+    <castTime>30</castTime>
+    <cooldownTime>900</cooldownTime>
+    <range>15.9</range>
+    <modExtensions>
+      <li Class="AnimeBossSummon.AbilityExtension_Effect">
+        <effect>MHA_FX_WarpAway</effect>
+      </li>
+      <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>25</cost></li>
+      <li Class="VEF.Abilities.AbilityExtension_Stun"><stunTicks>90</stunTicks></li>
+    </modExtensions>
+  </VEF.Abilities.AbilityDef>
+  <BackstoryDef ParentName="MHA_BackstoryBase">
+    <defName>MHA_Kurogiri_Child</defName>
+    <slot>Childhood</slot>
+    <title>nobody's past</title>
+    <titleShort>nobody</titleShort>
+    <description>Ask [PAWN_nameDef] about [PAWN_possessive] childhood and there is a pause, and then a polite answer to a different question.</description>
+  </BackstoryDef>
+  <BackstoryDef ParentName="MHA_BackstoryBase">
+    <defName>MHA_Kurogiri_Adult</defName>
+    <slot>Adulthood</slot>
+    <title>keeper of the bar</title>
+    <titleShort>barkeeper</titleShort>
+    <description>[PAWN_nameDef] polishes the glasses, opens the doors, and makes sure that one young man comes home in one piece. It was the only order [PAWN_pronoun] was ever given.</description>
+  </BackstoryDef>
+  <ThingDef ParentName="MHA_VillainSuitBase">
+    <defName>MHA_Suit_Kurogiri</defName>
+    <label>barkeeper clothes</label>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/ShirtButton/ShirtButton</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(236, 236, 238)</color>
+    </graphicData>
+    <apparel>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/ShirtButton/ShirtButton</wornGraphicPath>
+    </apparel>
+  </ThingDef>
+  <ThingDef ParentName="MHA_VillainLegsBase">
+    <defName>MHA_Legs_Kurogiri</defName>
+    <label>barkeeper clothes (trousers)</label>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/Pants/Pants</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(40, 38, 48)</color>
+    </graphicData>
+  </ThingDef>
+  <ThingDef ParentName="MHA_VillainOuterBase">
+    <defName>MHA_Outer_Kurogiri</defName>
+    <label>barkeeper clothes (vest and collar)</label>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/FlakVest/FlakVest</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(46, 44, 56)</color>
+    </graphicData>
+    <apparel>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/FlakVest/FlakVest</wornGraphicPath>
+      <layers><li>Middle</li></layers>
+    </apparel>
+  </ThingDef>
+
+  <!-- Atsuhiro Sako, Mr. Compress -->
+
+  <AnimeBossSummon.CharacterDef>
+    <defName>MHA_Boss_Compress</defName>
+    <label>Atsuhiro Sako, Mr. Compress</label>
+    <pawnKind>MHA_Kind_Villain</pawnKind>
+    <firstName>Atsuhiro</firstName>
+    <nickName>Mr. Compress</nickName>
+    <lastName>Sako</lastName>
+    <gender>Male</gender>
+    <age>32</age>
+    <childhood>MHA_Compress_Child</childhood>
+    <adulthood>MHA_Compress_Adult</adulthood>
+    <hair>Mop</hair>
+    <hairColor>(62, 44, 36)</hairColor>
+    <skinColor>(228, 196, 170)</skinColor>
+    <bodyType>Male</bodyType>
+    <traits>
+      <Nimble>0</Nimble>
+      <Greedy>0</Greedy>
+    </traits>
+    <skills>
+      <li><skill>Melee</skill><level>12</level><passion>Minor</passion></li>
+      <li><skill>Social</skill><level>13</level><passion>Major</passion></li>
+      <li><skill>Artistic</skill><level>11</level><passion>Major</passion></li>
+    </skills>
+    <outfit>
+      <li><apparel>MHA_Suit_Compress</apparel></li>
+      <li><apparel>MHA_Legs_Compress</apparel></li>
+      <li><apparel>MHA_Outer_Compress</apparel></li>
+      <li><apparel>MHA_Gear_Compress</apparel></li>
+    </outfit>
+    <eyeColors><li>(110, 84, 60)</li></eyeColors>
+    <quirkGene>MHA_Quirk_Compress</quirkGene>
+    <quirkLevel>4</quirkLevel>
+  </AnimeBossSummon.CharacterDef>
+  <GeneDef ParentName="MHA_QuirkBase">
+    <defName>MHA_Quirk_Compress</defName>
+    <label>compress</label>
+    <description>Whatever the bearer touches fits into a glass marble. It stays in there until it is asked to come out.</description>
+    <iconPath>UI/Icons/Genes/Gene_ElongatedFingers</iconPath>
+    <modExtensions>
+      <li Class="AnimeBossSummon.QuirkExtension">
+        <resourceLabel>showmanship</resourceLabel>
+        <maxStamina>120</maxStamina>
+        <regenPerSecond>2.2</regenPerSecond>
+        <passives><li>MHA_Passive_Compress</li></passives>
+        <powers>
+          <li><ability>MHA_Compress</ability><level>1</level></li>
+          <li><ability>MHA_MarbleThrow</ability><level>2</level></li>
+          <li><ability>MHA_MarbleStep</ability><level>2</level></li>
+        </powers>
+      </li>
+    </modExtensions>
+  </GeneDef>
+  <HediffDef>
+    <defName>MHA_Passive_Compress</defName>
+    <label>sleight of hand</label>
+    <description>Whatever you were aiming at, he is not standing there.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <comps>
+      <li Class="HediffCompProperties_VerbGiver">
+        <tools>
+          <li>
+            <label>walking stick</label>
+            <capacities><li>Blunt</li></capacities>
+            <power>18</power>
+            <armorPenetration>0.5</armorPenetration>
+            <cooldownTime>1.5</cooldownTime>
+            <soundMeleeHit>MeleeHit_BionicPunch</soundMeleeHit>
+            <soundMeleeMiss>MeleeMiss_BionicPunch</soundMeleeMiss>
+          </li>
+        </tools>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statOffsets>
+          <MeleeDodgeChance>18</MeleeDodgeChance>
+        </statOffsets>
+        <statFactors>
+          <MoveSpeed>1.25</MoveSpeed>
+          <IncomingDamageFactor>0.4</IncomingDamageFactor>
+          <StaggerDurationFactor>0.5</StaggerDurationFactor>
+        </statFactors>
+      </li>
+    </stages>
+  </HediffDef>
+  <VEF.Abilities.AbilityDef ParentName="ABS_QuirkPower">
+    <defName>MHA_Compress</defName>
+    <label>snap</label>
+    <description>Puts a piece of the target into a marble and hands it back in the wrong place. It hurts, and it takes a moment to understand.</description>
+    <iconPath>UI/Abilities/Neuroquake</iconPath>
+    <castSound>MHA_Sound_Cloth</castSound>
+    <abilityClass>AnimeBossSummon.Ability_Shockwave</abilityClass>
+    <targetMode>Location</targetMode>
+    <castTime>15</castTime>
+    <cooldownTime>420</cooldownTime>
+    <range>3.9</range>
+    <power>24</power>
+    <modExtensions>
+      <li Class="AnimeBossSummon.AbilityExtension_Effect">
+        <effect>MHA_FX_Compress</effect>
+      </li>
+      <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>14</cost></li>
+      <li Class="AnimeBossSummon.AbilityExtension_Shockwave">
+        <angle>70</angle>
+        <damageDef>Cut</damageDef>
+        <armorPenetration>0.7</armorPenetration>
+        <stunTicks>120</stunTicks>
+      </li>
+    </modExtensions>
+  </VEF.Abilities.AbilityDef>
+  <VEF.Abilities.AbilityDef ParentName="ABS_QuirkPower">
+    <defName>MHA_MarbleThrow</defName>
+    <label>a trick with marbles</label>
+    <description>Throws a handful of marbles. Each of them has a piece of somebody's wall inside.</description>
+    <iconPath>UI/Abilities/Flashstorm</iconPath>
+    <castSound>MHA_Sound_Spark</castSound>
+    <abilityClass>AnimeBossSummon.Ability_Shockwave</abilityClass>
+    <targetMode>Location</targetMode>
+    <castTime>30</castTime>
+    <cooldownTime>540</cooldownTime>
+    <range>17.9</range>
+    <radius>2.4</radius>
+    <power>26</power>
+    <modExtensions>
+      <li Class="AnimeBossSummon.AbilityExtension_Effect">
+        <effect>MHA_FX_MarbleThrow</effect>
+      </li>
+      <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>18</cost></li>
+      <li Class="AnimeBossSummon.AbilityExtension_Shockwave">
+        <angle>360</angle>
+        <armorPenetration>0.5</armorPenetration>
+        <stunTicks>45</stunTicks>
+        <knockback>1</knockback>
+      </li>
+    </modExtensions>
+  </VEF.Abilities.AbilityDef>
+  <VEF.Abilities.AbilityDef ParentName="ABS_QuirkPower">
+    <defName>MHA_MarbleStep</defName>
+    <label>exit, stage left</label>
+    <description>Jumps away over the heads of the audience.</description>
+    <iconPath>UI/Abilities/Longjump</iconPath>
+    <castSound>MHA_Sound_Swing</castSound>
+    <abilityClass>AnimeBossSummon.Ability_QuirkLeap</abilityClass>
+    <targetMode>Location</targetMode>
+    <castTime>5</castTime>
+    <cooldownTime>480</cooldownTime>
+    <range>14.9</range>
+    <modExtensions>
+      <li Class="AnimeBossSummon.AbilityExtension_Effect">
+        <effect>MHA_FX_MarbleStep</effect>
+      </li>
+      <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>12</cost></li>
+    </modExtensions>
+  </VEF.Abilities.AbilityDef>
+  <BackstoryDef ParentName="MHA_BackstoryBase">
+    <defName>MHA_Compress_Child</defName>
+    <slot>Childhood</slot>
+    <title>heir of a thief</title>
+    <titleShort>thief's heir</titleShort>
+    <description>[PAWN_nameDef] grew up on stories about an ancestor who stole from the rich and gave to the poor. Nobody else in the family found them funny.</description>
+  </BackstoryDef>
+  <BackstoryDef ParentName="MHA_BackstoryBase">
+    <defName>MHA_Compress_Adult</defName>
+    <slot>Adulthood</slot>
+    <title>entertainer</title>
+    <titleShort>showman</titleShort>
+    <description>A magician first, a thief second, and a villain only because nobody else would have him. [PAWN_nameDef] would never leave without a bow.</description>
+    <skillGains>
+      <Social>5</Social>
+      <Artistic>4</Artistic>
+    </skillGains>
+  </BackstoryDef>
+  <ThingDef ParentName="MHA_VillainSuitBase">
+    <defName>MHA_Suit_Compress</defName>
+    <label>showman's tailcoat (waistcoat)</label>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/ShirtButton/ShirtButton</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(150, 38, 40)</color>
+    </graphicData>
+    <apparel>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/ShirtButton/ShirtButton</wornGraphicPath>
+    </apparel>
+  </ThingDef>
+  <ThingDef ParentName="MHA_VillainLegsBase">
+    <defName>MHA_Legs_Compress</defName>
+    <label>showman's tailcoat (trousers)</label>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/Pants/Pants</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(36, 34, 38)</color>
+    </graphicData>
+  </ThingDef>
+  <ThingDef ParentName="MHA_VillainOuterBase">
+    <defName>MHA_Outer_Compress</defName>
+    <label>showman's tailcoat</label>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/Duster/Duster</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(34, 32, 36)</color>
+    </graphicData>
+    <apparel>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/Duster/Duster</wornGraphicPath>
+      <layers><li>Shell</li></layers>
+    </apparel>
+  </ThingDef>
+  <ThingDef ParentName="MHA_VillainGearBase">
+    <defName>MHA_Gear_Compress</defName>
+    <label>top hat</label>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/BowlerHat/BowlerHat</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(40, 36, 40)</color>
+    </graphicData>
+    <apparel>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/BowlerHat/BowlerHat</wornGraphicPath>
+    </apparel>
+  </ThingDef>
+
+  <!-- Gigantomachia -->
+
+  <AnimeBossSummon.CharacterDef>
+    <defName>MHA_Boss_Gigantomachia</defName>
+    <label>Gigantomachia</label>
+    <pawnKind>MHA_Kind_Villain</pawnKind>
+    <firstName>Gigantomachia</firstName>
+    <nickName>Gigantomachia</nickName>
+    <gender>Male</gender>
+    <age>45</age>
+    <childhood>MHA_Gigantomachia_Child</childhood>
+    <adulthood>MHA_Gigantomachia_Adult</adulthood>
+    <hair>Savage</hair>
+    <hairColor>(96, 62, 40)</hairColor>
+    <skinColor>(158, 138, 122)</skinColor>
+    <bodyType>Hulk</bodyType>
+    <traits>
+      <Tough>0</Tough>
+      <Nerves>2</Nerves>
+    </traits>
+    <skills>
+      <li><skill>Melee</skill><level>16</level><passion>Major</passion></li>
+      <li><skill>Mining</skill><level>18</level></li>
+    </skills>
+    <outfit>
+      <li><apparel>MHA_Suit_Gigantomachia</apparel></li>
+      <li><apparel>MHA_Legs_Gigantomachia</apparel></li>
+    </outfit>
+    <eyeColors><li>(240, 200, 90)</li></eyeColors>
+    <quirkGene>MHA_Quirk_Gigantomachia</quirkGene>
+    <quirkLevel>6</quirkLevel>
+    <body>MHA_Body_Gigantomachia</body>
+  </AnimeBossSummon.CharacterDef>
+  <GeneDef ParentName="MHA_QuirkBase">
+    <defName>MHA_Quirk_Gigantomachia</defName>
+    <label>a walking disaster</label>
+    <description>Seven Quirks in one body that was big to begin with: strength, endurance, a nose like a dog, stone skin, claws, and no idea what being tired means.</description>
+    <iconPath>UI/Icons/Genes/Gene_Robust</iconPath>
+    <modExtensions>
+      <li Class="AnimeBossSummon.QuirkExtension">
+        <resourceLabel>endurance</resourceLabel>
+        <barColor>(0.6, 0.45, 0.3)</barColor>
+        <maxStamina>200</maxStamina>
+        <regenPerSecond>3</regenPerSecond>
+        <passives><li>MHA_Passive_Gigantomachia</li></passives>
+        <powers>
+          <li><ability>MHA_Quake</ability><level>1</level></li>
+          <li><ability>MHA_StoneRush</ability><level>2</level></li>
+        </powers>
+      </li>
+    </modExtensions>
+  </GeneDef>
+  <HediffDef>
+    <defName>MHA_Passive_Gigantomachia</defName>
+    <label>endurance</label>
+    <description>He does not feel pain, he does not get tired, and he has not slept in a long time.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <comps>
+      <li Class="HediffCompProperties_VerbGiver">
+        <tools>
+          <li>
+            <label>stone fist</label>
+            <capacities><li>Blunt</li></capacities>
+            <power>46</power>
+            <armorPenetration>0.7</armorPenetration>
+            <cooldownTime>1.5</cooldownTime>
+            <soundMeleeHit>MeleeHit_BionicPunch</soundMeleeHit>
+            <soundMeleeMiss>MeleeMiss_BionicPunch</soundMeleeMiss>
+          </li>
+        </tools>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <painFactor>0</painFactor>
+        <statOffsets>
+          <PawnBeauty>-1</PawnBeauty>
+        </statOffsets>
+        <statFactors>
+          <MoveSpeed>1.15</MoveSpeed>
+          <IncomingDamageFactor>0.55</IncomingDamageFactor>
+          <StaggerDurationFactor>0.05</StaggerDurationFactor>
+        </statFactors>
+      </li>
+    </stages>
+  </HediffDef>
+  <HediffDef>
+    <defName>MHA_Body_Gigantomachia</defName>
+    <label>giant of stone</label>
+    <description>Three times the height of a person, with a hide like a cliff. Most bullets do not get far enough in to matter.</description>
+    <hediffClass>AnimeBossSummon.Hediff_Giant</hediffClass>
+    <isBad>false</isBad>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <everCurableByItem>false</everCurableByItem>
+    <modExtensions>
+      <li Class="AnimeBossSummon.BodyExtension">
+        <scale>14</scale>
+        <drawScale>2.7</drawScale>
+      </li>
+    </modExtensions>
+    <stages>
+      <li>
+        <statOffsets>
+          <ArmorRating_Sharp>0.80</ArmorRating_Sharp>
+          <ArmorRating_Blunt>0.70</ArmorRating_Blunt>
+          <ArmorRating_Heat>0.60</ArmorRating_Heat>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+  <VEF.Abilities.AbilityDef ParentName="ABS_QuirkPower">
+    <defName>MHA_Quake</defName>
+    <label>shatter the ground</label>
+    <description>Both fists come down, and the ground jumps.</description>
+    <iconPath>UI/Abilities/Neuroquake</iconPath>
+    <castSound>MHA_Sound_HeavyLand</castSound>
+    <abilityClass>AnimeBossSummon.Ability_Shockwave</abilityClass>
+    <targetMode>Location</targetMode>
+    <castTime>50</castTime>
+    <cooldownTime>600</cooldownTime>
+    <range>4.9</range>
+    <radius>4.4</radius>
+    <power>30</power>
+    <modExtensions>
+      <li Class="AnimeBossSummon.AbilityExtension_Effect">
+        <effect>MHA_FX_Quake</effect>
+      </li>
+      <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>25</cost></li>
+      <li Class="AnimeBossSummon.AbilityExtension_Shockwave">
+        <angle>360</angle>
+        <armorPenetration>0.6</armorPenetration>
+        <stunTicks>60</stunTicks>
+        <knockback>3</knockback>
+        <buildingDamageFactor>1.5</buildingDamageFactor>
+      </li>
+    </modExtensions>
+  </VEF.Abilities.AbilityDef>
+  <VEF.Abilities.AbilityDef ParentName="ABS_QuirkPower">
+    <defName>MHA_StoneRush</defName>
+    <label>stone rush</label>
+    <description>Tears a furrow through the ground, and everything standing on it goes with it.</description>
+    <iconPath>UI/Abilities/PiercingSpine</iconPath>
+    <castSound>MHA_Sound_Faultline</castSound>
+    <abilityClass>AnimeBossSummon.Ability_Shockwave</abilityClass>
+    <targetMode>Location</targetMode>
+    <castTime>60</castTime>
+    <cooldownTime>900</cooldownTime>
+    <range>11.9</range>
+    <power>32</power>
+    <modExtensions>
+      <li Class="AnimeBossSummon.AbilityExtension_Effect">
+        <effect>MHA_FX_StoneRush</effect>
+      </li>
+      <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>35</cost></li>
+      <li Class="AnimeBossSummon.AbilityExtension_Shockwave">
+        <angle>40</angle>
+        <armorPenetration>0.6</armorPenetration>
+        <stunTicks>45</stunTicks>
+        <knockback>2</knockback>
+        <buildingDamageFactor>1.2</buildingDamageFactor>
+      </li>
+    </modExtensions>
+  </VEF.Abilities.AbilityDef>
+  <BackstoryDef ParentName="MHA_BackstoryBase">
+    <defName>MHA_Gigantomachia_Child</defName>
+    <slot>Childhood</slot>
+    <title>big child</title>
+    <titleShort>giant</titleShort>
+    <description>[PAWN_nameDef] was too big for every house, every bed and every friend, until somebody was not afraid of [PAWN_objective].</description>
+  </BackstoryDef>
+  <BackstoryDef ParentName="MHA_BackstoryBase">
+    <defName>MHA_Gigantomachia_Adult</defName>
+    <slot>Adulthood</slot>
+    <title>most loyal servant</title>
+    <titleShort>bodyguard</titleShort>
+    <description>[PAWN_nameDef] sleeps in the mountains with a radio around [PAWN_possessive] neck and waits to hear one voice.</description>
+  </BackstoryDef>
+  <ThingDef ParentName="MHA_VillainSuitBase">
+    <defName>MHA_Suit_Gigantomachia</defName>
+    <label>torn wraps</label>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/TribalA/TribalA</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(112, 88, 62)</color>
+    </graphicData>
+    <apparel>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/TribalA/TribalA</wornGraphicPath>
+    </apparel>
+  </ThingDef>
+  <ThingDef ParentName="MHA_VillainLegsBase">
+    <defName>MHA_Legs_Gigantomachia</defName>
+    <label>torn wraps (trousers)</label>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/Pants/Pants</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(78, 64, 50)</color>
+    </graphicData>
+  </ThingDef>
+</Defs>

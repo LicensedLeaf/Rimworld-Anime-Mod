@@ -127,7 +127,7 @@
     <afterArc>MHA_Arc_Vanguard</afterArc>
     <minDays>45</minDays>
     <rewardShards>5</rewardShards>
-    <arrivalText>Dabi has come alone, and he is not here to steal or to win anything. He wants to see it burn.\n\nEverything near him catches fire. He stays for about four hours. If nobody stops him by then, he sets the whole land alight before he leaves, and no rain will come to put it out. Beat him earlier, and the fire will be much smaller.\n\nWood burns. Stone does not. Bring your people under a stone roof, and keep Endeavor or Shoto close.</arrivalText>
+    <arrivalText>Dabi has come alone, and he is not here to steal or to win anything. He wants to see it burn.\n\nEverything near him catches fire, and the sky dries up while he is here. He stays for about four hours. If nobody stops him by then, he sets the whole land alight before he leaves, and no rain will come to put it out. Beat him earlier, and the fire will be much smaller.\n\nWood burns. Stone does not. Bring your people under a stone roof, and keep Endeavor or Shoto close.</arrivalText>
     <victoryText>Dabi is gone, still laughing. The fires he started are not. Put them out while there is something left to save.</victoryText>
     <leaveText>Dabi has seen enough. He walks off, and behind him the horizon turns blue and then orange.\n\nThe whole land is burning. It will go on for about eight hours, and there will be no rain.</leaveText>
   </AnimeBossSummon.VillainRaidDef>

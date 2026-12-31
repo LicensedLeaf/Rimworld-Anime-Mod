@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Mt. Lady, with her Quirk, powers, past and clothes. -->
+<Defs>
+
+  <AnimeBossSummon.HeroDef>
+    <defName>MHA_Hero_MtLady</defName>
+    <label>Yu Takeyama, Mt. Lady</label>
+    <tagline>Too big for the door, just right for the front page.</tagline>
+    <description>A young pro hero who turns into a giant and never misses a camera. She is vain, always short of money, and the one who stands in the way when something enormous comes running.</description>
+    <pack>MHA_Pack</pack>
+    <stars>4</stars>
+    <recoveryDays>10</recoveryDays>
+    <order>15</order>
+    <summonWeight>0.6</summonWeight>
+    <pawnKind>MHA_Kind_Hero</pawnKind>
+    <firstName>Yu</firstName>
+    <nickName>Mt. Lady</nickName>
+    <civilianName>Takeyama</civilianName>
+    <lastName>Takeyama</lastName>
+    <gender>Female</gender>
+    <age>24</age>
+    <childhood>MHA_MtLady_Child</childhood>
+    <adulthood>MHA_MtLady_Adult</adulthood>
+    <hair>Flowy</hair>
+    <hairColor>(236, 206, 128)</hairColor>
+    <skinColor>(246, 214, 188)</skinColor>
+    <bodyType>Female</bodyType>
+    <traits>
+      <Tough>0</Tough>
+      <Greedy>0</Greedy>
+    </traits>
+    <skills>
+      <li><skill>Melee</skill><level>12</level><passion>Major</passion></li>
+      <li><skill>Social</skill><level>12</level><passion>Major</passion></li>
+      <li><skill>Construction</skill><level>8</level></li>
+      <li><skill>Mining</skill><level>8</level></li>
+      <li><skill>Artistic</skill><level>6</level><passion>Minor</passion></li>
+      <li><skill>Cooking</skill><level>4</level></li>
+    </skills>
+    <outfit>
+      <li><apparel>Apparel_CollarShirt</apparel><color>(232, 214, 226)</color></li>
+      <li><apparel>MHA_Trousers</apparel><color>(88, 92, 120)</color></li>
+    </outfit>
+    <costume>
+      <li><apparel>MHA_Suit_MtLady</apparel></li>
+      <li><apparel>MHA_Legs_MtLady</apparel></li>
+      <li><apparel>MHA_Outer_MtLady</apparel></li>
+    </costume>
+    <transform>ABS_Transform_Mist</transform>
+    <eyeColors><li>(170, 120, 190)</li></eyeColors>
+    <quirkGene>MHA_Quirk_MtLady</quirkGene>
+    <quirkLevel>3</quirkLevel>
+  </AnimeBossSummon.HeroDef>
+
+  <GeneDef ParentName="MHA_QuirkBase">
+    <defName>MHA_Quirk_MtLady</defName>
+    <label>gigantification</label>
+    <description>Turns the bearer into a giant, or back, and nothing in between.</description>
+    <iconPath>UI/Icons/Genes/Gene_Robust</iconPath>
+    <modExtensions>
+      <li Class="AnimeBossSummon.QuirkExtension">
+        <resourceLabel>stature</resourceLabel>
+        <barColor>(0.7, 0.45, 0.8)</barColor>
+        <regenPerSecond>1.4</regenPerSecond>
+        <passives><li>MHA_Passive_MtLady</li><li>MHA_Perk_MtLady</li></passives>
+        <powers>
+          <li><ability>MHA_Gigantify</ability><level>1</level></li>
+          <li><ability>MHA_GiantStomp</ability><level>2</level></li>
+          <li><ability>MHA_CanyonCannon</ability><level>5</level></li>
+        </powers>
+      </li>
+    </modExtensions>
+  </GeneDef>
+  <HediffDef>
+    <defName>MHA_Passive_MtLady</defName>
+    <label>trained fighter</label>
+    <description>She does not need to be big to win a brawl.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <comps>
+      <li Class="HediffCompProperties_VerbGiver">
+        <tools>
+          <li>
+            <label>high kick</label>
+            <capacities><li>Blunt</li></capacities>
+            <power>22</power>
+            <armorPenetration>0.5</armorPenetration>
+            <cooldownTime>1.5</cooldownTime>
+            <soundMeleeHit>MeleeHit_BionicPunch</soundMeleeHit>
+            <soundMeleeMiss>MeleeMiss_BionicPunch</soundMeleeMiss>
+          </li>
+        </tools>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statOffsets>
+          <MeleeDodgeChance>6</MeleeDodgeChance>
+        </statOffsets>
+        <statFactors>
+          <IncomingDamageFactor>0.55</IncomingDamageFactor>
+        </statFactors>
+      </li>
+    </stages>
+  </HediffDef>
+  <HediffDef ParentName="MHA_PerkBase">
+    <defName>MHA_Perk_MtLady</defName>
+    <label>media darling</label>
+    <description>Everybody has seen her on the news, and everybody wants a picture. Prices are better with her around.</description>
+    <stages>
+      <li>
+        <statOffsets>
+          <SocialImpact>0.25</SocialImpact>
+          <TradePriceImprovement>0.1</TradePriceImprovement>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+  <HediffDef ParentName="MHA_TimedBase">
+    <defName>MHA_Gigantified</defName>
+    <label>gigantification</label>
+    <description>As tall as a house. It takes many times as much to bring her down, and wounds shrink with her when she turns back. She cannot stay this big under a roof, or when she is knocked out.</description>
+    <hediffClass>AnimeBossSummon.Hediff_Grown</hediffClass>
+    <defaultLabelColor>(0.85, 0.65, 0.95)</defaultLabelColor>
+    <isBad>false</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <modExtensions>
+      <li Class="AnimeBossSummon.BodyExtension">
+        <scale>6</scale>
+        <drawScale>2.7</drawScale>
+      </li>
+    </modExtensions>
+    <stages>
+      <li>
+        <statOffsets>
+          <ArmorRating_Sharp>0.20</ArmorRating_Sharp>
+          <ArmorRating_Blunt>0.30</ArmorRating_Blunt>
+          <MeleeDodgeChance>-20</MeleeDodgeChance>
+        </statOffsets>
+        <statFactors>
+          <MeleeDamageFactor>2.2</MeleeDamageFactor>
+          <MoveSpeed>1.25</MoveSpeed>
+          <StaggerDurationFactor>0.2</StaggerDurationFactor>
+        </statFactors>
+      </li>
+    </stages>
+  </HediffDef>
+  <VEF.Abilities.AbilityDef ParentName="ABS_QuirkPower">
+    <defName>MHA_Gigantify</defName>
+    <label>gigantification</label>
+    <description>Become a giant for 50 seconds. Needs open sky. A giant can take many times as much, hits more than twice as hard, and is the only one who can stop another giant who is running. Going under a roof ends it.</description>
+    <iconPath>UI/Abilities/WordOfJoy</iconPath>
+    <castSound>MHA_Sound_HardenBig</castSound>
+    <targetMode>Self</targetMode>
+    <castTime>30</castTime>
+    <durationTime>3000</durationTime>
+    <cooldownTime>4200</cooldownTime>
+    <modExtensions>
+      <li Class="AnimeBossSummon.AbilityExtension_Effect">
+        <effect>MHA_FX_Gigantify</effect>
+      </li>
+      <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>35</cost></li>
+      <li Class="AnimeBossSummon.AbilityExtension_Giant"><openSky>true</openSky></li>
+      <li Class="VEF.Abilities.AbilityExtension_Hediff"><hediff>MHA_Gigantified</hediff></li>
+    </modExtensions>
+  </VEF.Abilities.AbilityDef>
+  <VEF.Abilities.AbilityDef ParentName="ABS_QuirkPower">
+    <defName>MHA_GiantStomp</defName>
+    <label>giant stomp</label>
+    <description>One foot, coming down on everyone who thought they were safe back there. Only as a giant.</description>
+    <iconPath>UI/Abilities/Neuroquake</iconPath>
+    <castSound>MHA_Sound_HeavyLand</castSound>
+    <abilityClass>AnimeBossSummon.Ability_Shockwave</abilityClass>
+    <targetMode>Location</targetMode>
+    <castTime>40</castTime>
+    <cooldownTime>600</cooldownTime>
+    <range>7.9</range>
+    <radius>3.9</radius>
+    <power>38</power>
+    <modExtensions>
+      <li Class="AnimeBossSummon.AbilityExtension_Effect">
+        <effect>MHA_FX_GiantStomp</effect>
+      </li>
+      <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>20</cost></li>
+      <li Class="AnimeBossSummon.AbilityExtension_Shockwave">
+        <angle>360</angle>
+        <armorPenetration>0.7</armorPenetration>
+        <stunTicks>90</stunTicks>
+        <knockback>2</knockback>
+      </li>
+      <li Class="AnimeBossSummon.AbilityExtension_Giant"><onlyGiant>true</onlyGiant></li>
+    </modExtensions>
+  </VEF.Abilities.AbilityDef>
+  <VEF.Abilities.AbilityDef ParentName="ABS_QuirkPower">
+    <defName>MHA_CanyonCannon</defName>
+    <label>canyon cannon</label>
+    <description>The flying kick that made her famous. She comes down with everything she weighs, and she weighs a lot. Only as a giant.</description>
+    <iconPath>UI/Abilities/Longjump</iconPath>
+    <castSound>MHA_Sound_Leap</castSound>
+    <abilityClass>AnimeBossSummon.Ability_QuirkLeap</abilityClass>
+    <targetMode>Location</targetMode>
+    <castTime>20</castTime>
+    <cooldownTime>2400</cooldownTime>
+    <range>23.9</range>
+    <radius>5.4</radius>
+    <power>85</power>
+    <modExtensions>
+      <li Class="AnimeBossSummon.AbilityExtension_Effect">
+        <effect>MHA_FX_CanyonCannon</effect>
+      </li>
+      <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>50</cost><ultimate>true</ultimate></li>
+      <li Class="AnimeBossSummon.AbilityExtension_Shockwave">
+        <angle>360</angle>
+        <armorPenetration>0.9</armorPenetration>
+        <stunTicks>150</stunTicks>
+        <knockback>4</knockback>
+      </li>
+      <li Class="AnimeBossSummon.AbilityExtension_Giant"><onlyGiant>true</onlyGiant></li>
+    </modExtensions>
+  </VEF.Abilities.AbilityDef>
+  <BackstoryDef ParentName="MHA_BackstoryBase">
+    <defName>MHA_MtLady_Child</defName>
+    <slot>Childhood</slot>
+    <title>girl who was always too big</title>
+    <titleShort>loud kid</titleShort>
+    <description>[PAWN_nameDef] broke three classrooms before [PAWN_pronoun] learned to go outside first. [PAWN_pronoun] apologized every time, and waved to the people taking pictures.</description>
+  </BackstoryDef>
+  <BackstoryDef ParentName="MHA_BackstoryBase">
+    <defName>MHA_MtLady_Adult</defName>
+    <slot>Adulthood</slot>
+    <title>pro hero in debt</title>
+    <titleShort>pro hero</titleShort>
+    <description>[PAWN_nameDef] made the front page on [PAWN_possessive] first day at work. The bill for the street came on the second.</description>
+    <skillGains>
+      <Social>4</Social>
+      <Melee>4</Melee>
+    </skillGains>
+  </BackstoryDef>
+  <ThingDef ParentName="MHA_HeroSuitBase">
+    <defName>MHA_Suit_MtLady</defName>
+    <label>mt. lady costume</label>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/ShirtBasic/ShirtBasic</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(126, 84, 164)</color>
+    </graphicData>
+    <equippedStatOffsets>
+      <MeleeDodgeChance>4</MeleeDodgeChance>
+    </equippedStatOffsets>
+    <apparel>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/ShirtBasic/ShirtBasic</wornGraphicPath>
+    </apparel>
+  </ThingDef>
+  <ThingDef ParentName="MHA_HeroLegsBase">
+    <defName>MHA_Legs_MtLady</defName>
+    <label>mt. lady costume (trousers)</label>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/Pants/Pants</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(126, 84, 164)</color>
+    </graphicData>
+  </ThingDef>
+  <ThingDef ParentName="MHA_HeroOuterBase">
+    <defName>MHA_Outer_MtLady</defName>
+    <label>mt. lady costume (outer layer)</label>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/FlakVest/FlakVest</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(240, 226, 200)</color>
+    </graphicData>
+    <apparel>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/FlakVest/FlakVest</wornGraphicPath>
+      <layers><li>Middle</li></layers>
+    </apparel>
+  </ThingDef>
+</Defs>
