@@ -38,7 +38,7 @@
     <graphicData>
       <texPath>Things/Building/MHA/Banner_LoV</texPath>
       <graphicClass>Graphic_Single</graphicClass>
-      <drawSize>(1, 2)</drawSize>
+      <drawSize>(1.2, 2.4)</drawSize>
       <drawOffset>(0, 0, 0.4)</drawOffset>
     </graphicData>
     <altitudeLayer>BuildingOnTop</altitudeLayer>

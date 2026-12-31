@@ -236,7 +236,8 @@
     <graphicData>
       <texPath>Things/Building/MHA/Lamp_HalfHalf</texPath>
       <graphicClass>Graphic_Single</graphicClass>
-      <drawSize>1</drawSize>
+      <drawSize>1.6</drawSize>
+      <drawOffset>(0,0,0.4)</drawOffset>
     </graphicData>
     <minifiedDef>MinifiedThing</minifiedDef>
     <thingCategories><li>BuildingsFurniture</li></thingCategories>
@@ -311,7 +312,7 @@
     <graphicData>
       <texPath>Things/Building/MHA/Poster_AllMight</texPath>
       <graphicClass>Graphic_Multi</graphicClass>
-      <drawSize>1</drawSize>
+      <drawSize>1.05</drawSize>
       <drawOffsetNorth>(0,0,0.85)</drawOffsetNorth>
       <drawOffsetSouth>(0,0,-0.6)</drawOffsetSouth>
       <drawOffsetWest>(-0.6,0,0)</drawOffsetWest>
@@ -351,7 +352,7 @@
     <graphicData>
       <texPath>Things/Building/MHA/Poster_PlusUltra</texPath>
       <graphicClass>Graphic_Multi</graphicClass>
-      <drawSize>1</drawSize>
+      <drawSize>1.05</drawSize>
       <drawOffsetNorth>(0,0,0.85)</drawOffsetNorth>
       <drawOffsetSouth>(0,0,-0.6)</drawOffsetSouth>
       <drawOffsetWest>(-0.6,0,0)</drawOffsetWest>
@@ -391,7 +392,7 @@
     <graphicData>
       <texPath>Things/Building/MHA/Poster_ClassA</texPath>
       <graphicClass>Graphic_Multi</graphicClass>
-      <drawSize>1</drawSize>
+      <drawSize>1.05</drawSize>
       <drawOffsetNorth>(0,0,0.85)</drawOffsetNorth>
       <drawOffsetSouth>(0,0,-0.6)</drawOffsetSouth>
       <drawOffsetWest>(-0.6,0,0)</drawOffsetWest>
@@ -856,6 +857,37 @@
     <designatorDropdown>MHA_Plushies</designatorDropdown>
     <designationCategory>MHA_Props</designationCategory>
     <uiOrder>25</uiOrder>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>MHA_Plush_MtLady</defName>
+    <label>Mt. Lady plushie</label>
+    <description>A hand-sewn plushie of Mt. Lady. Life-size, on a small day.</description>
+    <graphicData>
+      <texPath>Things/Building/MHA/Plush/Plush_MtLady</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.08</drawSize>
+    </graphicData>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories><li>BuildingsFurniture</li></thingCategories>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>14</pathCost>
+    <fillPercent>0.2</fillPercent>
+    <rotatable>false</rotatable>
+    <statBases>
+      <MaxHitPoints>40</MaxHitPoints>
+      <WorkToBuild>700</WorkToBuild>
+      <Mass>0.6</Mass>
+      <Beauty>12</Beauty>
+      <Flammability>1</Flammability>
+    </statBases>
+    <costList>
+      <Cloth>40</Cloth>
+    </costList>
+    <designatorDropdown>MHA_Plushies</designatorDropdown>
+    <designationCategory>MHA_Props</designationCategory>
+    <uiOrder>25.5</uiOrder>
   </ThingDef>
 
   <ThingDef ParentName="BuildingBase">

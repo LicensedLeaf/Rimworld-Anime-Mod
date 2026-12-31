@@ -65,8 +65,17 @@
     <requiredQuirkLevels>14</requiredQuirkLevels>
     <afterArc>MHA_Arc_LeagueAttack</afterArc>
     <minDays>35</minDays>
+    <pointsFactor>0.8</pointsFactor>
+    <escortPoints>600~9000</escortPoints>
+    <leastEscorts>5</leastEscorts>
+    <escorts>
+      <li><kind>MHA_LoV_Quirked</kind><weight>8</weight></li>
+      <li><kind>MHA_LoV_Thug</kind><weight>6</weight></li>
+      <li><kind>MHA_LoV_NomuLesser</kind><weight>8</weight></li>
+      <li><kind>MHA_LoV_Nomu</kind><weight>4</weight></li>
+    </escorts>
     <rewardShards>5</rewardShards>
-    <arrivalText>Shigaraki has come alone, with his hands out of his pockets.\n\nWhatever is built within six tiles of him begins to crumble, and what crumbles takes along whatever it touches. Walls, floors of rooms, furniture, guns: it runs through all of it like fire through dry grass. A gap of one tile stops it, so tear down a piece of wall before it gets there.\n\nEraser Head can stop his Quirk for a while. Beating him stops it for good. He stays for about four hours.</arrivalText>
+    <arrivalText>Shigaraki is here, with his hands out of his pockets, and the things he calls his friends are with him.\n\nWhatever is built within six tiles of him begins to crumble, and what crumbles takes along whatever it touches. Walls, floors of rooms, furniture, guns: it runs through all of it like fire through dry grass. A gap of one tile stops it, so tear down a piece of wall before it gets there.\n\nEraser Head can stop his Quirk for a while. Beating him stops it for good. He stays for about four hours.</arrivalText>
     <aftermathWarning>He looks stronger than before. If he is still standing when he has had enough, the whole colony will crumble. Do not let him finish.</aftermathWarning>
     <victoryText>Shigaraki scratches his neck, laughs, and falls backwards into black mist. The cracks stop where they are.</victoryText>
     <leaveText>Shigaraki puts both hands flat on the ground, all ten fingers. Then he leaves.\n\nThe whole colony is falling apart now, slowly and everywhere at once. It will go on for about eight hours. Keep everyone who can hold a hammer busy with repairs.</leaveText>
@@ -99,7 +108,8 @@
       <li><kind>MHA_LoV_Quirked</kind><weight>10</weight></li>
       <li><kind>MHA_LoV_Gunman</kind><weight>7</weight></li>
       <li><kind>MHA_LoV_Thug</kind><weight>8</weight></li>
-      <li><kind>MHA_LoV_NomuLesser</kind><weight>3</weight></li>
+      <li><kind>MHA_LoV_NomuLesser</kind><weight>4</weight></li>
+      <li><kind>MHA_LoV_Nomu</kind><weight>2</weight></li>
     </escorts>
     <arrivalText>Black mist is rising inside the colony. Kurogiri has opened his gates, and people are walking out of them.\n\nNo wall and no turret stands between them and your beds. They come in waves, for as long as Kurogiri is standing next to one of the gates. While his Quirk is erased, nobody comes through. Beat him, and it is over.</arrivalText>
     <victoryText>The mist thins out, and the gates close with a sound like a breath. Whoever was still here runs for the edge of the map.</victoryText>
@@ -134,7 +144,8 @@
       <li><kind>MHA_LoV_Quirked</kind><weight>10</weight></li>
       <li><kind>MHA_LoV_Gunman</kind><weight>7</weight></li>
       <li><kind>MHA_LoV_Thug</kind><weight>8</weight></li>
-      <li><kind>MHA_LoV_NomuLesser</kind><weight>2</weight></li>
+      <li><kind>MHA_LoV_NomuLesser</kind><weight>3</weight></li>
+      <li><kind>MHA_LoV_Nomu</kind><weight>1</weight></li>
     </escorts>
     <arrivalText>Kurogiri's gates open in the middle of the colony, and out of one of them steps a man in a top hat. He bows.\n\n"Ladies and gentlemen. For my next trick I will need a volunteer."\n\nMr. Compress can put a person into a marble with one touch, and he picks whoever is alone. He starts in about 40 minutes. Keep your people together, where they can see each other. If he takes somebody, catch him before he is through a gate, or bring down Kurogiri.</arrivalText>
     <victoryText>The mist is gone and the audience runs. Somebody counts heads. Everyone is there.</victoryText>
@@ -151,8 +162,18 @@
     <leaders><li>MHA_Boss_Toga</li></leaders>
     <leaderCount>1~1</leaderCount>
     <leaderPhase>1</leaderPhase>
+    <pointsFactor>0.7</pointsFactor>
+    <escortPoints>500~5000</escortPoints>
+    <leastEscorts>5</leastEscorts>
+    <escorts>
+      <li><kind>MHA_LoV_Quirked</kind><weight>10</weight></li>
+      <li><kind>MHA_LoV_Gunman</kind><weight>8</weight></li>
+      <li><kind>MHA_LoV_Thug</kind><weight>8</weight></li>
+      <li><kind>MHA_LoV_NomuLesser</kind><weight>3</weight></li>
+      <li><kind>MHA_LoV_Nomu</kind><weight>1</weight></li>
+    </escorts>
     <rewardShards>4</rewardShards>
-    <arrivalText>The face of {0} runs down like wax, and Himiko Toga is standing there.\n\n"Aww. I was just getting good at being {0}! They have such a nice life."\n\nShe has a knife in each hand. Beat her, and the real one comes home unharmed.</arrivalText>
+    <arrivalText>The face of {0} runs down like wax, and Himiko Toga is standing there.\n\n"Aww. I was just getting good at being {0}! They have such a nice life."\n\nShe has a knife in each hand, and drop pods with her friends are coming down on the colony. Beat her, and the real one comes home unharmed.</arrivalText>
     <victoryText>Toga blows a kiss and is gone. She has dropped a small glass marble, and it is already cracking.</victoryText>
   </AnimeBossSummon.VillainRaidDef>
 
@@ -174,9 +195,19 @@
     <requiredQuirkLevels>26</requiredQuirkLevels>
     <afterArc>MHA_Arc_Vanguard</afterArc>
     <minDays>60</minDays>
+    <pointsFactor>0.7</pointsFactor>
+    <escortPoints>1000~9000</escortPoints>
+    <leastEscorts>6</leastEscorts>
+    <escorts>
+      <li><kind>MHA_LoV_Quirked</kind><weight>10</weight></li>
+      <li><kind>MHA_LoV_Gunman</kind><weight>6</weight></li>
+      <li><kind>MHA_LoV_Thug</kind><weight>6</weight></li>
+      <li><kind>MHA_LoV_NomuLesser</kind><weight>6</weight></li>
+      <li><kind>MHA_LoV_Nomu</kind><weight>4</weight></li>
+    </escorts>
     <rewardShards>8</rewardShards>
     <warningText>The cups on the shelves are shaking. Then it stops, and then they shake again, a little more.\n\nSomething very big is walking towards the colony. It will be here in about {0}.\n\nGigantomachia runs in a straight line, through everything. The lane is marked for five seconds before he goes. He goes for heroes standing in the open, so your heroes decide where he runs: stand in front of a cliff, and the cliff will stop him. While he is dazed, everything hurts him twice as much. A giant can stop him too, and so can enough of Midnight's aroma: three doses, and he sleeps.\n\nWhat he runs over is thrown aside and not lost, and it is marked for rebuilding. People do not come apart as neatly. Keep them out of the lane.</warningText>
-    <arrivalText>Gigantomachia is here. He is looking for heroes, and he has not slept.\n\nWatch for the marked lane. Send a hero into the open, away from the colony and with solid rock behind them, and get out of the way in time.</arrivalText>
+    <arrivalText>Gigantomachia is here. He is looking for heroes, and he has not slept. A crowd is running behind him and in front of him, and only they know when to jump aside.\n\nWatch for the marked lane. Send a hero into the open, away from the colony and with solid rock behind them, and get out of the way in time.</arrivalText>
     <victoryText>The giant falls over like a tower, and it takes the dust a while to settle. When it does, he is gone, and there is a hole in the ground where somebody opened a gate under him.</victoryText>
     <sleepText>Gigantomachia yawns, sits down on somebody's wall, and is asleep before his head touches the ground. The colony has never been so quiet.</sleepText>
     <leaveText>A radio crackles. Gigantomachia stops, listens with his head to one side, and walks away as if nobody else were here.</leaveText>

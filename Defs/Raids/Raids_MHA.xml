@@ -75,8 +75,18 @@
     <afterArc>MHA_Arc_Vanguard</afterArc>
     <minDays>45</minDays>
     <minPoints>1200</minPoints>
+    <pointsFactor>0.6</pointsFactor>
+    <escortPoints>500~7000</escortPoints>
+    <leastEscorts>4</leastEscorts>
+    <escorts>
+      <li><kind>MHA_LoV_Quirked</kind><weight>10</weight></li>
+      <li><kind>MHA_LoV_Gunman</kind><weight>7</weight></li>
+      <li><kind>MHA_LoV_Thug</kind><weight>7</weight></li>
+      <li><kind>MHA_LoV_NomuLesser</kind><weight>4</weight></li>
+      <li><kind>MHA_LoV_Nomu</kind><weight>2</weight></li>
+    </escorts>
     <rewardShards>5</rewardShards>
-    <arrivalText>It is Twice. It is also Twice behind him, and next to him, and all the way back to the horizon.\n\nThe copies break easily, but there are a lot of them. One of them is the real one. When he is beaten, all of them fall apart.</arrivalText>
+    <arrivalText>It is Twice. It is also Twice behind him, and next to him, and all the way back to the horizon. In between are people who are not Twice at all.\n\nThe copies break easily, but there are a lot of them. One of them is the real one. When he is beaten, all of them fall apart, and the others run.</arrivalText>
     <victoryText>The real one is down, and all at once the field is empty. Only the mud they left behind says that there was ever more than one.</victoryText>
   </AnimeBossSummon.VillainRaidDef>
 
@@ -126,8 +136,19 @@
     <requiredQuirkLevels>12</requiredQuirkLevels>
     <afterArc>MHA_Arc_Vanguard</afterArc>
     <minDays>45</minDays>
+    <gear>MHA_FireGear</gear>
+    <pointsFactor>1</pointsFactor>
+    <escortPoints>800~10000</escortPoints>
+    <leastEscorts>6</leastEscorts>
+    <escorts>
+      <li><kind>MHA_LoV_Quirked</kind><weight>10</weight></li>
+      <li><kind>MHA_LoV_Gunman</kind><weight>8</weight></li>
+      <li><kind>MHA_LoV_Thug</kind><weight>6</weight></li>
+      <li><kind>MHA_LoV_NomuLesser</kind><weight>5</weight></li>
+      <li><kind>MHA_LoV_Nomu</kind><weight>3</weight></li>
+    </escorts>
     <rewardShards>5</rewardShards>
-    <arrivalText>Dabi has come alone, and he is not here to steal or to win anything. He wants to see it burn.\n\nEverything near him catches fire, and the sky dries up while he is here. He stays for about four hours. If nobody stops him by then, he sets the whole land alight before he leaves, and no rain will come to put it out. Beat him earlier, and the fire will be much smaller.\n\nWood burns. Stone does not. Bring your people under a stone roof, and keep Endeavor or Shoto close.</arrivalText>
+    <arrivalText>Dabi is here, and he has brought people who do not mind the heat. They are not here to steal. He wants to see it burn.\n\nHis people attack, and he walks behind them. Everything near him catches fire, and the sky dries up while he is here. He stays for about four hours. If nobody stops him by then, he sets the whole land alight before he leaves, and no rain will come to put it out. Beat him earlier, and his people run and the fire will be much smaller. Once few of them are left, he comes to the front himself.\n\nWood burns. Stone does not. Bring your people under a stone roof, and keep Endeavor or Shoto close.</arrivalText>
     <victoryText>Dabi is gone, still laughing. The fires he started are not. Put them out while there is something left to save.</victoryText>
     <leaveText>Dabi has seen enough. He walks off, and behind him the horizon turns blue and then orange.\n\nThe whole land is burning. It will go on for about eight hours, and there will be no rain.</leaveText>
   </AnimeBossSummon.VillainRaidDef>
@@ -152,7 +173,8 @@
       <li><kind>MHA_LoV_Quirked</kind><weight>10</weight></li>
       <li><kind>MHA_LoV_Gunman</kind><weight>8</weight></li>
       <li><kind>MHA_LoV_Thug</kind><weight>8</weight></li>
-      <li><kind>MHA_LoV_NomuLesser</kind><weight>2</weight></li>
+      <li><kind>MHA_LoV_NomuLesser</kind><weight>3</weight></li>
+      <li><kind>MHA_LoV_Nomu</kind><weight>1</weight></li>
     </escorts>
     <arrivalText>{0} smiles, a little too wide. Then the face runs off like wax, and Himiko Toga is standing there.\n\n"You found me! That is so sweet."\n\nThe real guest never came here at all, so nobody blames you for this. But she does not work alone: drop pods are coming down on the colony.</arrivalText>
     <victoryText>Toga has slipped away, and her friends with her. For a while, everyone here will look twice at every guest.</victoryText>
@@ -173,12 +195,22 @@
     <requiredHeroCount>3</requiredHeroCount>
     <requiredQuirkLevels>10</requiredQuirkLevels>
     <minDays>22</minDays>
+    <pointsFactor>0.7</pointsFactor>
+    <escortPoints>400~7000</escortPoints>
+    <leastEscorts>4</leastEscorts>
+    <escorts>
+      <li><kind>MHA_LoV_Thug</kind><weight>10</weight></li>
+      <li><kind>MHA_LoV_Quirked</kind><weight>8</weight></li>
+      <li><kind>MHA_LoV_Gunman</kind><weight>6</weight></li>
+      <li><kind>MHA_LoV_NomuLesser</kind><weight>2</weight></li>
+      <li><kind>MHA_LoV_Nomu</kind><weight>1</weight></li>
+    </escorts>
     <rewardShards>5</rewardShards>
     <requiredHeroes><li>MHA_Hero_AllMight</li></requiredHeroes>
     <worthy><li>MHA_Hero_AllMight</li></worthy>
-    <arrivalText>Stain has heard that All Might is here, and that he shares a roof with people who call themselves heroes. He has come to judge them.\n\nHe hunts your heroes one by one and does not care about anybody else. His blades cut deeper into anyone he thinks is a fake. Only All Might is worthy in his eyes, and only All Might can stand in front of him without paying for it.\n\nHe goes when every fake has fallen, or when he has.</arrivalText>
+    <arrivalText>Stain has heard that All Might is here, and that he shares a roof with people who call themselves heroes. He has come to judge them, and people who believe every word he says have come with him.\n\nHe hunts your heroes one by one and does not care about anybody else. His followers do. His blades cut deeper into anyone he thinks is a fake. Only All Might is worthy in his eyes, and only All Might can stand in front of him without paying for it.\n\nHe goes when every fake has fallen, or when he has.</arrivalText>
     <victoryText>Stain looks at the people who beat him, one after the other. "Not fakes, then. Not all of you." When the dust settles, he is gone.</victoryText>
-    <leaveText>Stain wipes his blades. There is nobody left here he would call a hero, except for one. He leaves without looking back.</leaveText>
+    <leaveText>Stain wipes his blades and calls his followers back. There is nobody left here he would call a hero, except for one. He leaves without looking back.</leaveText>
   </AnimeBossSummon.VillainRaidDef>
 
 </Defs>

@@ -366,4 +366,27 @@
     </comps>
   </HediffDef>
 
+  <!-- Dabi's people. Without it his own fire would beat them for you. -->
+  <HediffDef>
+    <defName>MHA_FireGear</defName>
+    <label>flame-treated gear</label>
+    <description>Everything worn has been soaked in something that does not burn. Fire on the ground does nothing, a power that burns still hurts. It wears off within a day.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <defaultLabelColor>(0.55, 0.75, 1)</defaultLabelColor>
+    <isBad>false</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>60000~60000</disappearsAfterTicks>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statFactors>
+          <Flammability>0</Flammability>
+        </statFactors>
+      </li>
+    </stages>
+  </HediffDef>
+
 </Defs>

@@ -114,9 +114,9 @@
     <drawHighlight>true</drawHighlight>
     <drawHighlightOnlyForHostile>true</drawHighlightOnlyForHostile>
     <graphicData>
-      <texPath>Things/Building/Security/TurretMini_Base</texPath>
+      <texPath>Things/Building/MHA/Turret_Sentry_Base</texPath>
       <graphicClass>Graphic_Single</graphicClass>
-      <drawSize>(3,3)</drawSize>
+      <drawSize>(1.5,1.5)</drawSize>
       <damageData>
         <rect>(0.2,0.2,0.6,0.6)</rect>
       </damageData>
@@ -125,7 +125,7 @@
         <offset>(0,0,0)</offset>
       </shadowData>
     </graphicData>
-    <uiIconPath>Things/Building/Security/TurretMini_MenuIcon</uiIconPath>
+    <uiIconPath>Things/Building/MHA/Turret_Sentry_Gun</uiIconPath>
     <altitudeLayer>Building</altitudeLayer>
     <stealable>false</stealable>
     <rotatable>false</rotatable>
@@ -177,7 +177,7 @@
     <label>sentry gun</label>
     <description>A gun made to be mounted on a turret.</description>
     <graphicData>
-      <texPath>Things/Building/Security/TurretMini_Top</texPath>
+      <texPath>Things/Building/MHA/Turret_Sentry_Gun</texPath>
       <graphicClass>Graphic_Single</graphicClass>
     </graphicData>
     <statBases>
@@ -225,8 +225,9 @@
     <label>flame sentry</label>
     <description>Throws burning fuel at whatever comes close. The ground around it has been cleared of anything that burns, except visitors.</description>
     <graphicData>
-      <color>(255, 170, 120)</color>
+      <texPath>Things/Building/MHA/Turret_Flame_Base</texPath>
     </graphicData>
+    <uiIconPath>Things/Building/MHA/Turret_Flame_Gun</uiIconPath>
     <building>
       <combatPower>70</combatPower>
       <ai_combatDangerous>true</ai_combatDangerous>
@@ -241,9 +242,8 @@
     <label>flame thrower</label>
     <description>A fuel thrower made to be mounted on a turret.</description>
     <graphicData>
-      <texPath>Things/Building/Security/TurretMini_Top</texPath>
+      <texPath>Things/Building/MHA/Turret_Flame_Gun</texPath>
       <graphicClass>Graphic_Single</graphicClass>
-      <color>(255, 150, 90)</color>
     </graphicData>
     <statBases>
       <AccuracyTouch>0.90</AccuracyTouch>
@@ -276,9 +276,10 @@
     <label>compound cannon</label>
     <description>A slow, heavy gun that was never meant to be owned by a private person. It outranges almost everything you can carry.</description>
     <graphicData>
-      <drawSize>(3.6,3.6)</drawSize>
-      <color>(150, 150, 165)</color>
+      <texPath>Things/Building/MHA/Turret_Cannon_Base</texPath>
+      <drawSize>(1.9,1.9)</drawSize>
     </graphicData>
+    <uiIconPath>Things/Building/MHA/Turret_Cannon_Gun</uiIconPath>
     <statBases>
       <MaxHitPoints>520</MaxHitPoints>
     </statBases>
@@ -287,6 +288,7 @@
       <ai_combatDangerous>true</ai_combatDangerous>
       <claimable>false</claimable>
       <turretGunDef>MHA_Gun_Cannon</turretGunDef>
+      <turretTopDrawSize>2.4</turretTopDrawSize>
       <turretBurstCooldownTime>5.5</turretBurstCooldownTime>
     </building>
   </ThingDef>
@@ -296,9 +298,8 @@
     <label>compound cannon</label>
     <description>A gun made to be mounted on a turret.</description>
     <graphicData>
-      <texPath>Things/Building/Security/TurretMini_Top</texPath>
+      <texPath>Things/Building/MHA/Turret_Cannon_Gun</texPath>
       <graphicClass>Graphic_Single</graphicClass>
-      <color>(110, 110, 125)</color>
     </graphicData>
     <statBases>
       <AccuracyTouch>0.50</AccuracyTouch>
