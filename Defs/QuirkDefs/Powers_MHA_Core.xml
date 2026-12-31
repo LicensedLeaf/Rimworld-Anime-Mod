@@ -5,6 +5,7 @@
 
   <VEF.Abilities.AbilityDef ParentName="ABS_QuirkPower">
     <defName>MHA_FullCowling</defName>
+    <castSound>MHA_Sound_Cowl</castSound>
     <label>full cowling</label>
     <description>Spread One For All through the whole body. For 60 seconds the user moves much faster, strikes faster, and shrugs off some damage.</description>
     <iconPath>UI/Abilities/WorkDrive</iconPath>
@@ -13,6 +14,9 @@
     <durationTime>3600</durationTime>
     <cooldownTime>1200</cooldownTime>
     <modExtensions>
+      <li Class="AnimeBossSummon.AbilityExtension_Effect">
+        <effect>MHA_FX_FullCowling</effect>
+      </li>
       <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>15</cost></li>
       <li Class="VEF.Abilities.AbilityExtension_Hediff"><hediff>MHA_FullCowl</hediff></li>
     </modExtensions>
@@ -20,6 +24,7 @@
 
   <VEF.Abilities.AbilityDef ParentName="ABS_QuirkPower">
     <defName>MHA_ShootStyle</defName>
+    <castSound>MHA_Sound_Leap</castSound>
     <label>shoot style leap</label>
     <description>Kick off the ground and land up to 18 tiles away. Enemies next to the landing are knocked back.</description>
     <iconPath>UI/Abilities/Longjump</iconPath>
@@ -31,6 +36,9 @@
     <radius>1.9</radius>
     <power>24</power>
     <modExtensions>
+      <li Class="AnimeBossSummon.AbilityExtension_Effect">
+        <effect>MHA_FX_ShootStyle</effect>
+      </li>
       <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>10</cost></li>
       <li Class="AnimeBossSummon.AbilityExtension_Shockwave">
         <angle>360</angle>
@@ -43,8 +51,9 @@
 
   <VEF.Abilities.AbilityDef ParentName="ABS_QuirkPower">
     <defName>MHA_DelawareSmash</defName>
+    <castSound>MHA_Sound_AirFlick</castSound>
     <label>delaware smash</label>
-    <description>Flick a wall of air at the enemy. Hits every enemy in a 40 degree cone and throws them back. Never hits allies.</description>
+    <description>Flick a wall of air at the enemy. Hits every enemy in a 40 degree cone and throws them back. Your own people and buildings in the way take part of it.</description>
     <iconPath>UI/Abilities/Neuroquake</iconPath>
     <abilityClass>AnimeBossSummon.Ability_Shockwave</abilityClass>
     <targetMode>Location</targetMode>
@@ -52,8 +61,10 @@
     <cooldownTime>360</cooldownTime>
     <range>13.9</range>
     <power>38</power>
-    <castSound>Explosion_Stun</castSound>
     <modExtensions>
+      <li Class="AnimeBossSummon.AbilityExtension_Effect">
+        <effect>MHA_FX_DelawareSmash</effect>
+      </li>
       <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>20</cost></li>
       <li Class="AnimeBossSummon.AbilityExtension_Shockwave">
         <angle>40</angle>
@@ -112,6 +123,7 @@
 
   <VEF.Abilities.AbilityDef ParentName="ABS_QuirkPower">
     <defName>MHA_Erasure</defName>
+    <castSound>MHA_Sound_Erase</castSound>
     <label>erasure</label>
     <description>Stare down one target. For 20 seconds its Quirk stops working completely, passives included, and it fights worse. The best answer to a boss.</description>
     <iconPath>UI/Abilities/BlindingPulse</iconPath>
@@ -120,8 +132,10 @@
     <durationTime>1200</durationTime>
     <cooldownTime>900</cooldownTime>
     <range>27.9</range>
-    <castSound>PsychicShockLanceCast</castSound>
     <modExtensions>
+      <li Class="AnimeBossSummon.AbilityExtension_Effect">
+        <effect>MHA_FX_Erasure</effect>
+      </li>
       <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>25</cost></li>
       <li Class="VEF.Abilities.AbilityExtension_Hediff">
         <hediff>MHA_Erased</hediff>
@@ -132,6 +146,7 @@
 
   <VEF.Abilities.AbilityDef ParentName="ABS_QuirkPower">
     <defName>MHA_CaptureWeapon</defName>
+    <castSound>MHA_Sound_Cloth</castSound>
     <label>capture weapon</label>
     <description>Wrap a target in carbon-alloy cloth and reel it in, stunning it for 5 seconds.</description>
     <iconPath>UI/Abilities/Stun</iconPath>
@@ -141,6 +156,9 @@
     <cooldownTime>600</cooldownTime>
     <range>13.9</range>
     <modExtensions>
+      <li Class="AnimeBossSummon.AbilityExtension_Effect">
+        <effect>MHA_FX_CaptureWeapon</effect>
+      </li>
       <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>15</cost></li>
       <li Class="VEF.Abilities.AbilityExtension_Stun"><stunTicks>300</stunTicks></li>
     </modExtensions>
@@ -148,6 +166,7 @@
 
   <VEF.Abilities.AbilityDef ParentName="ABS_QuirkPower">
     <defName>MHA_ClothSwing</defName>
+    <castSound>MHA_Sound_Swing</castSound>
     <label>cloth swing</label>
     <description>Swing on the capture weapon to a spot up to 15 tiles away.</description>
     <iconPath>UI/Abilities/Skip</iconPath>
@@ -157,12 +176,17 @@
     <cooldownTime>240</cooldownTime>
     <range>14.9</range>
     <modExtensions>
+      <li Class="AnimeBossSummon.AbilityExtension_Effect">
+        <effect>MHA_FX_ClothSwing</effect>
+      </li>
       <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>8</cost></li>
     </modExtensions>
   </VEF.Abilities.AbilityDef>
 
   <VEF.Abilities.AbilityDef ParentName="ABS_QuirkPower">
     <defName>MHA_MassErasure</defName>
+    <castSound>MHA_Sound_EraseBig</castSound>
+    <warmupStartSound>MHA_Sound_Charge</warmupStartSound>
     <label>unblinking stare</label>
     <description>Erase the Quirks of every enemy near the target point for 15 seconds.</description>
     <iconPath>UI/Abilities/NauseaPulse</iconPath>
@@ -173,8 +197,10 @@
     <cooldownTime>2400</cooldownTime>
     <range>24.9</range>
     <radius>6.9</radius>
-    <castSound>PsychicShockLanceCast</castSound>
     <modExtensions>
+      <li Class="AnimeBossSummon.AbilityExtension_Effect">
+        <effect>MHA_FX_MassErasure</effect>
+      </li>
       <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>55</cost><ultimate>true</ultimate></li>
       <li Class="AnimeBossSummon.AbilityExtension_Shockwave">
         <angle>360</angle>
@@ -187,6 +213,7 @@
 
   <VEF.Abilities.AbilityDef ParentName="ABS_QuirkPower">
     <defName>MHA_DecayWave</defName>
+    <castSound>MHA_Sound_Decay</castSound>
     <label>decay wave</label>
     <description>Decay races along the ground in a cone, eating through people and walls alike.</description>
     <iconPath>UI/Abilities/AcidSpray</iconPath>
@@ -196,8 +223,10 @@
     <cooldownTime>480</cooldownTime>
     <range>13.9</range>
     <power>26</power>
-    <castSound>AcidSpray_Resolve</castSound>
     <modExtensions>
+      <li Class="AnimeBossSummon.AbilityExtension_Effect">
+        <effect>MHA_FX_DecayWave</effect>
+      </li>
       <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>25</cost></li>
       <li Class="AnimeBossSummon.AbilityExtension_Shockwave">
         <angle>50</angle>
@@ -211,6 +240,8 @@
 
   <VEF.Abilities.AbilityDef ParentName="ABS_QuirkPower">
     <defName>MHA_DecayCollapse</defName>
+    <castSound>MHA_Sound_DecayBig</castSound>
+    <warmupStartSound>MHA_Sound_Charge</warmupStartSound>
     <label>total collapse</label>
     <description>Both hands on the ground. Everything hostile around the user starts to crumble.</description>
     <iconPath>UI/Abilities/VoidTerror</iconPath>
@@ -220,8 +251,10 @@
     <cooldownTime>1500</cooldownTime>
     <radius>5.9</radius>
     <power>45</power>
-    <castSound>Explosion_Bomb</castSound>
     <modExtensions>
+      <li Class="AnimeBossSummon.AbilityExtension_Effect">
+        <effect>MHA_FX_DecayCollapse</effect>
+      </li>
       <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>60</cost></li>
       <li Class="AnimeBossSummon.AbilityExtension_Shockwave">
         <angle>360</angle>
@@ -237,6 +270,7 @@
 
   <VEF.Abilities.AbilityDef ParentName="ABS_QuirkPower">
     <defName>MHA_NomuPounce</defName>
+    <castSound>MHA_Sound_Growl</castSound>
     <label>nomu pounce</label>
     <description>Leap at a target and land hard enough to throw people off their feet.</description>
     <iconPath>UI/Abilities/MechLongJump</iconPath>
@@ -248,6 +282,9 @@
     <radius>2.4</radius>
     <power>22</power>
     <modExtensions>
+      <li Class="AnimeBossSummon.AbilityExtension_Effect">
+        <effect>MHA_FX_NomuPounce</effect>
+      </li>
       <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>25</cost></li>
       <li Class="AnimeBossSummon.AbilityExtension_Shockwave">
         <angle>360</angle>

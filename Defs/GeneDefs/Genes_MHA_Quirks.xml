@@ -24,6 +24,7 @@
         <regenPerSecond>1.5</regenPerSecond>
         <passives>
           <li>MHA_Passive_OFA_Vanguard</li>
+          <li>MHA_Perk_Deku</li>
         </passives>
         <powers>
           <li><ability>MHA_FullCowling</ability><level>1</level></li>
@@ -48,6 +49,7 @@
         <regenPerSecond>1.3</regenPerSecond>
         <passives>
           <li>MHA_Passive_Erasure_Reflexes</li>
+          <li>MHA_Perk_Aizawa</li>
         </passives>
         <powers>
           <li><ability>MHA_Erasure</ability><level>1</level></li>

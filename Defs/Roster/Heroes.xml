@@ -67,7 +67,7 @@
         <barColor>(0.85, 0.7, 0.2)</barColor>
         <maxStamina>240</maxStamina>
         <regenPerSecond>1.6</regenPerSecond>
-        <passives><li>MHA_Passive_AllMight</li></passives>
+        <passives><li>MHA_Passive_AllMight</li><li>MHA_Perk_AllMight</li></passives>
         <powers>
           <li><ability>MHA_IAmHere</ability><level>1</level></li>
           <li><ability>MHA_TexasSmash</ability><level>2</level></li>
@@ -120,6 +120,7 @@
 
   <VEF.Abilities.AbilityDef ParentName="ABS_QuirkPower">
     <defName>MHA_IAmHere</defName>
+    <castSound>MHA_Sound_Rally</castSound>
     <label>I am here!</label>
     <description>One sentence that everyone believes. Allies within 15 tiles fight better, feel less pain and stop panicking for a minute.</description>
     <iconPath>UI/Abilities/LeaderSpeech</iconPath>
@@ -129,8 +130,10 @@
     <cooldownTime>2400</cooldownTime>
     <radius>14.9</radius>
     <durationTime>3600</durationTime>
-    <castSound>PsychicSoothePulserCast</castSound>
     <modExtensions>
+      <li Class="AnimeBossSummon.AbilityExtension_Effect">
+        <effect>MHA_FX_IAmHere</effect>
+      </li>
       <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>20</cost></li>
       <li Class="VEF.Abilities.AbilityExtension_Hediff"><hediff>MHA_Inspired</hediff></li>
     </modExtensions>
@@ -138,6 +141,7 @@
 
   <VEF.Abilities.AbilityDef ParentName="ABS_QuirkPower">
     <defName>MHA_TexasSmash</defName>
+    <castSound>MHA_Sound_Texas</castSound>
     <label>texas smash</label>
     <description>A straight punch whose wind pressure flattens everything in a wide cone.</description>
     <iconPath>UI/Abilities/Neuroquake</iconPath>
@@ -147,8 +151,10 @@
     <cooldownTime>360</cooldownTime>
     <range>18.9</range>
     <power>70</power>
-    <castSound>Explosion_Stun</castSound>
     <modExtensions>
+      <li Class="AnimeBossSummon.AbilityExtension_Effect">
+        <effect>MHA_FX_TexasSmash</effect>
+      </li>
       <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>20</cost></li>
       <li Class="AnimeBossSummon.AbilityExtension_Shockwave">
         <angle>50</angle>
@@ -161,6 +167,7 @@
 
   <VEF.Abilities.AbilityDef ParentName="ABS_QuirkPower">
     <defName>MHA_CarolinaSmash</defName>
+    <castSound>MHA_Sound_Leap</castSound>
     <label>carolina smash</label>
     <description>Leap across the field with crossed arms and land on the enemy.</description>
     <iconPath>UI/Abilities/Longjump</iconPath>
@@ -172,6 +179,9 @@
     <radius>2.9</radius>
     <power>45</power>
     <modExtensions>
+      <li Class="AnimeBossSummon.AbilityExtension_Effect">
+        <effect>MHA_FX_CarolinaSmash</effect>
+      </li>
       <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>12</cost></li>
       <li Class="AnimeBossSummon.AbilityExtension_Shockwave">
         <angle>360</angle>
@@ -184,6 +194,8 @@
 
   <VEF.Abilities.AbilityDef ParentName="ABS_QuirkPower">
     <defName>MHA_UnitedStatesSmash</defName>
+    <castSound>MHA_Sound_UsSmash</castSound>
+    <warmupStartSound>MHA_Sound_Charge</warmupStartSound>
     <label>united states of smash</label>
     <description>Everything that is left, in one blow. It leaves All Might badly strained.</description>
     <iconPath>UI/Abilities/Flashstorm</iconPath>
@@ -194,8 +206,10 @@
     <range>11.9</range>
     <radius>8.9</radius>
     <power>160</power>
-    <castSound>Explosion_GiantBomb</castSound>
     <modExtensions>
+      <li Class="AnimeBossSummon.AbilityExtension_Effect">
+        <effect>MHA_FX_UnitedStatesSmash</effect>
+      </li>
       <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>80</cost><ultimate>true</ultimate></li>
       <li Class="AnimeBossSummon.AbilityExtension_Shockwave">
         <angle>360</angle>
@@ -293,7 +307,7 @@
         <resourceLabel>sweat</resourceLabel>
         <barColor>(0.85, 0.42, 0.12)</barColor>
         <regenPerSecond>1.8</regenPerSecond>
-        <passives><li>MHA_Passive_Bakugo</li></passives>
+        <passives><li>MHA_Passive_Bakugo</li><li>MHA_Perk_Bakugo</li></passives>
         <powers>
           <li><ability>MHA_BlastRush</ability><level>1</level></li>
           <li><ability>MHA_APShot</ability><level>2</level></li>
@@ -340,6 +354,7 @@
 
   <VEF.Abilities.AbilityDef ParentName="ABS_QuirkPower">
     <defName>MHA_BlastRush</defName>
+    <castSound>MHA_Sound_BlastRush</castSound>
     <label>blast rush</label>
     <description>Fly on back-to-back explosions and crash into the landing spot.</description>
     <iconPath>UI/Abilities/Longjump</iconPath>
@@ -350,8 +365,10 @@
     <range>19.9</range>
     <radius>1.9</radius>
     <power>24</power>
-    <castSound>Explosion_Bomb</castSound>
     <modExtensions>
+      <li Class="AnimeBossSummon.AbilityExtension_Effect">
+        <effect>MHA_FX_BlastRush</effect>
+      </li>
       <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>10</cost></li>
       <li Class="AnimeBossSummon.AbilityExtension_Shockwave">
         <angle>360</angle>
@@ -365,6 +382,7 @@
 
   <VEF.Abilities.AbilityDef ParentName="ABS_QuirkPower">
     <defName>MHA_APShot</defName>
+    <castSound>MHA_Sound_ApShot</castSound>
     <label>AP shot</label>
     <description>Focus a blast through one palm into a thin, armor-piercing line.</description>
     <iconPath>UI/Abilities/PiercingSpine</iconPath>
@@ -374,8 +392,10 @@
     <cooldownTime>300</cooldownTime>
     <range>21.9</range>
     <power>42</power>
-    <castSound>Explosion_Bomb</castSound>
     <modExtensions>
+      <li Class="AnimeBossSummon.AbilityExtension_Effect">
+        <effect>MHA_FX_APShot</effect>
+      </li>
       <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>20</cost></li>
       <li Class="AnimeBossSummon.AbilityExtension_Shockwave">
         <angle>8</angle>
@@ -388,6 +408,7 @@
 
   <VEF.Abilities.AbilityDef ParentName="ABS_QuirkPower">
     <defName>MHA_StunGrenade</defName>
+    <castSound>MHA_Sound_Flashbang</castSound>
     <label>stun grenade</label>
     <description>A blinding flash that stuns every enemy near the target.</description>
     <iconPath>UI/Abilities/BlindingPulse</iconPath>
@@ -397,8 +418,10 @@
     <cooldownTime>900</cooldownTime>
     <range>14.9</range>
     <radius>4.9</radius>
-    <castSound>Explosion_Stun</castSound>
     <modExtensions>
+      <li Class="AnimeBossSummon.AbilityExtension_Effect">
+        <effect>MHA_FX_StunGrenade</effect>
+      </li>
       <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>25</cost></li>
       <li Class="AnimeBossSummon.AbilityExtension_Shockwave">
         <angle>360</angle>
@@ -522,7 +545,7 @@
         <barColor>(0.45, 0.6, 0.85)</barColor>
         <maxStamina>110</maxStamina>
         <regenPerSecond>1.6</regenPerSecond>
-        <passives><li>MHA_Passive_Todoroki</li></passives>
+        <passives><li>MHA_Passive_Todoroki</li><li>MHA_Perk_Todoroki</li></passives>
         <powers>
           <li><ability>MHA_IceWave</ability><level>1</level></li>
           <li><ability>MHA_Flashfire</ability><level>2</level></li>
@@ -597,6 +620,7 @@
 
   <VEF.Abilities.AbilityDef ParentName="ABS_QuirkPower">
     <defName>MHA_Flashfire</defName>
+    <castSound>MHA_Sound_FireCone</castSound>
     <label>flashfire fist</label>
     <description>A blast of flame from the left side.</description>
     <iconPath>UI/Abilities/FireSpew</iconPath>
@@ -606,8 +630,10 @@
     <cooldownTime>420</cooldownTime>
     <range>11.9</range>
     <power>28</power>
-    <castSound>FireSpew_Resolve</castSound>
     <modExtensions>
+      <li Class="AnimeBossSummon.AbilityExtension_Effect">
+        <effect>MHA_FX_Flashfire</effect>
+      </li>
       <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>22</cost></li>
       <li Class="AnimeBossSummon.AbilityExtension_Shockwave">
         <angle>35</angle>
@@ -621,6 +647,8 @@
 
   <VEF.Abilities.AbilityDef ParentName="ABS_QuirkPower">
     <defName>MHA_HeavenPiercing</defName>
+    <castSound>MHA_Sound_Glacier</castSound>
+    <warmupStartSound>MHA_Sound_Charge</warmupStartSound>
     <label>heaven-piercing ice wall</label>
     <description>A glacier erupts under a whole group of enemies.</description>
     <iconPath>UI/Abilities/Wallraise</iconPath>
@@ -632,8 +660,10 @@
     <radius>6.9</radius>
     <power>45</power>
     <durationTime>1500</durationTime>
-    <castSound>Explosion_GiantBomb</castSound>
     <modExtensions>
+      <li Class="AnimeBossSummon.AbilityExtension_Effect">
+        <effect>MHA_FX_HeavenPiercing</effect>
+      </li>
       <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>55</cost><ultimate>true</ultimate></li>
       <li Class="AnimeBossSummon.AbilityExtension_Shockwave">
         <angle>360</angle>
@@ -731,7 +761,7 @@
         <resourceLabel>balance</resourceLabel>
         <barColor>(0.85, 0.5, 0.65)</barColor>
         <regenPerSecond>1.5</regenPerSecond>
-        <passives><li>MHA_Passive_Uraraka</li></passives>
+        <passives><li>MHA_Passive_Uraraka</li><li>MHA_Perk_Uraraka</li></passives>
         <powers>
           <li><ability>MHA_Float</ability><level>1</level></li>
           <li><ability>MHA_SelfFloat</ability><level>2</level></li>
@@ -779,6 +809,7 @@
 
   <VEF.Abilities.AbilityDef ParentName="ABS_QuirkPower">
     <defName>MHA_Float</defName>
+    <castSound>MHA_Sound_Float</castSound>
     <label>zero gravity</label>
     <description>Leave one target drifting helplessly for 8 seconds, then clumsy for a while longer.</description>
     <iconPath>UI/Abilities/SkipChaos</iconPath>
@@ -788,8 +819,10 @@
     <cooldownTime>600</cooldownTime>
     <range>9.9</range>
     <durationTime>1200</durationTime>
-    <castSound>Psycast_Skip_Exit</castSound>
     <modExtensions>
+      <li Class="AnimeBossSummon.AbilityExtension_Effect">
+        <effect>MHA_FX_Float</effect>
+      </li>
       <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>20</cost></li>
       <li Class="VEF.Abilities.AbilityExtension_Hediff"><hediff>MHA_Weightless</hediff></li>
       <li Class="VEF.Abilities.AbilityExtension_Stun"><stunTicks>480</stunTicks></li>
@@ -798,6 +831,7 @@
 
   <VEF.Abilities.AbilityDef ParentName="ABS_QuirkPower">
     <defName>MHA_SelfFloat</defName>
+    <castSound>MHA_Sound_Float</castSound>
     <label>self float</label>
     <description>Drop her own weight and drift to a new spot, over walls too if there is no roof at either end.</description>
     <iconPath>UI/Abilities/Skip</iconPath>
@@ -808,12 +842,17 @@
     <range>15.9</range>
     <requireLineOfSight>false</requireLineOfSight>
     <modExtensions>
+      <li Class="AnimeBossSummon.AbilityExtension_Effect">
+        <effect>MHA_FX_SelfFloat</effect>
+      </li>
       <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>12</cost></li>
     </modExtensions>
   </VEF.Abilities.AbilityDef>
 
   <VEF.Abilities.AbilityDef ParentName="ABS_QuirkPower">
     <defName>MHA_MeteorShower</defName>
+    <castSound>MHA_Sound_Meteors</castSound>
+    <warmupStartSound>MHA_Sound_Charge</warmupStartSound>
     <label>meteor shower</label>
     <description>Release a sky full of floating rubble on everyone below.</description>
     <iconPath>UI/Abilities/Chunkskip</iconPath>
@@ -824,8 +863,10 @@
     <range>21.9</range>
     <radius>5.9</radius>
     <power>48</power>
-    <castSound>Explosion_Bomb</castSound>
     <modExtensions>
+      <li Class="AnimeBossSummon.AbilityExtension_Effect">
+        <effect>MHA_FX_MeteorShower</effect>
+      </li>
       <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>50</cost><ultimate>true</ultimate></li>
       <li Class="AnimeBossSummon.AbilityExtension_Shockwave">
         <angle>360</angle>
@@ -921,7 +962,7 @@
         <resourceLabel>fuel</resourceLabel>
         <barColor>(0.3, 0.45, 0.8)</barColor>
         <regenPerSecond>1.6</regenPerSecond>
-        <passives><li>MHA_Passive_Iida</li></passives>
+        <passives><li>MHA_Passive_Iida</li><li>MHA_Perk_Iida</li></passives>
         <powers>
           <li><ability>MHA_ReciproDash</ability><level>1</level></li>
           <li><ability>MHA_ReciproBurst</ability><level>3</level></li>
@@ -965,6 +1006,7 @@
 
   <VEF.Abilities.AbilityDef ParentName="ABS_QuirkPower">
     <defName>MHA_ReciproDash</defName>
+    <castSound>MHA_Sound_Dash</castSound>
     <label>recipro extend</label>
     <description>Cross the field in an instant and kick everyone at the landing.</description>
     <iconPath>UI/Abilities/Longjump</iconPath>
@@ -976,6 +1018,9 @@
     <radius>1.9</radius>
     <power>24</power>
     <modExtensions>
+      <li Class="AnimeBossSummon.AbilityExtension_Effect">
+        <effect>MHA_FX_ReciproDash</effect>
+      </li>
       <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>14</cost></li>
       <li Class="AnimeBossSummon.AbilityExtension_Shockwave">
         <angle>360</angle>
@@ -988,6 +1033,7 @@
 
   <VEF.Abilities.AbilityDef ParentName="ABS_QuirkPower">
     <defName>MHA_ReciproBurst</defName>
+    <castSound>MHA_Sound_Rev</castSound>
     <label>recipro burst</label>
     <description>Overdrive the engines for 30 seconds of extreme speed.</description>
     <iconPath>UI/Abilities/WorkDrive</iconPath>
@@ -997,6 +1043,9 @@
     <cooldownTime>2400</cooldownTime>
     <durationTime>1800</durationTime>
     <modExtensions>
+      <li Class="AnimeBossSummon.AbilityExtension_Effect">
+        <effect>MHA_FX_ReciproBurst</effect>
+      </li>
       <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>35</cost></li>
       <li Class="VEF.Abilities.AbilityExtension_Hediff"><hediff>MHA_ReciproBurst</hediff></li>
     </modExtensions>
@@ -1004,6 +1053,7 @@
 
   <VEF.Abilities.AbilityDef ParentName="ABS_QuirkPower">
     <defName>MHA_EngineSmash</defName>
+    <castSound>MHA_Sound_EngineKick</castSound>
     <label>recipro turbo kick</label>
     <description>One spinning kick at full throttle. Everyone in front is thrown across the field.</description>
     <iconPath>UI/Abilities/MechLongJump</iconPath>
@@ -1013,8 +1063,10 @@
     <cooldownTime>900</cooldownTime>
     <range>4.9</range>
     <power>45</power>
-    <castSound>Explosion_Stun</castSound>
     <modExtensions>
+      <li Class="AnimeBossSummon.AbilityExtension_Effect">
+        <effect>MHA_FX_EngineSmash</effect>
+      </li>
       <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>24</cost><ultimate>true</ultimate></li>
       <li Class="AnimeBossSummon.AbilityExtension_Shockwave">
         <angle>110</angle>
@@ -1110,7 +1162,7 @@
         <resourceLabel>grit</resourceLabel>
         <barColor>(0.75, 0.2, 0.2)</barColor>
         <regenPerSecond>1.5</regenPerSecond>
-        <passives><li>MHA_Passive_Kirishima</li></passives>
+        <passives><li>MHA_Passive_Kirishima</li><li>MHA_Perk_Kirishima</li></passives>
         <powers>
           <li><ability>MHA_Harden</ability><level>1</level></li>
           <li><ability>MHA_RedCounter</ability><level>2</level></li>
@@ -1158,6 +1210,7 @@
 
   <VEF.Abilities.AbilityDef ParentName="ABS_QuirkPower">
     <defName>MHA_Harden</defName>
+    <castSound>MHA_Sound_Harden</castSound>
     <label>harden</label>
     <description>Go fully rigid for 40 seconds, taking far less damage at the cost of some speed.</description>
     <iconPath>UI/Abilities/BulletShield</iconPath>
@@ -1167,6 +1220,9 @@
     <cooldownTime>1200</cooldownTime>
     <durationTime>2400</durationTime>
     <modExtensions>
+      <li Class="AnimeBossSummon.AbilityExtension_Effect">
+        <effect>MHA_FX_Harden</effect>
+      </li>
       <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>25</cost></li>
       <li Class="VEF.Abilities.AbilityExtension_Hediff"><hediff>MHA_Hardened</hediff></li>
     </modExtensions>
@@ -1174,6 +1230,7 @@
 
   <VEF.Abilities.AbilityDef ParentName="ABS_QuirkPower">
     <defName>MHA_RedCounter</defName>
+    <castSound>MHA_Sound_StonePunch</castSound>
     <label>red counter</label>
     <description>Take a step in and hit everyone in front with a stone fist.</description>
     <iconPath>UI/Abilities/Slaughter</iconPath>
@@ -1183,8 +1240,10 @@
     <cooldownTime>480</cooldownTime>
     <range>3.9</range>
     <power>36</power>
-    <castSound>Explosion_Stun</castSound>
     <modExtensions>
+      <li Class="AnimeBossSummon.AbilityExtension_Effect">
+        <effect>MHA_FX_RedCounter</effect>
+      </li>
       <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>18</cost></li>
       <li Class="AnimeBossSummon.AbilityExtension_Shockwave">
         <angle>100</angle>
@@ -1197,6 +1256,7 @@
 
   <VEF.Abilities.AbilityDef ParentName="ABS_QuirkPower">
     <defName>MHA_Unbreakable</defName>
+    <castSound>MHA_Sound_HardenBig</castSound>
     <label>red riot: unbreakable</label>
     <description>The hardest he can go. Almost nothing hurts him for 20 seconds, but he can barely walk.</description>
     <iconPath>UI/Abilities/Painblock</iconPath>
@@ -1206,6 +1266,9 @@
     <cooldownTime>3000</cooldownTime>
     <durationTime>1200</durationTime>
     <modExtensions>
+      <li Class="AnimeBossSummon.AbilityExtension_Effect">
+        <effect>MHA_FX_Unbreakable</effect>
+      </li>
       <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>60</cost><ultimate>true</ultimate></li>
       <li Class="VEF.Abilities.AbilityExtension_Hediff"><hediff>MHA_Unbreakable</hediff></li>
     </modExtensions>
@@ -1297,7 +1360,7 @@
         <barColor>(0.75, 0.35, 0.4)</barColor>
         <maxStamina>100</maxStamina>
         <regenPerSecond>0.6</regenPerSecond>
-        <passives><li>MHA_Passive_Yaoyorozu</li></passives>
+        <passives><li>MHA_Passive_Yaoyorozu</li><li>MHA_Perk_Yaoyorozu</li></passives>
         <powers>
           <li><ability>MHA_CreateMedicine</ability><level>1</level></li>
           <li><ability>MHA_CreateCannon</ability><level>2</level></li>
@@ -1344,6 +1407,7 @@
 
   <VEF.Abilities.AbilityDef ParentName="ABS_QuirkPower">
     <defName>MHA_CreateMedicine</defName>
+    <castSound>MHA_Sound_Create</castSound>
     <label>create medicine</label>
     <description>Create 3 units of medicine.</description>
     <iconPath>UI/Abilities/PreachHealth</iconPath>
@@ -1353,6 +1417,9 @@
     <cooldownTime>45000</cooldownTime>
     <showUndrafted>true</showUndrafted>
     <modExtensions>
+      <li Class="AnimeBossSummon.AbilityExtension_Effect">
+        <effect>MHA_FX_CreateMedicine</effect>
+      </li>
       <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>50</cost></li>
       <li Class="AnimeBossSummon.AbilityExtension_Create"><thing>MedicineIndustrial</thing><count>3</count></li>
     </modExtensions>
@@ -1360,6 +1427,8 @@
 
   <VEF.Abilities.AbilityDef ParentName="ABS_QuirkPower">
     <defName>MHA_CreateCannon</defName>
+    <castSound>MHA_Sound_Cannon</castSound>
+    <warmupStartSound>MHA_Sound_Charge</warmupStartSound>
     <label>create cannon</label>
     <description>Pull out a cannon, fire once, and discard it.</description>
     <iconPath>UI/Abilities/CombatCommand</iconPath>
@@ -1370,8 +1439,10 @@
     <range>25.9</range>
     <radius>2.9</radius>
     <power>45</power>
-    <castSound>Explosion_Bomb</castSound>
     <modExtensions>
+      <li Class="AnimeBossSummon.AbilityExtension_Effect">
+        <effect>MHA_FX_CreateCannon</effect>
+      </li>
       <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>30</cost></li>
       <li Class="AnimeBossSummon.AbilityExtension_Shockwave">
         <angle>360</angle>
@@ -1386,6 +1457,7 @@
 
   <VEF.Abilities.AbilityDef ParentName="ABS_QuirkPower">
     <defName>MHA_CreateComponents</defName>
+    <castSound>MHA_Sound_Create</castSound>
     <label>create components</label>
     <description>Create 3 components.</description>
     <iconPath>UI/Abilities/ProductionCommand</iconPath>
@@ -1395,6 +1467,9 @@
     <cooldownTime>60000</cooldownTime>
     <showUndrafted>true</showUndrafted>
     <modExtensions>
+      <li Class="AnimeBossSummon.AbilityExtension_Effect">
+        <effect>MHA_FX_CreateComponents</effect>
+      </li>
       <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>70</cost></li>
       <li Class="AnimeBossSummon.AbilityExtension_Create"><thing>ComponentIndustrial</thing><count>3</count></li>
     </modExtensions>
@@ -1484,7 +1559,7 @@
         <resourceLabel>aroma</resourceLabel>
         <barColor>(0.55, 0.35, 0.7)</barColor>
         <regenPerSecond>1.4</regenPerSecond>
-        <passives><li>MHA_Passive_Midnight</li></passives>
+        <passives><li>MHA_Passive_Midnight</li><li>MHA_Perk_Midnight</li></passives>
         <powers>
           <li><ability>MHA_SleepAroma</ability><level>1</level></li>
           <li><ability>MHA_WhipPull</ability><level>2</level></li>
@@ -1531,6 +1606,7 @@
 
   <VEF.Abilities.AbilityDef ParentName="ABS_QuirkPower">
     <defName>MHA_SleepAroma</defName>
+    <castSound>MHA_Sound_Gas</castSound>
     <label>sleeping aroma</label>
     <description>A drift of scent that drops enemies in a cone for 6 seconds and leaves them drowsy.</description>
     <iconPath>UI/Abilities/WordOfSerenity</iconPath>
@@ -1540,8 +1616,10 @@
     <cooldownTime>720</cooldownTime>
     <range>9.9</range>
     <durationTime>1800</durationTime>
-    <castSound>Explosion_Smoke</castSound>
     <modExtensions>
+      <li Class="AnimeBossSummon.AbilityExtension_Effect">
+        <effect>MHA_FX_SleepAroma</effect>
+      </li>
       <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>28</cost></li>
       <li Class="AnimeBossSummon.AbilityExtension_Shockwave">
         <angle>60</angle>
@@ -1554,6 +1632,7 @@
 
   <VEF.Abilities.AbilityDef ParentName="ABS_QuirkPower">
     <defName>MHA_WhipPull</defName>
+    <castSound>MHA_Sound_Whip</castSound>
     <label>whip snare</label>
     <description>Catch one target with the whip and drag it in.</description>
     <iconPath>UI/Abilities/Beckon</iconPath>
@@ -1563,6 +1642,9 @@
     <cooldownTime>600</cooldownTime>
     <range>11.9</range>
     <modExtensions>
+      <li Class="AnimeBossSummon.AbilityExtension_Effect">
+        <effect>MHA_FX_WhipPull</effect>
+      </li>
       <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>12</cost></li>
       <li Class="VEF.Abilities.AbilityExtension_Stun"><stunTicks>90</stunTicks></li>
     </modExtensions>
@@ -1570,6 +1652,8 @@
 
   <VEF.Abilities.AbilityDef ParentName="ABS_QuirkPower">
     <defName>MHA_MidnightHour</defName>
+    <castSound>MHA_Sound_GasBig</castSound>
+    <warmupStartSound>MHA_Sound_Charge</warmupStartSound>
     <label>midnight hour</label>
     <description>Fill the whole area with sleeping aroma.</description>
     <iconPath>UI/Abilities/Smokepop</iconPath>
@@ -1580,8 +1664,10 @@
     <range>17.9</range>
     <radius>7.9</radius>
     <durationTime>2400</durationTime>
-    <castSound>Explosion_Smoke</castSound>
     <modExtensions>
+      <li Class="AnimeBossSummon.AbilityExtension_Effect">
+        <effect>MHA_FX_MidnightHour</effect>
+      </li>
       <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>60</cost><ultimate>true</ultimate></li>
       <li Class="AnimeBossSummon.AbilityExtension_Shockwave">
         <angle>360</angle>
@@ -1677,7 +1763,7 @@
         <resourceLabel>breath</resourceLabel>
         <barColor>(0.85, 0.75, 0.25)</barColor>
         <regenPerSecond>1.8</regenPerSecond>
-        <passives><li>MHA_Passive_PresentMic</li></passives>
+        <passives><li>MHA_Passive_PresentMic</li><li>MHA_Perk_PresentMic</li></passives>
         <powers>
           <li><ability>MHA_LoudVoice</ability><level>1</level></li>
           <li><ability>MHA_HypeShow</ability><level>3</level></li>
@@ -1708,6 +1794,7 @@
 
   <VEF.Abilities.AbilityDef ParentName="ABS_QuirkPower">
     <defName>MHA_LoudVoice</defName>
+    <castSound>MHA_Sound_Shout</castSound>
     <label>loud voice</label>
     <description>A shout that staggers and deafens everyone in a wide cone. Ignores armor.</description>
     <iconPath>UI/Abilities/AnimalWarcall</iconPath>
@@ -1718,8 +1805,10 @@
     <range>17.9</range>
     <power>20</power>
     <durationTime>1200</durationTime>
-    <castSound>Explosion_Stun</castSound>
     <modExtensions>
+      <li Class="AnimeBossSummon.AbilityExtension_Effect">
+        <effect>MHA_FX_LoudVoice</effect>
+      </li>
       <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>20</cost></li>
       <li Class="AnimeBossSummon.AbilityExtension_Shockwave">
         <angle>55</angle>
@@ -1733,6 +1822,7 @@
 
   <VEF.Abilities.AbilityDef ParentName="ABS_QuirkPower">
     <defName>MHA_HypeShow</defName>
+    <castSound>MHA_Sound_Hype</castSound>
     <label>put your hands up!</label>
     <description>Get the crowd going. Allies within 15 tiles fight better for a minute.</description>
     <iconPath>UI/Abilities/WordOfInspiration</iconPath>
@@ -1742,8 +1832,10 @@
     <cooldownTime>5000</cooldownTime>
     <radius>14.9</radius>
     <durationTime>3600</durationTime>
-    <castSound>PsychicSoothePulserCast</castSound>
     <modExtensions>
+      <li Class="AnimeBossSummon.AbilityExtension_Effect">
+        <effect>MHA_FX_HypeShow</effect>
+      </li>
       <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>30</cost></li>
       <li Class="VEF.Abilities.AbilityExtension_Hediff"><hediff>MHA_Inspired</hediff></li>
     </modExtensions>
@@ -1751,6 +1843,8 @@
 
   <VEF.Abilities.AbilityDef ParentName="ABS_QuirkPower">
     <defName>MHA_WallOfSound</defName>
+    <castSound>MHA_Sound_ShoutBig</castSound>
+    <warmupStartSound>MHA_Sound_Charge</warmupStartSound>
     <label>wall of sound</label>
     <description>Maximum volume, in every direction, at enemies only somehow.</description>
     <iconPath>UI/Abilities/Neuroquake</iconPath>
@@ -1761,8 +1855,10 @@
     <radius>11.9</radius>
     <power>30</power>
     <durationTime>1800</durationTime>
-    <castSound>Explosion_GiantBomb</castSound>
     <modExtensions>
+      <li Class="AnimeBossSummon.AbilityExtension_Effect">
+        <effect>MHA_FX_WallOfSound</effect>
+      </li>
       <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>55</cost><ultimate>true</ultimate></li>
       <li Class="AnimeBossSummon.AbilityExtension_Shockwave">
         <angle>360</angle>
@@ -1861,7 +1957,7 @@
         <barColor>(0.9, 0.3, 0.08)</barColor>
         <maxStamina>180</maxStamina>
         <regenPerSecond>2</regenPerSecond>
-        <passives><li>MHA_Passive_Endeavor</li></passives>
+        <passives><li>MHA_Passive_Endeavor</li><li>MHA_Perk_Endeavor</li></passives>
         <powers>
           <li><ability>MHA_JetBurn</ability><level>1</level></li>
           <li><ability>MHA_HellSpider</ability><level>3</level></li>
@@ -1915,6 +2011,7 @@
 
   <VEF.Abilities.AbilityDef ParentName="ABS_QuirkPower">
     <defName>MHA_JetBurn</defName>
+    <castSound>MHA_Sound_FireCone</castSound>
     <label>jet burn</label>
     <description>A roaring cone of fire.</description>
     <iconPath>UI/Abilities/FireSpew</iconPath>
@@ -1924,8 +2021,10 @@
     <cooldownTime>360</cooldownTime>
     <range>13.9</range>
     <power>30</power>
-    <castSound>FireSpew_Resolve</castSound>
     <modExtensions>
+      <li Class="AnimeBossSummon.AbilityExtension_Effect">
+        <effect>MHA_FX_JetBurn</effect>
+      </li>
       <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>20</cost></li>
       <li Class="AnimeBossSummon.AbilityExtension_Shockwave">
         <angle>35</angle>
@@ -1939,6 +2038,7 @@
 
   <VEF.Abilities.AbilityDef ParentName="ABS_QuirkPower">
     <defName>MHA_HellSpider</defName>
+    <castSound>MHA_Sound_FireLash</castSound>
     <label>hell spider</label>
     <description>Blades of flame as thin as wire, cutting through armor at long range.</description>
     <iconPath>UI/Abilities/PiercingSpine</iconPath>
@@ -1948,8 +2048,10 @@
     <cooldownTime>540</cooldownTime>
     <range>23.9</range>
     <power>48</power>
-    <castSound>FireSpew_Resolve</castSound>
     <modExtensions>
+      <li Class="AnimeBossSummon.AbilityExtension_Effect">
+        <effect>MHA_FX_HellSpider</effect>
+      </li>
       <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>28</cost></li>
       <li Class="AnimeBossSummon.AbilityExtension_Shockwave">
         <angle>10</angle>
@@ -1963,6 +2065,8 @@
 
   <VEF.Abilities.AbilityDef ParentName="ABS_QuirkPower">
     <defName>MHA_ProminenceBurn</defName>
+    <castSound>MHA_Sound_Prominence</castSound>
+    <warmupStartSound>MHA_Sound_Charge</warmupStartSound>
     <label>prominence burn</label>
     <description>Every flame in the body, released at once. It leaves Endeavor scorched and weak.</description>
     <iconPath>UI/Abilities/SolarPinhole</iconPath>
@@ -1973,8 +2077,10 @@
     <range>13.9</range>
     <radius>7.9</radius>
     <power>95</power>
-    <castSound>Explosion_GiantBomb</castSound>
     <modExtensions>
+      <li Class="AnimeBossSummon.AbilityExtension_Effect">
+        <effect>MHA_FX_ProminenceBurn</effect>
+      </li>
       <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>80</cost><ultimate>true</ultimate></li>
       <li Class="AnimeBossSummon.AbilityExtension_Shockwave">
         <angle>360</angle>
@@ -2075,7 +2181,7 @@
         <barColor>(0.75, 0.15, 0.15)</barColor>
         <regenPerSecond>1.7</regenPerSecond>
         <flies>true</flies>
-        <passives><li>MHA_Passive_Hawks</li></passives>
+        <passives><li>MHA_Passive_Hawks</li><li>MHA_Perk_Hawks</li></passives>
         <powers>
           <li><ability>MHA_FeatherStorm</ability><level>1</level></li>
           <li><ability>MHA_Glide</ability><level>1</level></li>
@@ -2146,6 +2252,7 @@
 
   <VEF.Abilities.AbilityDef ParentName="ABS_QuirkPower">
     <defName>MHA_Glide</defName>
+    <castSound>MHA_Sound_Wings</castSound>
     <label>glide</label>
     <description>Fly to any open spot within 26 tiles, over walls too if there is no roof at either end.</description>
     <iconPath>UI/Abilities/Longjump</iconPath>
@@ -2156,12 +2263,16 @@
     <range>25.9</range>
     <requireLineOfSight>false</requireLineOfSight>
     <modExtensions>
+      <li Class="AnimeBossSummon.AbilityExtension_Effect">
+        <effect>MHA_FX_Glide</effect>
+      </li>
       <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>10</cost></li>
     </modExtensions>
   </VEF.Abilities.AbilityDef>
 
   <VEF.Abilities.AbilityDef ParentName="ABS_QuirkPower">
     <defName>MHA_FeatherRescue</defName>
+    <castSound>MHA_Sound_Wings</castSound>
     <label>feather rescue</label>
     <description>Carry one person, friend or foe, straight to Hawks. Works on the downed.</description>
     <iconPath>UI/Abilities/WordOfTrust</iconPath>
@@ -2171,12 +2282,16 @@
     <cooldownTime>420</cooldownTime>
     <range>27.9</range>
     <modExtensions>
+      <li Class="AnimeBossSummon.AbilityExtension_Effect">
+        <effect>MHA_FX_FeatherRescue</effect>
+      </li>
       <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>12</cost></li>
     </modExtensions>
   </VEF.Abilities.AbilityDef>
 
   <VEF.Abilities.AbilityDef ParentName="ABS_QuirkPower">
     <defName>MHA_FeatherDive</defName>
+    <castSound>MHA_Sound_Wings</castSound>
     <label>feather blade dive</label>
     <description>Drop out of the sky with a long feather in each hand and cut down everyone at the landing.</description>
     <iconPath>UI/Abilities/Slaughter</iconPath>
@@ -2187,9 +2302,11 @@
     <range>24.9</range>
     <radius>2.4</radius>
     <power>60</power>
-    <castSound>Explosion_Bomb</castSound>
     <requireLineOfSight>false</requireLineOfSight>
     <modExtensions>
+      <li Class="AnimeBossSummon.AbilityExtension_Effect">
+        <effect>MHA_FX_FeatherDive</effect>
+      </li>
       <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>28</cost><ultimate>true</ultimate></li>
       <li Class="AnimeBossSummon.AbilityExtension_Shockwave">
         <angle>360</angle>
@@ -2283,7 +2400,7 @@
         <resourceLabel>energy</resourceLabel>
         <barColor>(0.45, 0.8, 0.6)</barColor>
         <regenPerSecond>0.8</regenPerSecond>
-        <passives><li>MHA_Passive_RecoveryGirl</li></passives>
+        <passives><li>MHA_Passive_RecoveryGirl</li><li>MHA_Perk_RecoveryGirl</li></passives>
         <powers>
           <li><ability>MHA_HealingKiss</ability><level>1</level></li>
           <li><ability>MHA_Gummies</ability><level>4</level></li>
@@ -2315,6 +2432,7 @@
 
   <VEF.Abilities.AbilityDef ParentName="ABS_QuirkPower">
     <defName>MHA_HealingKiss</defName>
+    <castSound>MHA_Sound_Heal</castSound>
     <label>heal</label>
     <description>Close a patient's worst wounds, bleeding first. The patient is worn out for a few hours.</description>
     <iconPath>UI/Abilities/UnnaturalHealing</iconPath>
@@ -2325,9 +2443,11 @@
     <range>2.9</range>
     <power>30</power>
     <durationTime>7500</durationTime>
-    <castSound>PsychicSoothePulserCast</castSound>
     <showUndrafted>true</showUndrafted>
     <modExtensions>
+      <li Class="AnimeBossSummon.AbilityExtension_Effect">
+        <effect>MHA_FX_HealingKiss</effect>
+      </li>
       <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>30</cost></li>
       <li Class="VEF.Abilities.AbilityExtension_Hediff"><hediff>MHA_HealingFatigue</hediff></li>
     </modExtensions>
@@ -2335,6 +2455,7 @@
 
   <VEF.Abilities.AbilityDef ParentName="ABS_QuirkPower">
     <defName>MHA_Gummies</defName>
+    <castSound>MHA_Sound_Candy</castSound>
     <label>hand out gummies</label>
     <description>Sweets for everyone nearby. For a quarter of a day they hurt less and their wounds close by themselves.</description>
     <iconPath>UI/Abilities/WordOfJoy</iconPath>
@@ -2344,9 +2465,11 @@
     <cooldownTime>7500</cooldownTime>
     <radius>9.9</radius>
     <durationTime>15000</durationTime>
-    <castSound>PsychicSoothePulserCast</castSound>
     <showUndrafted>true</showUndrafted>
     <modExtensions>
+      <li Class="AnimeBossSummon.AbilityExtension_Effect">
+        <effect>MHA_FX_Gummies</effect>
+      </li>
       <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>45</cost></li>
       <li Class="VEF.Abilities.AbilityExtension_Hediff"><hediff>MHA_OnTheMend</hediff></li>
     </modExtensions>
@@ -2354,6 +2477,8 @@
 
   <VEF.Abilities.AbilityDef ParentName="ABS_QuirkPower">
     <defName>MHA_EmergencyCare</defName>
+    <castSound>MHA_Sound_Heal</castSound>
+    <warmupStartSound>MHA_Sound_Charge</warmupStartSound>
     <label>emergency care</label>
     <description>Pour everything into one patient. Heals far more, from further away.</description>
     <iconPath>UI/Abilities/PreachHealth</iconPath>
@@ -2364,9 +2489,11 @@
     <range>11.9</range>
     <power>90</power>
     <durationTime>15000</durationTime>
-    <castSound>PsychicSoothePulserCast</castSound>
     <showUndrafted>true</showUndrafted>
     <modExtensions>
+      <li Class="AnimeBossSummon.AbilityExtension_Effect">
+        <effect>MHA_FX_EmergencyCare</effect>
+      </li>
       <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>80</cost><ultimate>true</ultimate></li>
       <li Class="VEF.Abilities.AbilityExtension_Hediff"><hediff>MHA_HealingFatigue</hediff></li>
     </modExtensions>

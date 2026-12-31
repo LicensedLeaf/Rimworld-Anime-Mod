@@ -163,9 +163,9 @@
             <capacities>
               <li>Blunt</li>
             </capacities>
-            <power>34</power>
-            <armorPenetration>0.8</armorPenetration>
-            <cooldownTime>1.8</cooldownTime>
+            <power>42</power>
+            <armorPenetration>1.0</armorPenetration>
+            <cooldownTime>1.6</cooldownTime>
             <soundMeleeHit>MeleeHit_BionicPunch</soundMeleeHit>
             <soundMeleeMiss>MeleeMiss_BionicPunch</soundMeleeMiss>
           </li>
@@ -174,10 +174,10 @@
     </comps>
     <stages>
       <li>
-        <regeneration>400</regeneration>
+        <regeneration>4000</regeneration>
         <painFactor>0</painFactor>
         <statOffsets>
-          <MoveSpeed>0.6</MoveSpeed>
+          <MoveSpeed>1.8</MoveSpeed>
         </statOffsets>
         <statFactors>
           <IncomingDamageFactor>0.28</IncomingDamageFactor>
@@ -203,9 +203,9 @@
             <capacities>
               <li>Blunt</li>
             </capacities>
-            <power>22</power>
-            <armorPenetration>0.4</armorPenetration>
-            <cooldownTime>1.8</cooldownTime>
+            <power>26</power>
+            <armorPenetration>0.5</armorPenetration>
+            <cooldownTime>1.6</cooldownTime>
             <soundMeleeHit>MeleeHit_BionicPunch</soundMeleeHit>
             <soundMeleeMiss>MeleeMiss_BionicPunch</soundMeleeMiss>
           </li>
@@ -214,15 +214,91 @@
     </comps>
     <stages>
       <li>
-        <regeneration>120</regeneration>
+        <regeneration>600</regeneration>
         <painFactor>0</painFactor>
         <statOffsets>
-          <MoveSpeed>0.6</MoveSpeed>
+          <MoveSpeed>1.4</MoveSpeed>
         </statOffsets>
         <statFactors>
           <IncomingDamageFactor>0.5</IncomingDamageFactor>
           <StaggerDurationFactor>0.3</StaggerDurationFactor>
         </statFactors>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <!-- Bodies that are more than human. They are not a Quirk, so Erasure stops the healing and the strength, but not these. -->
+  <HediffDef>
+    <defName>MHA_Body_Nomu</defName>
+    <label>nomu flesh</label>
+    <description>Muscle over muscle, packed around a brain that no longer decides anything. Bullets go in and stay in.</description>
+    <hediffClass>AnimeBossSummon.Hediff_Giant</hediffClass>
+    <isBad>false</isBad>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <everCurableByItem>false</everCurableByItem>
+    <modExtensions>
+      <li Class="AnimeBossSummon.BodyExtension">
+        <!-- How many times the wounds of a person it takes to break. -->
+        <scale>6</scale>
+      </li>
+    </modExtensions>
+    <stages>
+      <li>
+        <statOffsets>
+          <ArmorRating_Sharp>0.70</ArmorRating_Sharp>
+          <ArmorRating_Blunt>0.60</ArmorRating_Blunt>
+          <ArmorRating_Heat>0.50</ArmorRating_Heat>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>MHA_Body_NomuLesser</defName>
+    <label>spliced flesh</label>
+    <description>More meat than a person should have, sewn together in a hurry.</description>
+    <hediffClass>AnimeBossSummon.Hediff_Giant</hediffClass>
+    <isBad>false</isBad>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <everCurableByItem>false</everCurableByItem>
+    <modExtensions>
+      <li Class="AnimeBossSummon.BodyExtension">
+        <!-- How many times the wounds of a person it takes to break. -->
+        <scale>2</scale>
+      </li>
+    </modExtensions>
+    <stages>
+      <li>
+        <statOffsets>
+          <ArmorRating_Sharp>0.30</ArmorRating_Sharp>
+          <ArmorRating_Blunt>0.25</ArmorRating_Blunt>
+          <ArmorRating_Heat>0.20</ArmorRating_Heat>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>MHA_Body_Precept</defName>
+    <label>hardened body</label>
+    <description>Years of drugs, training and stolen serum. It takes a lot more than one shot.</description>
+    <hediffClass>AnimeBossSummon.Hediff_Giant</hediffClass>
+    <isBad>false</isBad>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <everCurableByItem>false</everCurableByItem>
+    <modExtensions>
+      <li Class="AnimeBossSummon.BodyExtension">
+        <!-- How many times the wounds of a person it takes to break. -->
+        <scale>2.5</scale>
+      </li>
+    </modExtensions>
+    <stages>
+      <li>
+        <statOffsets>
+          <ArmorRating_Sharp>0.20</ArmorRating_Sharp>
+          <ArmorRating_Blunt>0.20</ArmorRating_Blunt>
+          <ArmorRating_Heat>0.20</ArmorRating_Heat>
+        </statOffsets>
       </li>
     </stages>
   </HediffDef>

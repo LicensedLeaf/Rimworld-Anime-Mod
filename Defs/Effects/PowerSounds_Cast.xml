@@ -1,0 +1,1068 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Every folder holds a few versions of the sound, and the game picks one each time. -->
+
+  <SoundDef>
+    <defName>MHA_Sound_Cowl</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder">
+            <clipFolderPath>MHA/Cowl</clipFolderPath>
+          </li>
+        </grains>
+        <volumeRange>71~71</volumeRange>
+        <pitchRange>0.94~1.06</pitchRange>
+        <distRange>30~90</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>MHA_Sound_Leap</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder">
+            <clipFolderPath>MHA/Leap</clipFolderPath>
+          </li>
+        </grains>
+        <volumeRange>71~71</volumeRange>
+        <pitchRange>0.94~1.06</pitchRange>
+        <distRange>30~90</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>MHA_Sound_KickLand</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder">
+            <clipFolderPath>MHA/KickLand</clipFolderPath>
+          </li>
+        </grains>
+        <volumeRange>71~71</volumeRange>
+        <pitchRange>0.94~1.06</pitchRange>
+        <distRange>30~90</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>MHA_Sound_AirFlick</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder">
+            <clipFolderPath>MHA/AirFlick</clipFolderPath>
+          </li>
+        </grains>
+        <volumeRange>71~71</volumeRange>
+        <pitchRange>0.94~1.06</pitchRange>
+        <distRange>30~90</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>MHA_Sound_Erase</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder">
+            <clipFolderPath>MHA/Erase</clipFolderPath>
+          </li>
+        </grains>
+        <volumeRange>71~71</volumeRange>
+        <pitchRange>0.94~1.06</pitchRange>
+        <distRange>30~90</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>MHA_Sound_Cloth</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder">
+            <clipFolderPath>MHA/Cloth</clipFolderPath>
+          </li>
+        </grains>
+        <volumeRange>49~49</volumeRange>
+        <pitchRange>0.94~1.06</pitchRange>
+        <distRange>30~90</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>MHA_Sound_Swing</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder">
+            <clipFolderPath>MHA/Swing</clipFolderPath>
+          </li>
+        </grains>
+        <volumeRange>45~45</volumeRange>
+        <pitchRange>0.94~1.06</pitchRange>
+        <distRange>30~90</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>MHA_Sound_EraseBig</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder">
+            <clipFolderPath>MHA/EraseBig</clipFolderPath>
+          </li>
+        </grains>
+        <volumeRange>71~71</volumeRange>
+        <pitchRange>0.94~1.06</pitchRange>
+        <distRange>30~90</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>MHA_Sound_Decay</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder">
+            <clipFolderPath>MHA/Decay</clipFolderPath>
+          </li>
+        </grains>
+        <volumeRange>71~71</volumeRange>
+        <pitchRange>0.94~1.06</pitchRange>
+        <distRange>30~90</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>MHA_Sound_DecayBig</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder">
+            <clipFolderPath>MHA/DecayBig</clipFolderPath>
+          </li>
+        </grains>
+        <volumeRange>71~71</volumeRange>
+        <pitchRange>0.94~1.06</pitchRange>
+        <distRange>30~90</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>MHA_Sound_Growl</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder">
+            <clipFolderPath>MHA/Growl</clipFolderPath>
+          </li>
+        </grains>
+        <volumeRange>71~71</volumeRange>
+        <pitchRange>0.94~1.06</pitchRange>
+        <distRange>30~90</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>MHA_Sound_HeavyLand</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder">
+            <clipFolderPath>MHA/HeavyLand</clipFolderPath>
+          </li>
+        </grains>
+        <volumeRange>71~71</volumeRange>
+        <pitchRange>0.94~1.06</pitchRange>
+        <distRange>30~90</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>MHA_Sound_Rally</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder">
+            <clipFolderPath>MHA/Rally</clipFolderPath>
+          </li>
+        </grains>
+        <volumeRange>71~71</volumeRange>
+        <pitchRange>0.94~1.06</pitchRange>
+        <distRange>30~90</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>MHA_Sound_Texas</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder">
+            <clipFolderPath>MHA/Texas</clipFolderPath>
+          </li>
+        </grains>
+        <volumeRange>71~71</volumeRange>
+        <pitchRange>0.94~1.06</pitchRange>
+        <distRange>30~90</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>MHA_Sound_UsSmash</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder">
+            <clipFolderPath>MHA/UsSmash</clipFolderPath>
+          </li>
+        </grains>
+        <volumeRange>71~71</volumeRange>
+        <pitchRange>0.94~1.06</pitchRange>
+        <distRange>30~90</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>MHA_Sound_BlastRush</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder">
+            <clipFolderPath>MHA/BlastRush</clipFolderPath>
+          </li>
+        </grains>
+        <volumeRange>71~71</volumeRange>
+        <pitchRange>0.94~1.06</pitchRange>
+        <distRange>30~90</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>MHA_Sound_Blast</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder">
+            <clipFolderPath>MHA/Blast</clipFolderPath>
+          </li>
+        </grains>
+        <volumeRange>71~71</volumeRange>
+        <pitchRange>0.94~1.06</pitchRange>
+        <distRange>30~90</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>MHA_Sound_ApShot</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder">
+            <clipFolderPath>MHA/ApShot</clipFolderPath>
+          </li>
+        </grains>
+        <volumeRange>71~71</volumeRange>
+        <pitchRange>0.94~1.06</pitchRange>
+        <distRange>30~90</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>MHA_Sound_Flashbang</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder">
+            <clipFolderPath>MHA/Flashbang</clipFolderPath>
+          </li>
+        </grains>
+        <volumeRange>71~71</volumeRange>
+        <pitchRange>0.94~1.06</pitchRange>
+        <distRange>30~90</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>MHA_Sound_FireCone</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder">
+            <clipFolderPath>MHA/FireCone</clipFolderPath>
+          </li>
+        </grains>
+        <volumeRange>71~71</volumeRange>
+        <pitchRange>0.94~1.06</pitchRange>
+        <distRange>30~90</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>MHA_Sound_Glacier</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder">
+            <clipFolderPath>MHA/Glacier</clipFolderPath>
+          </li>
+        </grains>
+        <volumeRange>71~71</volumeRange>
+        <pitchRange>0.94~1.06</pitchRange>
+        <distRange>30~90</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>MHA_Sound_Float</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder">
+            <clipFolderPath>MHA/Float</clipFolderPath>
+          </li>
+        </grains>
+        <volumeRange>41~41</volumeRange>
+        <pitchRange>0.94~1.06</pitchRange>
+        <distRange>30~90</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>MHA_Sound_Meteors</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder">
+            <clipFolderPath>MHA/Meteors</clipFolderPath>
+          </li>
+        </grains>
+        <volumeRange>71~71</volumeRange>
+        <pitchRange>0.94~1.06</pitchRange>
+        <distRange>30~90</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>MHA_Sound_Dash</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder">
+            <clipFolderPath>MHA/Dash</clipFolderPath>
+          </li>
+        </grains>
+        <volumeRange>71~71</volumeRange>
+        <pitchRange>0.94~1.06</pitchRange>
+        <distRange>30~90</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>MHA_Sound_Rev</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder">
+            <clipFolderPath>MHA/Rev</clipFolderPath>
+          </li>
+        </grains>
+        <volumeRange>71~71</volumeRange>
+        <pitchRange>0.94~1.06</pitchRange>
+        <distRange>30~90</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>MHA_Sound_EngineKick</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder">
+            <clipFolderPath>MHA/EngineKick</clipFolderPath>
+          </li>
+        </grains>
+        <volumeRange>71~71</volumeRange>
+        <pitchRange>0.94~1.06</pitchRange>
+        <distRange>30~90</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>MHA_Sound_Harden</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder">
+            <clipFolderPath>MHA/Harden</clipFolderPath>
+          </li>
+        </grains>
+        <volumeRange>71~71</volumeRange>
+        <pitchRange>0.94~1.06</pitchRange>
+        <distRange>30~90</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>MHA_Sound_StonePunch</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder">
+            <clipFolderPath>MHA/StonePunch</clipFolderPath>
+          </li>
+        </grains>
+        <volumeRange>71~71</volumeRange>
+        <pitchRange>0.94~1.06</pitchRange>
+        <distRange>30~90</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>MHA_Sound_HardenBig</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder">
+            <clipFolderPath>MHA/HardenBig</clipFolderPath>
+          </li>
+        </grains>
+        <volumeRange>71~71</volumeRange>
+        <pitchRange>0.94~1.06</pitchRange>
+        <distRange>30~90</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>MHA_Sound_Create</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder">
+            <clipFolderPath>MHA/Create</clipFolderPath>
+          </li>
+        </grains>
+        <volumeRange>41~41</volumeRange>
+        <pitchRange>0.94~1.06</pitchRange>
+        <distRange>30~90</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>MHA_Sound_Cannon</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder">
+            <clipFolderPath>MHA/Cannon</clipFolderPath>
+          </li>
+        </grains>
+        <volumeRange>71~71</volumeRange>
+        <pitchRange>0.94~1.06</pitchRange>
+        <distRange>30~90</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>MHA_Sound_Gas</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder">
+            <clipFolderPath>MHA/Gas</clipFolderPath>
+          </li>
+        </grains>
+        <volumeRange>41~41</volumeRange>
+        <pitchRange>0.94~1.06</pitchRange>
+        <distRange>30~90</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>MHA_Sound_Whip</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder">
+            <clipFolderPath>MHA/Whip</clipFolderPath>
+          </li>
+        </grains>
+        <volumeRange>71~71</volumeRange>
+        <pitchRange>0.94~1.06</pitchRange>
+        <distRange>30~90</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>MHA_Sound_GasBig</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder">
+            <clipFolderPath>MHA/GasBig</clipFolderPath>
+          </li>
+        </grains>
+        <volumeRange>71~71</volumeRange>
+        <pitchRange>0.94~1.06</pitchRange>
+        <distRange>30~90</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>MHA_Sound_Shout</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder">
+            <clipFolderPath>MHA/Shout</clipFolderPath>
+          </li>
+        </grains>
+        <volumeRange>71~71</volumeRange>
+        <pitchRange>0.94~1.06</pitchRange>
+        <distRange>30~90</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>MHA_Sound_Hype</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder">
+            <clipFolderPath>MHA/Hype</clipFolderPath>
+          </li>
+        </grains>
+        <volumeRange>71~71</volumeRange>
+        <pitchRange>0.94~1.06</pitchRange>
+        <distRange>30~90</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>MHA_Sound_ShoutBig</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder">
+            <clipFolderPath>MHA/ShoutBig</clipFolderPath>
+          </li>
+        </grains>
+        <volumeRange>71~71</volumeRange>
+        <pitchRange>0.94~1.06</pitchRange>
+        <distRange>30~90</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>MHA_Sound_FireLash</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder">
+            <clipFolderPath>MHA/FireLash</clipFolderPath>
+          </li>
+        </grains>
+        <volumeRange>71~71</volumeRange>
+        <pitchRange>0.94~1.06</pitchRange>
+        <distRange>30~90</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>MHA_Sound_Prominence</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder">
+            <clipFolderPath>MHA/Prominence</clipFolderPath>
+          </li>
+        </grains>
+        <volumeRange>71~71</volumeRange>
+        <pitchRange>0.94~1.06</pitchRange>
+        <distRange>30~90</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>MHA_Sound_Wings</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder">
+            <clipFolderPath>MHA/Wings</clipFolderPath>
+          </li>
+        </grains>
+        <volumeRange>45~45</volumeRange>
+        <pitchRange>0.94~1.06</pitchRange>
+        <distRange>30~90</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>MHA_Sound_SlashLand</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder">
+            <clipFolderPath>MHA/SlashLand</clipFolderPath>
+          </li>
+        </grains>
+        <volumeRange>71~71</volumeRange>
+        <pitchRange>0.94~1.06</pitchRange>
+        <distRange>30~90</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>MHA_Sound_Heal</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder">
+            <clipFolderPath>MHA/Heal</clipFolderPath>
+          </li>
+        </grains>
+        <volumeRange>41~41</volumeRange>
+        <pitchRange>0.94~1.06</pitchRange>
+        <distRange>30~90</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>MHA_Sound_Candy</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder">
+            <clipFolderPath>MHA/Candy</clipFolderPath>
+          </li>
+        </grains>
+        <volumeRange>41~41</volumeRange>
+        <pitchRange>0.94~1.06</pitchRange>
+        <distRange>30~90</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>MHA_Sound_Spark</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder">
+            <clipFolderPath>MHA/Spark</clipFolderPath>
+          </li>
+        </grains>
+        <volumeRange>71~71</volumeRange>
+        <pitchRange>0.94~1.06</pitchRange>
+        <distRange>30~90</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>MHA_Sound_Curdle</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder">
+            <clipFolderPath>MHA/Curdle</clipFolderPath>
+          </li>
+        </grains>
+        <volumeRange>71~71</volumeRange>
+        <pitchRange>0.94~1.06</pitchRange>
+        <distRange>30~90</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>MHA_Sound_Knives</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder">
+            <clipFolderPath>MHA/Knives</clipFolderPath>
+          </li>
+        </grains>
+        <volumeRange>71~71</volumeRange>
+        <pitchRange>0.94~1.06</pitchRange>
+        <distRange>30~90</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>MHA_Sound_Pillar</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder">
+            <clipFolderPath>MHA/Pillar</clipFolderPath>
+          </li>
+        </grains>
+        <volumeRange>71~71</volumeRange>
+        <pitchRange>0.94~1.06</pitchRange>
+        <distRange>30~90</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>MHA_Sound_Tape</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder">
+            <clipFolderPath>MHA/Tape</clipFolderPath>
+          </li>
+        </grains>
+        <volumeRange>49~49</volumeRange>
+        <pitchRange>0.94~1.06</pitchRange>
+        <distRange>30~90</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>MHA_Sound_Mud</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder">
+            <clipFolderPath>MHA/Mud</clipFolderPath>
+          </li>
+        </grains>
+        <volumeRange>49~49</volumeRange>
+        <pitchRange>0.94~1.06</pitchRange>
+        <distRange>30~90</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>MHA_Sound_Spikes</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder">
+            <clipFolderPath>MHA/Spikes</clipFolderPath>
+          </li>
+        </grains>
+        <volumeRange>71~71</volumeRange>
+        <pitchRange>0.94~1.06</pitchRange>
+        <distRange>30~90</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>MHA_Sound_TakeApart</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder">
+            <clipFolderPath>MHA/TakeApart</clipFolderPath>
+          </li>
+        </grains>
+        <volumeRange>71~71</volumeRange>
+        <pitchRange>0.94~1.06</pitchRange>
+        <distRange>30~90</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>MHA_Sound_Faultline</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder">
+            <clipFolderPath>MHA/Faultline</clipFolderPath>
+          </li>
+        </grains>
+        <volumeRange>71~71</volumeRange>
+        <pitchRange>0.94~1.06</pitchRange>
+        <distRange>30~90</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>MHA_Sound_Reconstruct</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder">
+            <clipFolderPath>MHA/Reconstruct</clipFolderPath>
+          </li>
+        </grains>
+        <volumeRange>71~71</volumeRange>
+        <pitchRange>0.94~1.06</pitchRange>
+        <distRange>30~90</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>MHA_Sound_SpikesBig</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder">
+            <clipFolderPath>MHA/SpikesBig</clipFolderPath>
+          </li>
+        </grains>
+        <volumeRange>71~71</volumeRange>
+        <pitchRange>0.94~1.06</pitchRange>
+        <distRange>30~90</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>MHA_Sound_AirCannon</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder">
+            <clipFolderPath>MHA/AirCannon</clipFolderPath>
+          </li>
+        </grains>
+        <volumeRange>71~71</volumeRange>
+        <pitchRange>0.94~1.06</pitchRange>
+        <distRange>30~90</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>MHA_Sound_Steal</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder">
+            <clipFolderPath>MHA/Steal</clipFolderPath>
+          </li>
+        </grains>
+        <volumeRange>71~71</volumeRange>
+        <pitchRange>0.94~1.06</pitchRange>
+        <distRange>30~90</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>MHA_Sound_Rivet</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder">
+            <clipFolderPath>MHA/Rivet</clipFolderPath>
+          </li>
+        </grains>
+        <volumeRange>71~71</volumeRange>
+        <pitchRange>0.94~1.06</pitchRange>
+        <distRange>30~90</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>MHA_Sound_Unwind</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder">
+            <clipFolderPath>MHA/Unwind</clipFolderPath>
+          </li>
+        </grains>
+        <volumeRange>49~49</volumeRange>
+        <pitchRange>0.94~1.06</pitchRange>
+        <distRange>30~90</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>MHA_Sound_Charge</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder">
+            <clipFolderPath>MHA/Charge</clipFolderPath>
+          </li>
+        </grains>
+        <volumeRange>45~45</volumeRange>
+        <pitchRange>0.94~1.06</pitchRange>
+        <distRange>30~90</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+</Defs>

@@ -5,8 +5,8 @@
   <SitePartDef ParentName="ABS_HideoutBase">
     <defName>MHA_Fortress</defName>
     <label>fortified compound</label>
-    <description>Thick walls, four gates, and more guards than anyone honest would need. Somewhere in the middle, a small locked room.</description>
-    <arrivedLetter>This is the compound. The walls are thick, the turrets need no power, and the guards behind them have been told to expect you.\n\nAnything you build within Overhaul's sight will not last, so do not count on sandbags. If nobody from the colony is left standing, the rescue has failed.</arrivedLetter>
+    <description>The estate of a very rich and very careful man. A moat, two rings of walls, heavy guns on every corner, and more guards than anyone honest would need. Somewhere in the mansion in the middle, a small locked room.</description>
+    <arrivedLetter>This is the estate of the Shie Hassaikai. A moat runs around it, and only four causeways lead across. Behind the outer wall are barracks and stores, behind the inner wall a garden, and in the middle stands the mansion. The guns need no power, and the guards have been told to expect you.\n\nThe Eight Bullets are here, the best fighters Overhaul has. Four of them hold the garden gates, and four stand beside him.\n\nAnything you build within Overhaul's sight will not last, so do not count on sandbags. If nobody from the colony is left standing, the rescue has failed. If you win, the vault is yours.</arrivedLetter>
     <minMapSize>(225, 1, 225)</minMapSize>
     <tags Inherit="False">
       <li>MHA_Fortress</li>
@@ -22,10 +22,80 @@
       <keepStuff>Plasteel</keepStuff>
       <sentry>MHA_Turret_Sentry</sentry>
       <flameSentry>MHA_Turret_Flame</flameSentry>
-      <cellThings>
-        <li>ToyBox</li>
-        <li>TorchLamp</li>
-      </cellThings>
+      <cannon>MHA_Turret_Cannon</cannon>
+      <yardFloor>FlagstoneMarble</yardFloor>
+      <hallFloor>TileMarble</hallFloor>
+      <hallCarpet>CarpetRed</hallCarpet>
+      <gardenTree>Plant_TreeMaple</gardenTree>
+      <statue>
+        <thing>SculptureLarge</thing>
+        <stuff>BlocksMarble</stuff>
+      </statue>
+      <!-- Every room is eight by eight. Spots are counted from its south west corner. -->
+      <rooms>
+        <!-- South west: where he sleeps, when he sleeps -->
+        <li>
+          <floor>CarpetRed</floor>
+          <things>
+            <li><thing>RoyalBed</thing><stuff>WoodLog</stuff><at>(0, 0)</at></li>
+            <li><thing>EndTable</thing><stuff>WoodLog</stuff><at>(3, 0)</at></li>
+            <li><thing>Dresser</thing><stuff>WoodLog</stuff><at>(0, 3)</at></li>
+            <li><thing>Couch</thing><stuff>Cloth</stuff><at>(2, 6)</at><rot>South</rot></li>
+            <li><thing>Table2x2c</thing><stuff>WoodLog</stuff><at>(2, 4)</at></li>
+            <li><thing>Armchair</thing><stuff>Cloth</stuff><at>(5, 6)</at><rot>South</rot></li>
+            <li><thing>SculptureSmall</thing><stuff>Gold</stuff><at>(5, 0)</at></li>
+            <li><thing>SculptureSmall</thing><stuff>Gold</stuff><at>(0, 7)</at></li>
+            <li><thing>TorchLamp</thing><at>(7, 0)</at></li>
+          </things>
+        </li>
+        <!-- North west: the vault -->
+        <li>
+          <floor>SilverTile</floor>
+          <things>
+            <li><thing>Silver</thing><at>(0, 0)</at><count>500</count></li>
+            <li><thing>Silver</thing><at>(1, 0)</at><count>500</count></li>
+            <li><thing>Silver</thing><at>(2, 0)</at><count>500</count></li>
+            <li><thing>Silver</thing><at>(3, 0)</at><count>500</count></li>
+            <li><thing>Gold</thing><at>(0, 2)</at><count>150</count></li>
+            <li><thing>Gold</thing><at>(1, 2)</at><count>150</count></li>
+            <li><thing>Plasteel</thing><at>(2, 2)</at><count>75</count></li>
+            <li><thing>Plasteel</thing><at>(3, 2)</at><count>75</count></li>
+            <li><thing>Plasteel</thing><at>(4, 2)</at><count>75</count></li>
+            <li><thing>Plasteel</thing><at>(5, 2)</at><count>75</count></li>
+            <li><thing>ComponentSpacer</thing><at>(6, 0)</at><count>6</count></li>
+            <li><thing>ComponentIndustrial</thing><at>(7, 0)</at><count>30</count></li>
+            <li><thing>MedicineUltratech</thing><at>(7, 2)</at><count>10</count></li>
+            <li><thing>Jade</thing><at>(6, 2)</at><count>200</count></li>
+            <li><thing>SculptureGrand</thing><stuff>Jade</stuff><at>(0, 5)</at></li>
+            <li><thing>SculptureLarge</thing><stuff>Silver</stuff><at>(5, 5)</at></li>
+            <li><thing>TorchLamp</thing><at>(3, 7)</at></li>
+          </things>
+        </li>
+        <!-- North east: the small locked room -->
+        <li>
+          <floor>SterileTile</floor>
+          <things>
+            <li><thing>Bed</thing><stuff>WoodLog</stuff><at>(7, 6)</at></li>
+            <li><thing>ToyBox</thing><at>(4, 7)</at></li>
+            <li><thing>EndTable</thing><stuff>WoodLog</stuff><at>(6, 7)</at></li>
+            <li><thing>TorchLamp</thing><at>(7, 3)</at></li>
+          </things>
+        </li>
+        <!-- South east: the laboratory -->
+        <li>
+          <floor>SterileTile</floor>
+          <things>
+            <li><thing>HospitalBed</thing><stuff>Steel</stuff><at>(7, 0)</at></li>
+            <li><thing>VitalsMonitor</thing><at>(6, 0)</at></li>
+            <li><thing>HospitalBed</thing><stuff>Steel</stuff><at>(7, 3)</at></li>
+            <li><thing>VitalsMonitor</thing><at>(6, 3)</at></li>
+            <li><thing>HiTechResearchBench</thing><at>(4, 6)</at></li>
+            <li><thing>DrugLab</thing><at>(2, 0)</at></li>
+            <li><thing>Shelf</thing><stuff>Steel</stuff><at>(0, 7)</at></li>
+            <li><thing>TorchLamp</thing><at>(7, 6)</at></li>
+          </things>
+        </li>
+      </rooms>
     </genStep>
   </GenStepDef>
 
@@ -201,6 +271,77 @@
     </verbs>
   </ThingDef>
 
+  <ThingDef ParentName="MHA_TurretBase">
+    <defName>MHA_Turret_Cannon</defName>
+    <label>compound cannon</label>
+    <description>A slow, heavy gun that was never meant to be owned by a private person. It outranges almost everything you can carry.</description>
+    <graphicData>
+      <drawSize>(3.6,3.6)</drawSize>
+      <color>(150, 150, 165)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>520</MaxHitPoints>
+    </statBases>
+    <building>
+      <combatPower>180</combatPower>
+      <ai_combatDangerous>true</ai_combatDangerous>
+      <claimable>false</claimable>
+      <turretGunDef>MHA_Gun_Cannon</turretGunDef>
+      <turretBurstCooldownTime>5.5</turretBurstCooldownTime>
+    </building>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseWeaponTurret">
+    <defName>MHA_Gun_Cannon</defName>
+    <label>compound cannon</label>
+    <description>A gun made to be mounted on a turret.</description>
+    <graphicData>
+      <texPath>Things/Building/Security/TurretMini_Top</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(110, 110, 125)</color>
+    </graphicData>
+    <statBases>
+      <AccuracyTouch>0.50</AccuracyTouch>
+      <AccuracyShort>0.70</AccuracyShort>
+      <AccuracyMedium>0.70</AccuracyMedium>
+      <AccuracyLong>0.55</AccuracyLong>
+      <RangedWeapon_Cooldown>5.5</RangedWeapon_Cooldown>
+      <DeteriorationRate>0</DeteriorationRate>
+      <Mass>25</Mass>
+      <Flammability>0</Flammability>
+    </statBases>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <defaultProjectile>MHA_Bullet_Cannon</defaultProjectile>
+        <warmupTime>1.2</warmupTime>
+        <minRange>4.9</minRange>
+        <range>38.9</range>
+        <ticksBetweenBurstShots>20</ticksBetweenBurstShots>
+        <burstShotCount>2</burstShotCount>
+        <soundCast>Shot_Autocannon</soundCast>
+        <soundCastTail>GunTail_Heavy</soundCastTail>
+        <muzzleFlashScale>14</muzzleFlashScale>
+      </li>
+    </verbs>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>MHA_Bullet_Cannon</defName>
+    <label>cannon shell</label>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Big</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>38</damageAmountBase>
+      <armorPenetrationBase>0.75</armorPenetrationBase>
+      <stoppingPower>2.5</stoppingPower>
+      <speed>85</speed>
+    </projectile>
+  </ThingDef>
+
   <!-- The guards: armored, and all of them have a Quirk that hurts -->
 
   <PawnKindDef Name="MHA_GuardBase" ParentName="MHA_LeagueBase" Abstract="True">
@@ -298,6 +439,45 @@
       <li>
         <skill>Shooting</skill>
         <range>11~16</range>
+      </li>
+    </skills>
+  </PawnKindDef>
+
+  <!-- The Eight Bullets. Their names are in the story, see MHA_Arc_ShieHassaikai. -->
+  <PawnKindDef ParentName="MHA_GuardBase">
+    <defName>MHA_Guard_Precept</defName>
+    <label>precept of death</label>
+    <minGenerationAge>22</minGenerationAge>
+    <combatPower>450</combatPower>
+    <ignoresPainShock>true</ignoresPainShock>
+    <gearHealthRange>1~1</gearHealthRange>
+    <itemQuality>Excellent</itemQuality>
+    <modExtensions>
+      <li Class="AnimeBossSummon.QuirkKindExtension">
+        <quirks>
+          <li>MHA_Quirk_MinorStone</li>
+          <li>MHA_Quirk_MinorSpark</li>
+          <li>MHA_Quirk_MinorFlame</li>
+          <li>MHA_Quirk_MinorBlast</li>
+        </quirks>
+        <level>8~10</level>
+        <body>MHA_Body_Precept</body>
+      </li>
+    </modExtensions>
+    <apparelRequired>
+      <li>Apparel_Pants</li>
+      <li>Apparel_PowerArmor</li>
+      <li>Apparel_PowerArmorHelmet</li>
+    </apparelRequired>
+    <weaponMoney>1500~4000</weaponMoney>
+    <weaponTags>
+      <li>MedievalMeleeAdvanced</li>
+      <li>UltratechMelee</li>
+    </weaponTags>
+    <skills>
+      <li>
+        <skill>Melee</skill>
+        <range>17~20</range>
       </li>
     </skills>
   </PawnKindDef>

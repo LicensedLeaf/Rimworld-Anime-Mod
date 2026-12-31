@@ -10,6 +10,11 @@ An unofficial fan pack for RimWorld 1.7. It needs
   to 12 days to recover.
 - Five tiers of villain raids, meant to be very hard. Beaten villains escape,
   return stronger, and fall only in a showdown with several phases.
+- Seven more raids can come at any time once you have enough heroes with enough
+  Quirk levels: Nomu, the League with several villains, an army of Twice, all of
+  them at once, Dabi's fire, Toga hidden among your guests, and Stain hunting
+  heroes. The Heroes tab shows what unlocks each of them.
+- A finished Nomu beats five soldiers in the best armor. Bring several heroes.
 - U.A. furniture and a plushie of every hero, in the "hero academy" build menu.
 
 ## Requirements

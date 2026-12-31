@@ -32,6 +32,12 @@
         </statFactors>
       </li>
     </stages>
+    <comps>
+      <li Class="AnimeBossSummon.HediffCompProperties_Effect">
+        <effect>MHA_FX_While_FullCowl</effect>
+        <every>22</every>
+      </li>
+    </comps>
   </HediffDef>
 
   <HediffDef ParentName="MHA_TimedBase">
@@ -52,6 +58,12 @@
         </statFactors>
       </li>
     </stages>
+    <comps>
+      <li Class="AnimeBossSummon.HediffCompProperties_Effect">
+        <effect>MHA_FX_While_Erased</effect>
+        <every>60</every>
+      </li>
+    </comps>
   </HediffDef>
 
   <HediffDef ParentName="MHA_TimedBase">
@@ -113,6 +125,12 @@
         <naturalHealingFactor>2</naturalHealingFactor>
       </li>
     </stages>
+    <comps>
+      <li Class="AnimeBossSummon.HediffCompProperties_Effect">
+        <effect>MHA_FX_While_OnTheMend</effect>
+        <every>150</every>
+      </li>
+    </comps>
   </HediffDef>
 
   <HediffDef ParentName="MHA_TimedBase">
@@ -128,6 +146,12 @@
         </statFactors>
       </li>
     </stages>
+    <comps>
+      <li Class="AnimeBossSummon.HediffCompProperties_Effect">
+        <effect>MHA_FX_While_Frozen</effect>
+        <every>40</every>
+      </li>
+    </comps>
   </HediffDef>
 
   <HediffDef ParentName="MHA_TimedBase">
@@ -146,6 +170,12 @@
         </statFactors>
       </li>
     </stages>
+    <comps>
+      <li Class="AnimeBossSummon.HediffCompProperties_Effect">
+        <effect>MHA_FX_While_Weightless</effect>
+        <every>45</every>
+      </li>
+    </comps>
   </HediffDef>
 
   <HediffDef ParentName="MHA_TimedBase">
@@ -168,6 +198,12 @@
         </capMods>
       </li>
     </stages>
+    <comps>
+      <li Class="AnimeBossSummon.HediffCompProperties_Effect">
+        <effect>MHA_FX_While_Drowsy</effect>
+        <every>80</every>
+      </li>
+    </comps>
   </HediffDef>
 
   <HediffDef ParentName="MHA_TimedBase">
@@ -189,6 +225,12 @@
         </capMods>
       </li>
     </stages>
+    <comps>
+      <li Class="AnimeBossSummon.HediffCompProperties_Effect">
+        <effect>MHA_FX_While_Deafened</effect>
+        <every>60</every>
+      </li>
+    </comps>
   </HediffDef>
 
   <HediffDef ParentName="MHA_TimedBase">
@@ -208,6 +250,12 @@
         </statFactors>
       </li>
     </stages>
+    <comps>
+      <li Class="AnimeBossSummon.HediffCompProperties_Effect">
+        <effect>MHA_FX_While_ReciproBurst</effect>
+        <every>10</every>
+      </li>
+    </comps>
   </HediffDef>
 
   <HediffDef ParentName="MHA_TimedBase">
@@ -225,6 +273,12 @@
         </statFactors>
       </li>
     </stages>
+    <comps>
+      <li Class="AnimeBossSummon.HediffCompProperties_Effect">
+        <effect>MHA_FX_While_Hardened</effect>
+        <every>70</every>
+      </li>
+    </comps>
   </HediffDef>
 
   <HediffDef ParentName="MHA_TimedBase">
@@ -244,6 +298,12 @@
         </statFactors>
       </li>
     </stages>
+    <comps>
+      <li Class="AnimeBossSummon.HediffCompProperties_Effect">
+        <effect>MHA_FX_While_Unbreakable</effect>
+        <every>45</every>
+      </li>
+    </comps>
   </HediffDef>
 
   <HediffDef ParentName="MHA_TimedBase">
@@ -275,6 +335,12 @@
         </statFactors>
       </li>
     </stages>
+    <comps>
+      <li Class="AnimeBossSummon.HediffCompProperties_Effect">
+        <effect>MHA_FX_While_Bloodcurdled</effect>
+        <every>45</every>
+      </li>
+    </comps>
   </HediffDef>
 
   <HediffDef ParentName="MHA_TimedBase">
@@ -292,6 +358,12 @@
         </statFactors>
       </li>
     </stages>
+    <comps>
+      <li Class="AnimeBossSummon.HediffCompProperties_Effect">
+        <effect>MHA_FX_While_StolenQuirk</effect>
+        <every>50</every>
+      </li>
+    </comps>
   </HediffDef>
 
 </Defs>

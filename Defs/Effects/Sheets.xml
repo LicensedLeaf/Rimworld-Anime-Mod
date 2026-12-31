@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Pictures that only this pack uses. The others are in the Core. -->
+
+  <AnimeBossSummon.EffectSheetDef>
+    <defName>MHA_FX_Knife</defName>
+    <path>Things/Effects/MHA_knife</path>
+    <cols>1</cols>
+    <rows>1</rows>
+  </AnimeBossSummon.EffectSheetDef>
+
+  <AnimeBossSummon.EffectSheetDef>
+    <defName>MHA_FX_Candy</defName>
+    <path>Things/Effects/MHA_candy</path>
+    <cols>2</cols>
+    <rows>2</rows>
+  </AnimeBossSummon.EffectSheetDef>
+
+  <AnimeBossSummon.EffectSheetDef>
+    <defName>MHA_FX_Cloth</defName>
+    <path>Things/Effects/MHA_cloth</path>
+    <cols>1</cols>
+    <rows>1</rows>
+  </AnimeBossSummon.EffectSheetDef>
+
+  <AnimeBossSummon.EffectSheetDef>
+    <defName>MHA_FX_Cord</defName>
+    <path>Things/Effects/MHA_cord</path>
+    <cols>1</cols>
+    <rows>1</rows>
+  </AnimeBossSummon.EffectSheetDef>
+
+  <AnimeBossSummon.EffectSheetDef>
+    <defName>MHA_FX_Tendril</defName>
+    <path>Things/Effects/MHA_tendril</path>
+    <cols>1</cols>
+    <rows>1</rows>
+  </AnimeBossSummon.EffectSheetDef>
+
+  <AnimeBossSummon.EffectSheetDef>
+    <defName>MHA_FX_Tape</defName>
+    <path>Things/Effects/MHA_tape</path>
+    <cols>1</cols>
+    <rows>1</rows>
+  </AnimeBossSummon.EffectSheetDef>
+
+  <AnimeBossSummon.EffectSheetDef>
+    <defName>MHA_FX_Clock</defName>
+    <path>Things/Effects/MHA_clock</path>
+    <cols>1</cols>
+    <rows>1</rows>
+  </AnimeBossSummon.EffectSheetDef>
+
+  <AnimeBossSummon.EffectSheetDef>
+    <defName>MHA_FX_Eye</defName>
+    <path>Things/Effects/MHA_eye</path>
+    <cols>1</cols>
+    <rows>1</rows>
+  </AnimeBossSummon.EffectSheetDef>
+
+</Defs>

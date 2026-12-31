@@ -1,0 +1,244 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- What each Quirk is good for outside of its powers. The numbers are for level 1. Every further level adds a tenth. -->
+<Defs>
+
+  <HediffDef Name="MHA_PerkBase" Abstract="True">
+    <hediffClass>AnimeBossSummon.Hediff_Perk</hediffClass>
+    <defaultLabelColor>(0.55, 0.9, 0.65)</defaultLabelColor>
+    <isBad>false</isBad>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <everCurableByItem>false</everCurableByItem>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>10</maxSeverity>
+  </HediffDef>
+
+  <HediffDef ParentName="MHA_PerkBase">
+    <defName>MHA_Perk_AllMight</defName>
+    <label>symbol of peace</label>
+    <description>People stand straighter when he is around, and his fists do the rest.</description>
+    <stages>
+      <li>
+        <statOffsets>
+          <MeleeDamageFactor>0.25</MeleeDamageFactor>
+          <SocialImpact>0.2</SocialImpact>
+          <NegotiationAbility>0.1</NegotiationAbility>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef ParentName="MHA_PerkBase">
+    <defName>MHA_Perk_Deku</defName>
+    <label>hero notebook</label>
+    <description>Thirteen volumes of notes on how everyone else fights. He learns fast and never wastes a lesson.</description>
+    <stages>
+      <li>
+        <statOffsets>
+          <GlobalLearningFactor>0.3</GlobalLearningFactor>
+          <MeleeDamageFactor>0.1</MeleeDamageFactor>
+          <ResearchSpeed>0.15</ResearchSpeed>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef ParentName="MHA_PerkBase">
+    <defName>MHA_Perk_Aizawa</defName>
+    <label>underground instincts</label>
+    <description>Years of night shifts taught him to notice everything, and to bring people in alive.</description>
+    <stages>
+      <li>
+        <statOffsets>
+          <ArrestSuccessChance>0.3</ArrestSuccessChance>
+          <MeleeHitChance>3</MeleeHitChance>
+          <HuntingStealth>0.2</HuntingStealth>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef ParentName="MHA_PerkBase">
+    <defName>MHA_Perk_Bakugo</defName>
+    <label>blast-proof skin</label>
+    <description>Skin that has been through a few thousand explosions. Fire is not much of an argument any more.</description>
+    <stages>
+      <li>
+        <statOffsets>
+          <ArmorRating_Heat>0.6</ArmorRating_Heat>
+          <ComfyTemperatureMax>25</ComfyTemperatureMax>
+          <MeleeDamageFactor>0.1</MeleeDamageFactor>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef ParentName="MHA_PerkBase">
+    <defName>MHA_Perk_Todoroki</defName>
+    <label>half cold, half hot</label>
+    <description>One side settles what the other side starts. Weather is something that happens to other people.</description>
+    <stages>
+      <li>
+        <statOffsets>
+          <ArmorRating_Heat>0.5</ArmorRating_Heat>
+          <ComfyTemperatureMin>-30</ComfyTemperatureMin>
+          <ComfyTemperatureMax>30</ComfyTemperatureMax>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef ParentName="MHA_PerkBase">
+    <defName>MHA_Perk_Uraraka</defName>
+    <label>weightless hands</label>
+    <description>Whatever she touches weighs nothing, which is very useful on a building site.</description>
+    <stages>
+      <li>
+        <statOffsets>
+          <ConstructionSpeed>0.4</ConstructionSpeed>
+          <MiningSpeed>0.3</MiningSpeed>
+          <CarryingCapacity>75</CarryingCapacity>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef ParentName="MHA_PerkBase">
+    <defName>MHA_Perk_Iida</defName>
+    <label>punctual to the second</label>
+    <description>He runs between tasks, and has already planned the next three.</description>
+    <stages>
+      <li>
+        <statOffsets>
+          <MoveSpeed>0.4</MoveSpeed>
+          <GeneralLaborSpeed>0.15</GeneralLaborSpeed>
+          <CleaningSpeed>0.4</CleaningSpeed>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef ParentName="MHA_PerkBase">
+    <defName>MHA_Perk_Kirishima</defName>
+    <label>unbreakable</label>
+    <description>Rock gives way before he does.</description>
+    <stages>
+      <li>
+        <statOffsets>
+          <MiningSpeed>0.5</MiningSpeed>
+          <MiningYield>0.1</MiningYield>
+          <PainShockThreshold>0.1</PainShockThreshold>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef ParentName="MHA_PerkBase">
+    <defName>MHA_Perk_Yaoyorozu</defName>
+    <label>made from memory</label>
+    <description>She knows what everything is made of, down to the molecules. What she makes by hand turns out better: one step of quality more, and two from level 7 on, up to masterwork.</description>
+    <modExtensions>
+      <li Class="AnimeBossSummon.CraftingGift">
+        <secondStepAt>7</secondStepAt>
+      </li>
+    </modExtensions>
+    <stages>
+      <li>
+        <statOffsets>
+          <GeneralLaborSpeed>0.3</GeneralLaborSpeed>
+          <ConstructionSpeed>0.2</ConstructionSpeed>
+          <ConstructSuccessChance>0.1</ConstructSuccessChance>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef ParentName="MHA_PerkBase">
+    <defName>MHA_Perk_Midnight</defName>
+    <label>commanding presence</label>
+    <description>People do what she says before they have thought about it.</description>
+    <stages>
+      <li>
+        <statOffsets>
+          <ArrestSuccessChance>0.3</ArrestSuccessChance>
+          <NegotiationAbility>0.2</NegotiationAbility>
+          <SocialImpact>0.15</SocialImpact>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef ParentName="MHA_PerkBase">
+    <defName>MHA_Perk_PresentMic</defName>
+    <label>radio voice</label>
+    <description>He could sell a broken radio to its own maker.</description>
+    <stages>
+      <li>
+        <statOffsets>
+          <NegotiationAbility>0.25</NegotiationAbility>
+          <TradePriceImprovement>0.06</TradePriceImprovement>
+          <SocialImpact>0.2</SocialImpact>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef ParentName="MHA_PerkBase">
+    <defName>MHA_Perk_Endeavor</defName>
+    <label>walking furnace</label>
+    <description>He has been standing in his own fire for thirty years.</description>
+    <stages>
+      <li>
+        <statOffsets>
+          <ArmorRating_Heat>0.7</ArmorRating_Heat>
+          <ComfyTemperatureMin>-20</ComfyTemperatureMin>
+          <MeleeDamageFactor>0.12</MeleeDamageFactor>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef ParentName="MHA_PerkBase">
+    <defName>MHA_Perk_Hawks</defName>
+    <label>eyes of a hawk</label>
+    <description>Every feather feels what it touches. Hardly anything gets away from him.</description>
+    <stages>
+      <li>
+        <statOffsets>
+          <ShootingAccuracyPawn>3</ShootingAccuracyPawn>
+          <HuntingStealth>0.4</HuntingStealth>
+          <AimingDelayFactor>-0.04</AimingDelayFactor>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef ParentName="MHA_PerkBase">
+    <defName>MHA_Perk_RecoveryGirl</defName>
+    <label>healer's hands</label>
+    <description>Decades in the nurse's office. She treats wounds faster and far better than anyone else.</description>
+    <stages>
+      <li>
+        <statOffsets>
+          <MedicalTendQuality>0.25</MedicalTendQuality>
+          <MedicalTendSpeed>0.4</MedicalTendSpeed>
+          <MedicalSurgerySuccessChance>0.1</MedicalSurgerySuccessChance>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef ParentName="MHA_PerkBase">
+    <defName>MHA_Perk_Toki</defName>
+    <label>a little back in time</label>
+    <description>Around her, small hurts are always a bit younger than they should be. Her own go first.</description>
+    <stages>
+      <li>
+        <statOffsets>
+          <InjuryHealingFactor>0.5</InjuryHealingFactor>
+          <ImmunityGainSpeed>0.2</ImmunityGainSpeed>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+</Defs>

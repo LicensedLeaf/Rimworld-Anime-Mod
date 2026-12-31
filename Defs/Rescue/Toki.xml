@@ -62,6 +62,7 @@
         <barColor>(0.94, 0.76, 0.24)</barColor>
         <maxLevel>1</maxLevel>
         <regenPerSecond>0.2</regenPerSecond>
+        <passives><li>MHA_Perk_Toki</li></passives>
         <powers>
           <li><ability>MHA_Unwind</ability><level>1</level></li>
         </powers>
@@ -71,6 +72,7 @@
 
   <VEF.Abilities.AbilityDef ParentName="ABS_QuirkPower">
     <defName>MHA_Unwind</defName>
+    <castSound>MHA_Sound_Unwind</castSound>
     <label>unwind</label>
     <description>Turn one person back to before anything was wrong. It heals every wound and scar, regrows lost parts, cures every illness, addiction and lasting condition, and takes up to 20 years off anyone older than 20. Their powers are ready again at once. Bionic parts stay.\n\nToki falls into a coma for 3 days afterwards.</description>
     <iconPath>UI/Rescue/MHA_Unwind</iconPath>
@@ -81,9 +83,11 @@
     <range>70</range>
     <requireLineOfSight>false</requireLineOfSight>
     <jobDef>ABS_GoAndCast</jobDef>
-    <castSound>PsychicSoothePulserCast</castSound>
     <showUndrafted>true</showUndrafted>
     <modExtensions>
+      <li Class="AnimeBossSummon.AbilityExtension_Effect">
+        <effect>MHA_FX_Unwind</effect>
+      </li>
       <li Class="AnimeBossSummon.AbilityExtension_Quirk"><cost>50</cost></li>
       <li Class="AnimeBossSummon.AbilityExtension_Rewind">
         <aftermath>ABS_RewindComa</aftermath>

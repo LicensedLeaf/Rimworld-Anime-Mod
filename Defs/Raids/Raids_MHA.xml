@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Raids that can come again and again, beside the story. What unlocks them is the number of heroes and all their Quirk
+  levels together, never wealth. Wealth only decides how many come.
+-->
+<Defs>
+
+  <GameConditionDef>
+    <defName>MHA_Inferno</defName>
+    <label>scorched earth</label>
+    <description>The land is burning, and there is not a cloud in the sky. New fires break out in the open all the time.</description>
+    <conditionClass>AnimeBossSummon.GameCondition_Inferno</conditionClass>
+    <endMessage>The great fire has burned itself out.</endMessage>
+    <canBePermanent>false</canBePermanent>
+  </GameConditionDef>
+
+  <AnimeBossSummon.VillainRaidDef>
+    <defName>MHA_Raid_Nomu</defName>
+    <label>Nomu attack</label>
+    <faction>MHA_LeagueOfVillains</faction>
+    <commonality>3</commonality>
+    <pointsFactor>1.3</pointsFactor>
+    <escortPoints>520~12000</escortPoints>
+    <leastEscorts>2</leastEscorts>
+    <requiredHeroCount>3</requiredHeroCount>
+    <requiredQuirkLevels>8</requiredQuirkLevels>
+    <minDays>18</minDays>
+    <rewardShards>4</rewardShards>
+    <escorts>
+      <li><kind>MHA_LoV_NomuLesser</kind><weight>10</weight></li>
+      <li><kind>MHA_LoV_Nomu</kind><weight>7</weight></li>
+    </escorts>
+    <arrivalText>Something is coming that used to be people. No banners, no shouting, no plan: only Nomu, let loose in your direction.\n\nThe lesser ones are fast and hard to put down. If there is a finished one among them, five soldiers in the best armor are not enough, and even All Might would rather not meet it alone. Its wounds close by themselves, so hurt it quickly or not at all. Erasure stops the healing.</arrivalText>
+    <victoryText>The last of them has stopped moving. It takes a while before anyone dares to come close.</victoryText>
+  </AnimeBossSummon.VillainRaidDef>
+
+  <AnimeBossSummon.VillainRaidDef>
+    <defName>MHA_Raid_League</defName>
+    <label>League of Villains</label>
+    <faction>MHA_LeagueOfVillains</faction>
+    <commonality>3</commonality>
+    <leaders><li>MHA_Boss_Shigaraki</li><li>MHA_Boss_Dabi</li><li>MHA_Boss_Toga</li><li>MHA_Boss_Twice</li><li>MHA_Boss_Stain</li></leaders>
+    <leaderCount>1~4</leaderCount>
+    <pointsPerLeader>4000</pointsPerLeader>
+    <pointsFactor>1</pointsFactor>
+    <escortPoints>800~10000</escortPoints>
+    <leastEscorts>6</leastEscorts>
+    <requiredHeroCount>5</requiredHeroCount>
+    <requiredQuirkLevels>18</requiredQuirkLevels>
+    <afterArc>MHA_Arc_LeagueAttack</afterArc>
+    <minDays>35</minDays>
+    <minPoints>1500</minPoints>
+    <rewardShards>6</rewardShards>
+    <escorts>
+      <li><kind>MHA_LoV_Quirked</kind><weight>10</weight></li>
+      <li><kind>MHA_LoV_Gunman</kind><weight>7</weight></li>
+      <li><kind>MHA_LoV_Thug</kind><weight>7</weight></li>
+      <li><kind>MHA_LoV_NomuLesser</kind><weight>4</weight></li>
+      <li><kind>MHA_LoV_Nomu</kind><weight>2</weight></li>
+    </escorts>
+    <arrivalText>The League of Villains is back, and this time they brought an army.\n\nThey run when nobody is left to lead them.</arrivalText>
+    <victoryText>Their leaders are gone, and the rest of them did not wait to see what happens next.</victoryText>
+  </AnimeBossSummon.VillainRaidDef>
+
+  <AnimeBossSummon.VillainRaidDef>
+    <defName>MHA_Raid_Twice</defName>
+    <label>Sad Man's Parade</label>
+    <faction>MHA_LeagueOfVillains</faction>
+    <commonality>2</commonality>
+    <swarmOf>MHA_Boss_Twice</swarmOf>
+    <pointsPerCopy>150</pointsPerCopy>
+    <copies>12~45</copies>
+    <requiredHeroCount>4</requiredHeroCount>
+    <requiredQuirkLevels>14</requiredQuirkLevels>
+    <afterArc>MHA_Arc_Vanguard</afterArc>
+    <minDays>45</minDays>
+    <minPoints>1200</minPoints>
+    <rewardShards>5</rewardShards>
+    <arrivalText>It is Twice. It is also Twice behind him, and next to him, and all the way back to the horizon.\n\nThe copies break easily, but there are a lot of them. One of them is the real one. When he is beaten, all of them fall apart.</arrivalText>
+    <victoryText>The real one is down, and all at once the field is empty. Only the mud they left behind says that there was ever more than one.</victoryText>
+  </AnimeBossSummon.VillainRaidDef>
+
+  <AnimeBossSummon.VillainRaidDef>
+    <defName>MHA_Raid_War</defName>
+    <label>all-out war</label>
+    <faction>MHA_LeagueOfVillains</faction>
+    <commonality>2</commonality>
+    <leaders><li>MHA_Boss_Shigaraki</li><li>MHA_Boss_Dabi</li><li>MHA_Boss_Toga</li><li>MHA_Boss_Stain</li></leaders>
+    <leaderCount>2~4</leaderCount>
+    <pointsPerLeader>6000</pointsPerLeader>
+    <swarmOf>MHA_Boss_Twice</swarmOf>
+    <pointsPerCopy>500</pointsPerCopy>
+    <copies>8~25</copies>
+    <pointsFactor>0.9</pointsFactor>
+    <escortPoints>2500~12000</escortPoints>
+    <leastEscorts>8</leastEscorts>
+    <requiredHeroCount>8</requiredHeroCount>
+    <requiredQuirkLevels>40</requiredQuirkLevels>
+    <afterArc>MHA_Arc_ShieHassaikai</afterArc>
+    <minDays>70</minDays>
+    <minPoints>4500</minPoints>
+    <rewardShards>10</rewardShards>
+    <escorts>
+      <li><kind>MHA_LoV_Quirked</kind><weight>10</weight></li>
+      <li><kind>MHA_LoV_Gunman</kind><weight>5</weight></li>
+      <li><kind>MHA_LoV_NomuLesser</kind><weight>6</weight></li>
+      <li><kind>MHA_LoV_Nomu</kind><weight>5</weight></li>
+    </escorts>
+    <arrivalText>Everyone who has ever wanted your heroes dead has come on the same day. The League, its Nomu, and as many copies of Twice as he could make.\n\nThis is not a raid. This is a war.</arrivalText>
+    <victoryText>It is quiet again. Whatever is left of them will need a long time before it tries this once more.</victoryText>
+  </AnimeBossSummon.VillainRaidDef>
+
+  <AnimeBossSummon.VillainRaidDef>
+    <defName>MHA_Raid_Dabi</defName>
+    <label>Dabi's cremation</label>
+    <raidClass>AnimeBossSummon.ArsonRaid</raidClass>
+    <faction>MHA_LeagueOfVillains</faction>
+    <commonality>2</commonality>
+    <leaders><li>MHA_Boss_Dabi</li></leaders>
+    <leaderCount>1~1</leaderCount>
+    <leaderPhase>1</leaderPhase>
+    <stay>7500~10000</stay>
+    <aftermath>MHA_Inferno</aftermath>
+    <aftermathTicks>20000</aftermathTicks>
+    <requiredHeroCount>3</requiredHeroCount>
+    <requiredQuirkLevels>12</requiredQuirkLevels>
+    <afterArc>MHA_Arc_Vanguard</afterArc>
+    <minDays>45</minDays>
+    <rewardShards>5</rewardShards>
+    <arrivalText>Dabi has come alone, and he is not here to steal or to win anything. He wants to see it burn.\n\nEverything near him catches fire. He stays for about four hours. If nobody stops him by then, he sets the whole land alight before he leaves, and no rain will come to put it out. Beat him earlier, and the fire will be much smaller.\n\nWood burns. Stone does not. Bring your people under a stone roof, and keep Endeavor or Shoto close.</arrivalText>
+    <victoryText>Dabi is gone, still laughing. The fires he started are not. Put them out while there is something left to save.</victoryText>
+    <leaveText>Dabi has seen enough. He walks off, and behind him the horizon turns blue and then orange.\n\nThe whole land is burning. It will go on for about eight hours, and there will be no rain.</leaveText>
+  </AnimeBossSummon.VillainRaidDef>
+
+  <AnimeBossSummon.VillainRaidDef>
+    <defName>MHA_Raid_Toga</defName>
+    <label>a guest too many</label>
+    <raidClass>AnimeBossSummon.Infiltration</raidClass>
+    <faction>MHA_LeagueOfVillains</faction>
+    <commonality>2</commonality>
+    <leaders><li>MHA_Boss_Toga</li></leaders>
+    <leaderCount>1~1</leaderCount>
+    <pointsFactor>0.8</pointsFactor>
+    <escortPoints>500~5000</escortPoints>
+    <leastEscorts>5</leastEscorts>
+    <requiredHeroCount>3</requiredHeroCount>
+    <requiredQuirkLevels>10</requiredQuirkLevels>
+    <afterArc>MHA_Arc_LeagueAttack</afterArc>
+    <minDays>25</minDays>
+    <rewardShards>5</rewardShards>
+    <escorts>
+      <li><kind>MHA_LoV_Quirked</kind><weight>10</weight></li>
+      <li><kind>MHA_LoV_Gunman</kind><weight>8</weight></li>
+      <li><kind>MHA_LoV_Thug</kind><weight>8</weight></li>
+      <li><kind>MHA_LoV_NomuLesser</kind><weight>2</weight></li>
+    </escorts>
+    <arrivalText>{0} smiles, a little too wide. Then the face runs off like wax, and Himiko Toga is standing there.\n\n"You found me! That is so sweet."\n\nThe real guest never came here at all, so nobody blames you for this. But she does not work alone: drop pods are coming down on the colony.</arrivalText>
+    <victoryText>Toga has slipped away, and her friends with her. For a while, everyone here will look twice at every guest.</victoryText>
+    <leaveText>The guests have left, and nobody has been stabbed since. One of them waved goodbye for a very long time.\n\nWhoever it was got away with it.</leaveText>
+  </AnimeBossSummon.VillainRaidDef>
+
+  <AnimeBossSummon.VillainRaidDef>
+    <defName>MHA_Raid_Stain</defName>
+    <label>the Hero Killer's judgment</label>
+    <raidClass>AnimeBossSummon.HeroHunt</raidClass>
+    <faction>MHA_LeagueOfVillains</faction>
+    <commonality>2</commonality>
+    <leaders><li>MHA_Boss_Stain</li></leaders>
+    <leaderCount>1~1</leaderCount>
+    <leaderPhase>1</leaderPhase>
+    <heroDamage>1.6</heroDamage>
+    <worthyDamage>0.6</worthyDamage>
+    <requiredHeroCount>3</requiredHeroCount>
+    <requiredQuirkLevels>10</requiredQuirkLevels>
+    <minDays>22</minDays>
+    <rewardShards>5</rewardShards>
+    <requiredHeroes><li>MHA_Hero_AllMight</li></requiredHeroes>
+    <worthy><li>MHA_Hero_AllMight</li></worthy>
+    <arrivalText>Stain has heard that All Might is here, and that he shares a roof with people who call themselves heroes. He has come to judge them.\n\nHe hunts your heroes one by one and does not care about anybody else. His blades cut deeper into anyone he thinks is a fake. Only All Might is worthy in his eyes, and only All Might can stand in front of him without paying for it.\n\nHe goes when every fake has fallen, or when he has.</arrivalText>
+    <victoryText>Stain looks at the people who beat him, one after the other. "Not fakes, then. Not all of you." When the dust settles, he is gone.</victoryText>
+    <leaveText>Stain wipes his blades. There is nobody left here he would call a hero, except for one. He leaves without looking back.</leaveText>
+  </AnimeBossSummon.VillainRaidDef>
+
+</Defs>

@@ -155,7 +155,7 @@
     <boss>MHA_Boss_Shigaraki</boss>
     <guards>
       <li>
-        <kind>MHA_LoV_Nomu</kind>
+        <kind>MHA_LoV_NomuLesser</kind>
         <count>1</count>
       </li>
     </guards>
@@ -181,8 +181,8 @@
     <pointsFactor>1.4</pointsFactor>
     <escortPoints>300~5000</escortPoints>
     <rewardShards>10</rewardShards>
-    <warningText>Word of your heroes has spread to the wrong people. The League of Villains is gathering, and Tomura Shigaraki means to lead them here himself.\n\nExpect them in about {0}. They will bring a Nomu: a brute that shrugs off gunfire and heals quickly. Aizawa's Erasure makes Shigaraki far easier to bring down.</warningText>
-    <arrivalText>Tomura Shigaraki has arrived with a Nomu and the League of Villains.\n\nThey will fight on for as long as he stands. Do not let Shigaraki touch anyone: his Decay ignores most armor.</arrivalText>
+    <warningText>Word of your heroes has spread to the wrong people. The League of Villains is gathering, and Tomura Shigaraki means to lead them here himself.\n\nExpect them in about {0}. They will bring an unfinished Nomu: a brute that shrugs off gunfire and beats two armored soldiers without trouble. Aizawa's Erasure makes Shigaraki far easier to bring down.</warningText>
+    <arrivalText>Tomura Shigaraki has arrived with an unfinished Nomu and the League of Villains.\n\nThey will fight on for as long as he stands. Do not let Shigaraki touch anyone: his Decay ignores most armor.</arrivalText>
     <victoryText>Shigaraki has fallen, and what is left of the League has lost its leader.\n\nHe was carrying {0} summon shards.</victoryText>
   </AnimeBossSummon.RaidArcDef>
 
